@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/category/nocate/",
+    "name": "カテゴリなし",
+    "slug": "nocate",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": []
+  },
+  {
+    "id": 6,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/category/comic/",
+    "name": "漫画",
+    "slug": "comic",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": []
+  },
+  {
+    "id": 7,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/category/anime/",
+    "name": "アニメ",
+    "slug": "anime",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": []
+  },
+  {
+    "id": 8,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/category/movie/",
+    "name": "映画",
+    "slug": "movie",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": []
+  },
+  {
+    "id": 9,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/category/theatre/",
+    "name": "演劇",
+    "slug": "theatre",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": []
+  },
+  {
+    "id": 13,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/category/hatakiti/",
+    "name": "HATAKITI",
+    "slug": "hatakiti",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": []
+  },
+  {
+    "id": 14,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/category/diary/",
+    "name": "日記",
+    "slug": "diary",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": []
+  },
+  {
+    "id": 41,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/category/nikki/",
+    "name": "日々の所感",
+    "slug": "nikki",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": []
+  },
+  {
+    "id": 42,
+    "count": 11,
+    "description": "",
+    "link": "https://hatakiti.com/category/engeki/",
+    "name": "演劇について",
+    "slug": "engeki",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": []
+  }
+]

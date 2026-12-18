@@ -1,0 +1,50 @@
+{
+  "id": 747,
+  "date": "2026-10-09T10:57:02",
+  "date_gmt": "2026-10-09T01:57:02",
+  "modified": "2026-10-09T10:57:02",
+  "modified_gmt": "2026-10-09T01:57:02",
+  "slug": "%e6%a8%aa%e6%89%8b%e3%83%bb%e5%a4%9c%e9%81%93%e3%81%ab%e7%8f%be%e3%82%8c%e3%81%a6%e6%b6%88%e3%81%88%e3%82%8b%e7%8b%90%e7%81%ab",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e6%a8%aa%e6%89%8b%e3%83%bb%e5%a4%9c%e9%81%93%e3%81%ab%e7%8f%be%e3%82%8c%e3%81%a6%e6%b6%88%e3%81%88%e3%82%8b%e7%8b%90%e7%81%ab/",
+  "title": {
+    "rendered": "横手・夜道に現れて消える狐火"
+  },
+  "content": {
+    "rendered": "<p>秋田県横手市の採録では、暗い道を歩いていると遠くに明るい火が見え、人の灯りなら消えずに続くが、狐火ならぱっと消え、しばらくすると再び現れると語られた。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    596,
+    595,
+    594,
+    597
+  ],
+  "folktale_story_type": [
+    537,
+    598
+  ],
+  "folktale_being": [
+    599
+  ],
+  "class_list": [
+    "post-747",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-596",
+    "folktale_theme-595",
+    "folktale_theme-594",
+    "folktale_theme-597",
+    "folktale_story_type-537",
+    "folktale_story_type-598",
+    "folktale_being-599"
+  ],
+  "slug_decoded": "横手・夜道に現れて消える狐火",
+  "link_decoded": "https://hatakiti.com/minwa/横手・夜道に現れて消える狐火/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>横手・夜道に現れて消える狐火</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>秋田県 横手市</dd>\n                                                                                    <dt>分類</dt><dd>世間話 / 狐火伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>狐火</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%85%89/\">#光</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a4%9c%e9%81%93/\">#夜道</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%8b%90%e7%81%ab/\">#狐火</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%a6%8b%e5%88%86%e3%81%91%e6%96%b9/\">#見分け方</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>暗い道で遠くに見える火は、人の灯りなら続くが、狐火なら突然消えて、しばらくするとまた現れるとされた。</p>\n<p><strong>【民話の内容】</strong></p><p>国学院大学民俗文学研究会「世間話」に記録された横手市の伝承。暗い時に歩いていると、遠方にぱっと明るい火が見える。人の灯りであればずっとついているが、狐火であれば突然消え、しばらくすると再びぽっかりと現れるという。狐火を見分ける特徴として語られた具体的な説明を記録する。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1370091\" target=\"_blank\" rel=\"noopener nofollow\">世間話</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国学院大学民俗文学研究会（『伝承文芸』通巻17号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

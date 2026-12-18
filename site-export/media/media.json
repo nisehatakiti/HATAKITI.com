@@ -1,0 +1,3049 @@
+[
+  {
+    "id": 8,
+    "date": "2023-01-18T14:28:58",
+    "date_gmt": "2023-01-18T05:28:58",
+    "modified": "2023-01-18T14:28:58",
+    "modified_gmt": "2023-01-18T05:28:58",
+    "slug": "logo",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/logo/",
+    "title": {
+      "rendered": "Logo"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-8",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/Logo.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/Logo-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/Logo-300x300.png 300w, https://hatakiti.com/wp-content/uploads/2023/01/Logo-150x150.png 150w, https://hatakiti.com/wp-content/uploads/2023/01/Logo.png 619w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 619,
+      "height": 619,
+      "file": "2023/01/Logo.png",
+      "filesize": 177352,
+      "sizes": {
+        "medium": {
+          "file": "Logo-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 91378,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/Logo-300x300.png"
+        },
+        "thumbnail": {
+          "file": "Logo-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 32566,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/Logo-150x150.png"
+        },
+        "full": {
+          "file": "Logo.png",
+          "width": 619,
+          "height": 619,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/Logo.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/Logo.png",
+    "filename": "Logo.png",
+    "filesize": 177352
+  },
+  {
+    "id": 9,
+    "date": "2023-01-18T14:29:42",
+    "date_gmt": "2023-01-18T05:29:42",
+    "modified": "2023-01-18T14:29:42",
+    "modified_gmt": "2023-01-18T05:29:42",
+    "slug": "cropped-logo-png",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/cropped-logo-png/",
+    "title": {
+      "rendered": "cropped-Logo.png"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-9",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-300x300.png 300w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-150x150.png 150w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-270x270.png 270w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-192x192.png 192w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-180x180.png 180w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-32x32.png 32w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo.png 512w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n<p>https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo.png</p>\n"
+    },
+    "caption": {
+      "rendered": "<p>https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo.png</p>\n"
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 512,
+      "height": 512,
+      "file": "2023/01/cropped-Logo.png",
+      "filesize": 171258,
+      "sizes": {
+        "medium": {
+          "file": "cropped-Logo-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 119211,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-300x300.png"
+        },
+        "thumbnail": {
+          "file": "cropped-Logo-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 42846,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-150x150.png"
+        },
+        "site_icon-270": {
+          "file": "cropped-Logo-270x270.png",
+          "width": 270,
+          "height": 270,
+          "filesize": 102601,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-270x270.png"
+        },
+        "site_icon-192": {
+          "file": "cropped-Logo-192x192.png",
+          "width": 192,
+          "height": 192,
+          "filesize": 62056,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-192x192.png"
+        },
+        "site_icon-180": {
+          "file": "cropped-Logo-180x180.png",
+          "width": 180,
+          "height": 180,
+          "filesize": 56738,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-180x180.png"
+        },
+        "site_icon-32": {
+          "file": "cropped-Logo-32x32.png",
+          "width": 32,
+          "height": 32,
+          "filesize": 2846,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo-32x32.png"
+        },
+        "full": {
+          "file": "cropped-Logo.png",
+          "width": 512,
+          "height": 512,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-Logo.png",
+    "filename": "cropped-Logo.png",
+    "filesize": 171258
+  },
+  {
+    "id": 14,
+    "date": "2023-01-18T16:01:04",
+    "date_gmt": "2023-01-18T07:01:04",
+    "modified": "2023-01-18T16:01:22",
+    "modified_gmt": "2023-01-18T07:01:22",
+    "slug": "logow",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/logow/",
+    "title": {
+      "rendered": "Logo"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-14",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/LogoW.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"118\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/LogoW-300x118.png\" class=\"attachment-medium size-medium\" alt=\"HATAKITI\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/LogoW-300x118.png 300w, https://hatakiti.com/wp-content/uploads/2023/01/LogoW-1024x401.png 1024w, https://hatakiti.com/wp-content/uploads/2023/01/LogoW-768x301.png 768w, https://hatakiti.com/wp-content/uploads/2023/01/LogoW.png 1049w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "HATAKITI",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1049,
+      "height": 411,
+      "file": "2023/01/LogoW.png",
+      "filesize": 172148,
+      "sizes": {
+        "medium": {
+          "file": "LogoW-300x118.png",
+          "width": 300,
+          "height": 118,
+          "filesize": 42693,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/LogoW-300x118.png"
+        },
+        "large": {
+          "file": "LogoW-1024x401.png",
+          "width": 1024,
+          "height": 401,
+          "filesize": 239473,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/LogoW-1024x401.png"
+        },
+        "thumbnail": {
+          "file": "LogoW-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 28637,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/LogoW-150x150.png"
+        },
+        "medium_large": {
+          "file": "LogoW-768x301.png",
+          "width": 768,
+          "height": 301,
+          "filesize": 165765,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/LogoW-768x301.png"
+        },
+        "full": {
+          "file": "LogoW.png",
+          "width": 1049,
+          "height": 411,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/LogoW.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/LogoW.png",
+    "filename": "LogoW.png",
+    "filesize": 172148
+  },
+  {
+    "id": 79,
+    "date": "2023-01-26T12:22:56",
+    "date_gmt": "2023-01-26T03:22:56",
+    "modified": "2023-01-26T12:22:56",
+    "modified_gmt": "2023-01-26T03:22:56",
+    "slug": "nmsgr",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/nmsgr/",
+    "title": {
+      "rendered": "NMSGR"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-79",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/NMSGR.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"215\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-300x215.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-300x215.jpg 300w, https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-1024x732.jpg 1024w, https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-768x549.jpg 768w, https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-1536x1099.jpg 1536w, https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-2048x1465.jpg 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 2525,
+      "height": 1806,
+      "file": "2023/01/NMSGR.jpg",
+      "filesize": 917065,
+      "sizes": {
+        "medium": {
+          "file": "NMSGR-300x215.jpg",
+          "width": 300,
+          "height": 215,
+          "filesize": 41047,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-300x215.jpg"
+        },
+        "large": {
+          "file": "NMSGR-1024x732.jpg",
+          "width": 1024,
+          "height": 732,
+          "filesize": 133733,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-1024x732.jpg"
+        },
+        "thumbnail": {
+          "file": "NMSGR-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 33401,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "NMSGR-768x549.jpg",
+          "width": 768,
+          "height": 549,
+          "filesize": 91920,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-768x549.jpg"
+        },
+        "1536x1536": {
+          "file": "NMSGR-1536x1099.jpg",
+          "width": 1536,
+          "height": 1099,
+          "filesize": 248159,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-1536x1099.jpg"
+        },
+        "2048x2048": {
+          "file": "NMSGR-2048x1465.jpg",
+          "width": 2048,
+          "height": 1465,
+          "filesize": 403186,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/NMSGR-2048x1465.jpg"
+        },
+        "full": {
+          "file": "NMSGR.jpg",
+          "width": 2525,
+          "height": 1806,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/NMSGR.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "2.4",
+        "credit": "",
+        "camera": "iPod touch",
+        "caption": "",
+        "created_timestamp": "1393353739",
+        "copyright": "",
+        "focal_length": "3.3",
+        "iso": "250",
+        "shutter_speed": "0.058823529411765",
+        "title": "",
+        "orientation": "1",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/NMSGR.jpg",
+    "filename": "NMSGR.jpg",
+    "filesize": 917065
+  },
+  {
+    "id": 81,
+    "date": "2023-01-26T12:23:35",
+    "date_gmt": "2023-01-26T03:23:35",
+    "modified": "2023-01-26T12:23:35",
+    "modified_gmt": "2023-01-26T03:23:35",
+    "slug": "cropped-nmsgr-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/cropped-nmsgr-jpg/",
+    "title": {
+      "rendered": "cropped-NMSGR.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-81",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"113\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-300x113.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-300x113.jpg 300w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1024x384.jpg 1024w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-768x288.jpg 768w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1536x576.jpg 1536w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR.jpg 1600w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1600,
+      "height": 600,
+      "file": "2023/01/cropped-NMSGR.jpg",
+      "filesize": 151168,
+      "sizes": {
+        "medium": {
+          "file": "cropped-NMSGR-300x113.jpg",
+          "width": 300,
+          "height": 113,
+          "filesize": 35098,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-300x113.jpg"
+        },
+        "large": {
+          "file": "cropped-NMSGR-1024x384.jpg",
+          "width": 1024,
+          "height": 384,
+          "filesize": 81570,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1024x384.jpg"
+        },
+        "thumbnail": {
+          "file": "cropped-NMSGR-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 32623,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "cropped-NMSGR-768x288.jpg",
+          "width": 768,
+          "height": 288,
+          "filesize": 60714,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-768x288.jpg"
+        },
+        "1536x1536": {
+          "file": "cropped-NMSGR-1536x576.jpg",
+          "width": 1536,
+          "height": 576,
+          "filesize": 134379,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1536x576.jpg"
+        },
+        "full": {
+          "file": "cropped-NMSGR.jpg",
+          "width": 1600,
+          "height": 600,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "2.4",
+        "credit": "",
+        "camera": "iPod touch",
+        "caption": "",
+        "created_timestamp": "1393353739",
+        "copyright": "",
+        "focal_length": "3.3",
+        "iso": "250",
+        "shutter_speed": "0.058823529411765",
+        "title": "",
+        "orientation": "1",
+        "keywords": []
+      },
+      "attachment_parent": 79
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR.jpg",
+    "filename": "cropped-NMSGR.jpg",
+    "filesize": 151168
+  },
+  {
+    "id": 82,
+    "date": "2023-01-26T12:34:38",
+    "date_gmt": "2023-01-26T03:34:38",
+    "modified": "2023-01-26T12:34:38",
+    "modified_gmt": "2023-01-26T03:34:38",
+    "slug": "cropped-nmsgr-1-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/cropped-nmsgr-1-jpg/",
+    "title": {
+      "rendered": "cropped-NMSGR-1.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-82",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"142\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1-300x142.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1-300x142.jpg 300w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1-1024x485.jpg 1024w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1-768x364.jpg 768w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1-1536x728.jpg 1536w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1.jpg 1600w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1600,
+      "height": 758,
+      "file": "2023/01/cropped-NMSGR-1.jpg",
+      "filesize": 191103,
+      "sizes": {
+        "medium": {
+          "file": "cropped-NMSGR-1-300x142.jpg",
+          "width": 300,
+          "height": 142,
+          "filesize": 37210,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1-300x142.jpg"
+        },
+        "large": {
+          "file": "cropped-NMSGR-1-1024x485.jpg",
+          "width": 1024,
+          "height": 485,
+          "filesize": 100060,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1-1024x485.jpg"
+        },
+        "thumbnail": {
+          "file": "cropped-NMSGR-1-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 33095,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "cropped-NMSGR-1-768x364.jpg",
+          "width": 768,
+          "height": 364,
+          "filesize": 72362,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1-768x364.jpg"
+        },
+        "1536x1536": {
+          "file": "cropped-NMSGR-1-1536x728.jpg",
+          "width": 1536,
+          "height": 728,
+          "filesize": 169191,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1-1536x728.jpg"
+        },
+        "full": {
+          "file": "cropped-NMSGR-1.jpg",
+          "width": 1600,
+          "height": 758,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "2.4",
+        "credit": "",
+        "camera": "iPod touch",
+        "caption": "",
+        "created_timestamp": "1393353739",
+        "copyright": "",
+        "focal_length": "3.3",
+        "iso": "250",
+        "shutter_speed": "0.058823529411765",
+        "title": "",
+        "orientation": "1",
+        "keywords": []
+      },
+      "attachment_parent": 79
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-1.jpg",
+    "filename": "cropped-NMSGR-1.jpg",
+    "filesize": 191103
+  },
+  {
+    "id": 86,
+    "date": "2023-01-26T14:44:42",
+    "date_gmt": "2023-01-26T05:44:42",
+    "modified": "2023-01-26T14:44:42",
+    "modified_gmt": "2023-01-26T05:44:42",
+    "slug": "logo-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/logo-2/",
+    "title": {
+      "rendered": "logo"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-86",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/logo-1.png'><img loading=\"lazy\" decoding=\"async\" width=\"134\" height=\"45\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/logo-1.png\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": "<p>avril caption</p>\n"
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 134,
+      "height": 45,
+      "file": "2023/01/logo-1.png",
+      "filesize": 1942,
+      "sizes": {},
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/logo-1.png",
+    "filename": "logo-1.png",
+    "filesize": 1942
+  },
+  {
+    "id": 89,
+    "date": "2023-01-26T14:49:51",
+    "date_gmt": "2023-01-26T05:49:51",
+    "modified": "2023-01-26T14:49:51",
+    "modified_gmt": "2023-01-26T05:49:51",
+    "slug": "logo-3",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/logo-3/",
+    "title": {
+      "rendered": "Logo"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-89",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"89\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-300x89.png\" class=\"attachment-medium size-medium\" alt=\"HATAKITI\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-300x89.png 300w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-768x228.png 768w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW.png 911w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n<p>https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW.png</p>\n"
+    },
+    "caption": {
+      "rendered": "<p>https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW.png</p>\n"
+    },
+    "alt_text": "HATAKITI",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 911,
+      "height": 271,
+      "file": "2023/01/cropped-LogoW.png",
+      "filesize": 164157,
+      "sizes": {
+        "medium": {
+          "file": "cropped-LogoW-300x89.png",
+          "width": 300,
+          "height": 89,
+          "filesize": 50153,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-300x89.png"
+        },
+        "thumbnail": {
+          "file": "cropped-LogoW-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 34854,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-150x150.png"
+        },
+        "medium_large": {
+          "file": "cropped-LogoW-768x228.png",
+          "width": 768,
+          "height": 228,
+          "filesize": 191959,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-768x228.png"
+        },
+        "education-zone-image": {
+          "file": "cropped-LogoW-750x271.png",
+          "width": 750,
+          "height": 271,
+          "filesize": 135493,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-750x271.png"
+        },
+        "education-zone-recent-post": {
+          "file": "cropped-LogoW-70x70.png",
+          "width": 70,
+          "height": 70,
+          "filesize": 10933,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-70x70.png"
+        },
+        "education-zone-search-result": {
+          "file": "cropped-LogoW-246x246.png",
+          "width": 246,
+          "height": 246,
+          "filesize": 68205,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-246x246.png"
+        },
+        "education-zone-featured-course": {
+          "file": "cropped-LogoW-276x271.png",
+          "width": 276,
+          "height": 271,
+          "filesize": 53844,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-276x271.png"
+        },
+        "education-zone-testimonial": {
+          "file": "cropped-LogoW-125x125.png",
+          "width": 125,
+          "height": 125,
+          "filesize": 26437,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-125x125.png"
+        },
+        "education-zone-blog-full": {
+          "file": "cropped-LogoW-848x271.png",
+          "width": 848,
+          "height": 271,
+          "filesize": 153478,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-848x271.png"
+        },
+        "education-zone-schema": {
+          "file": "cropped-LogoW-600x60.png",
+          "width": 600,
+          "height": 60,
+          "filesize": 44931,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW-600x60.png"
+        },
+        "full": {
+          "file": "cropped-LogoW.png",
+          "width": 911,
+          "height": 271,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-LogoW.png",
+    "filename": "cropped-LogoW.png",
+    "filesize": 164157
+  },
+  {
+    "id": 91,
+    "date": "2023-01-26T14:51:27",
+    "date_gmt": "2023-01-26T05:51:27",
+    "modified": "2023-01-26T14:51:27",
+    "modified_gmt": "2023-01-26T05:51:27",
+    "slug": "cropped-cropped-nmsgr-1-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/cropped-cropped-nmsgr-1-jpg/",
+    "title": {
+      "rendered": "cropped-cropped-NMSGR-1.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-91",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"108\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-300x108.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-300x108.jpg 300w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-1024x369.jpg 1024w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-768x277.jpg 768w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-1536x554.jpg 1536w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1.jpg 1920w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1920,
+      "height": 692,
+      "file": "2023/01/cropped-cropped-NMSGR-1.jpg",
+      "filesize": 189547,
+      "sizes": {
+        "medium": {
+          "file": "cropped-cropped-NMSGR-1-300x108.jpg",
+          "width": 300,
+          "height": 108,
+          "filesize": 35375,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-300x108.jpg"
+        },
+        "large": {
+          "file": "cropped-cropped-NMSGR-1-1024x369.jpg",
+          "width": 1024,
+          "height": 369,
+          "filesize": 84471,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-1024x369.jpg"
+        },
+        "thumbnail": {
+          "file": "cropped-cropped-NMSGR-1-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 32855,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "cropped-cropped-NMSGR-1-768x277.jpg",
+          "width": 768,
+          "height": 277,
+          "filesize": 62922,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-768x277.jpg"
+        },
+        "1536x1536": {
+          "file": "cropped-cropped-NMSGR-1-1536x554.jpg",
+          "width": 1536,
+          "height": 554,
+          "filesize": 136317,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-1536x554.jpg"
+        },
+        "education-zone-banner": {
+          "file": "cropped-cropped-NMSGR-1-1920x692.jpg",
+          "width": 1920,
+          "height": 692,
+          "filesize": 189527,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-1920x692.jpg"
+        },
+        "education-zone-image-full": {
+          "file": "cropped-cropped-NMSGR-1-1140x458.jpg",
+          "width": 1140,
+          "height": 458,
+          "filesize": 100640,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-1140x458.jpg"
+        },
+        "education-zone-image": {
+          "file": "cropped-cropped-NMSGR-1-750x458.jpg",
+          "width": 750,
+          "height": 458,
+          "filesize": 78572,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-750x458.jpg"
+        },
+        "education-zone-recent-post": {
+          "file": "cropped-cropped-NMSGR-1-70x70.jpg",
+          "width": 70,
+          "height": 70,
+          "filesize": 29302,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-70x70.jpg"
+        },
+        "education-zone-search-result": {
+          "file": "cropped-cropped-NMSGR-1-246x246.jpg",
+          "width": 246,
+          "height": 246,
+          "filesize": 39327,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-246x246.jpg"
+        },
+        "education-zone-featured-course": {
+          "file": "cropped-cropped-NMSGR-1-276x276.jpg",
+          "width": 276,
+          "height": 276,
+          "filesize": 41931,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-276x276.jpg"
+        },
+        "education-zone-testimonial": {
+          "file": "cropped-cropped-NMSGR-1-125x125.jpg",
+          "width": 125,
+          "height": 125,
+          "filesize": 31536,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-125x125.jpg"
+        },
+        "education-zone-blog-full": {
+          "file": "cropped-cropped-NMSGR-1-848x480.jpg",
+          "width": 848,
+          "height": 480,
+          "filesize": 85668,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-848x480.jpg"
+        },
+        "education-zone-schema": {
+          "file": "cropped-cropped-NMSGR-1-600x60.jpg",
+          "width": 600,
+          "height": 60,
+          "filesize": 34899,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1-600x60.jpg"
+        },
+        "full": {
+          "file": "cropped-cropped-NMSGR-1.jpg",
+          "width": 1920,
+          "height": 692,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "2.4",
+        "credit": "",
+        "camera": "iPod touch",
+        "caption": "",
+        "created_timestamp": "1393353739",
+        "copyright": "",
+        "focal_length": "3.3",
+        "iso": "250",
+        "shutter_speed": "0.058823529411765",
+        "title": "",
+        "orientation": "1",
+        "keywords": []
+      },
+      "attachment_parent": 82
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-NMSGR-1.jpg",
+    "filename": "cropped-cropped-NMSGR-1.jpg",
+    "filesize": 189547
+  },
+  {
+    "id": 120,
+    "date": "2023-01-27T10:28:11",
+    "date_gmt": "2023-01-27T01:28:11",
+    "modified": "2023-01-27T10:28:11",
+    "modified_gmt": "2023-01-27T01:28:11",
+    "slug": "cropped-cropped-logow-png",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/cropped-cropped-logow-png/",
+    "title": {
+      "rendered": "cropped-cropped-LogoW.png"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-120",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"89\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-300x89.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-300x89.png 300w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-768x228.png 768w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-150x45.png 150w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-250x74.png 250w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW.png 911w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 911,
+      "height": 271,
+      "file": "2023/01/cropped-cropped-LogoW.png",
+      "filesize": 164157,
+      "sizes": {
+        "medium": {
+          "file": "cropped-cropped-LogoW-300x89.png",
+          "width": 300,
+          "height": 89,
+          "filesize": 50153,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-300x89.png"
+        },
+        "thumbnail": {
+          "file": "cropped-cropped-LogoW-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 34854,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-150x150.png"
+        },
+        "medium_large": {
+          "file": "cropped-cropped-LogoW-768x228.png",
+          "width": 768,
+          "height": 228,
+          "filesize": 191959,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-768x228.png"
+        },
+        "post-thumbnail": {
+          "file": "cropped-cropped-LogoW-150x45.png",
+          "width": 150,
+          "height": 45,
+          "filesize": 17014,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-150x45.png"
+        },
+        "header": {
+          "file": "cropped-cropped-LogoW-911x125.png",
+          "width": 911,
+          "height": 125,
+          "filesize": 74079,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-911x125.png"
+        },
+        "custom": {
+          "file": "cropped-cropped-LogoW-250x74.png",
+          "width": 250,
+          "height": 74,
+          "filesize": 37794,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW-250x74.png"
+        },
+        "full": {
+          "file": "cropped-cropped-LogoW.png",
+          "width": 911,
+          "height": 271,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      },
+      "attachment_parent": 89
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-LogoW.png",
+    "filename": "cropped-cropped-LogoW.png",
+    "filesize": 164157
+  },
+  {
+    "id": 122,
+    "date": "2023-01-27T10:31:07",
+    "date_gmt": "2023-01-27T01:31:07",
+    "modified": "2023-01-27T10:31:07",
+    "modified_gmt": "2023-01-27T01:31:07",
+    "slug": "cropped-cropped-cropped-nmsgr-1-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/cropped-cropped-cropped-nmsgr-1-jpg/",
+    "title": {
+      "rendered": "cropped-cropped-cropped-NMSGR-1.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-122",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"32\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1-300x32.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1-300x32.jpg 300w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1-1024x110.jpg 1024w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1-768x82.jpg 768w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1-1536x165.jpg 1536w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1.jpg 1920w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n<p>https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1.jpg</p>\n"
+    },
+    "caption": {
+      "rendered": "<p>https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1.jpg</p>\n"
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1920,
+      "height": 206,
+      "file": "2023/01/cropped-cropped-cropped-NMSGR-1.jpg",
+      "filesize": 77851,
+      "sizes": {
+        "medium": {
+          "file": "cropped-cropped-cropped-NMSGR-1-300x32.jpg",
+          "width": 300,
+          "height": 32,
+          "filesize": 30149,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1-300x32.jpg"
+        },
+        "large": {
+          "file": "cropped-cropped-cropped-NMSGR-1-1024x110.jpg",
+          "width": 1024,
+          "height": 110,
+          "filesize": 45543,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1-1024x110.jpg"
+        },
+        "thumbnail": {
+          "file": "cropped-cropped-cropped-NMSGR-1-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 31784,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "cropped-cropped-cropped-NMSGR-1-768x82.jpg",
+          "width": 768,
+          "height": 82,
+          "filesize": 39219,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1-768x82.jpg"
+        },
+        "1536x1536": {
+          "file": "cropped-cropped-cropped-NMSGR-1-1536x165.jpg",
+          "width": 1536,
+          "height": 165,
+          "filesize": 62103,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1-1536x165.jpg"
+        },
+        "full": {
+          "file": "cropped-cropped-cropped-NMSGR-1.jpg",
+          "width": 1920,
+          "height": 206,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "2.4",
+        "credit": "",
+        "camera": "iPod touch",
+        "caption": "",
+        "created_timestamp": "1393353739",
+        "copyright": "",
+        "focal_length": "3.3",
+        "iso": "250",
+        "shutter_speed": "0.058823529411765",
+        "title": "",
+        "orientation": "1",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-cropped-cropped-NMSGR-1.jpg",
+    "filename": "cropped-cropped-cropped-NMSGR-1.jpg",
+    "filesize": 77851
+  },
+  {
+    "id": 149,
+    "date": "2023-01-27T11:28:44",
+    "date_gmt": "2023-01-27T02:28:44",
+    "modified": "2023-01-27T11:28:44",
+    "modified_gmt": "2023-01-27T02:28:44",
+    "slug": "olympus-digital-camera",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/olympus-digital-camera/",
+    "title": {
+      "rendered": "OLYMPUS DIGITAL CAMERA"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-149",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/P9150084-scaled.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"225\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/P9150084-300x225.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/P9150084-300x225.jpg 300w, https://hatakiti.com/wp-content/uploads/2023/01/P9150084-1024x768.jpg 1024w, https://hatakiti.com/wp-content/uploads/2023/01/P9150084-768x576.jpg 768w, https://hatakiti.com/wp-content/uploads/2023/01/P9150084-1536x1152.jpg 1536w, https://hatakiti.com/wp-content/uploads/2023/01/P9150084-2048x1536.jpg 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": "<p>OLYMPUS DIGITAL CAMERA</p>\n"
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 2560,
+      "height": 1920,
+      "file": "2023/01/P9150084-scaled.jpg",
+      "filesize": 472088,
+      "sizes": {
+        "medium": {
+          "file": "P9150084-300x225.jpg",
+          "width": 300,
+          "height": 225,
+          "filesize": 31768,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/P9150084-300x225.jpg"
+        },
+        "large": {
+          "file": "P9150084-1024x768.jpg",
+          "width": 1024,
+          "height": 768,
+          "filesize": 115379,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/P9150084-1024x768.jpg"
+        },
+        "thumbnail": {
+          "file": "P9150084-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 22034,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/P9150084-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "P9150084-768x576.jpg",
+          "width": 768,
+          "height": 576,
+          "filesize": 80466,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/P9150084-768x576.jpg"
+        },
+        "1536x1536": {
+          "file": "P9150084-1536x1152.jpg",
+          "width": 1536,
+          "height": 1152,
+          "filesize": 207290,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/P9150084-1536x1152.jpg"
+        },
+        "2048x2048": {
+          "file": "P9150084-2048x1536.jpg",
+          "width": 2048,
+          "height": 1536,
+          "filesize": 327885,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/P9150084-2048x1536.jpg"
+        },
+        "full": {
+          "file": "P9150084-scaled.jpg",
+          "width": 2560,
+          "height": 1920,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/P9150084-scaled.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "2.8",
+        "credit": "",
+        "camera": "VG145,VG140,D715",
+        "caption": "OLYMPUS DIGITAL CAMERA",
+        "created_timestamp": "1505469258",
+        "copyright": "",
+        "focal_length": "4.7",
+        "iso": "160",
+        "shutter_speed": "0.033333333333333",
+        "title": "OLYMPUS DIGITAL CAMERA",
+        "orientation": "0",
+        "keywords": []
+      },
+      "original_image": "P9150084.jpg"
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/P9150084-scaled.jpg",
+    "filename": "P9150084.jpg",
+    "filesize": 472088
+  },
+  {
+    "id": 160,
+    "date": "2023-01-27T12:03:28",
+    "date_gmt": "2023-01-27T03:03:28",
+    "modified": "2023-01-27T12:03:28",
+    "modified_gmt": "2023-01-27T03:03:28",
+    "slug": "cropped-nmsgr-2-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/cropped-nmsgr-2-jpg/",
+    "title": {
+      "rendered": "cropped-NMSGR-2.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-160",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"197\" src=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2-300x197.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2-300x197.jpg 300w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2-700x460.jpg 700w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2-768x504.jpg 768w, https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2.jpg 1200w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1200,
+      "height": 788,
+      "file": "2023/01/cropped-NMSGR-2.jpg",
+      "filesize": 158937,
+      "sizes": {
+        "medium": {
+          "file": "cropped-NMSGR-2-300x197.jpg",
+          "width": 300,
+          "height": 197,
+          "filesize": 40345,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2-300x197.jpg"
+        },
+        "large": {
+          "file": "cropped-NMSGR-2-700x460.jpg",
+          "width": 700,
+          "height": 460,
+          "filesize": 78120,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2-700x460.jpg"
+        },
+        "thumbnail": {
+          "file": "cropped-NMSGR-2-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 33415,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "cropped-NMSGR-2-768x504.jpg",
+          "width": 768,
+          "height": 504,
+          "filesize": 86252,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2-768x504.jpg"
+        },
+        "post-thumbnail": {
+          "file": "cropped-NMSGR-2-600x450.jpg",
+          "width": 600,
+          "height": 450,
+          "filesize": 70967,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2-600x450.jpg"
+        },
+        "full": {
+          "file": "cropped-NMSGR-2.jpg",
+          "width": 1200,
+          "height": 788,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "2.4",
+        "credit": "",
+        "camera": "iPod touch",
+        "caption": "",
+        "created_timestamp": "1393353739",
+        "copyright": "",
+        "focal_length": "3.3",
+        "iso": "250",
+        "shutter_speed": "0.058823529411765",
+        "title": "",
+        "orientation": "1",
+        "keywords": []
+      },
+      "attachment_parent": 79
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2023/01/cropped-NMSGR-2.jpg",
+    "filename": "cropped-NMSGR-2.jpg",
+    "filesize": 158937
+  },
+  {
+    "id": 254,
+    "date": "2026-08-22T12:22:55",
+    "date_gmt": "2026-08-22T03:22:55",
+    "modified": "2026-08-22T12:22:55",
+    "modified_gmt": "2026-08-22T03:22:55",
+    "slug": "%e6%9c%97%e8%aa%ad%e5%8a%87%e3%80%8c%e5%a4%8f%e3%81%ae%e6%80%9d%e3%81%b2%e5%87%ba%e3%80%8d",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/katsudo/%e6%9c%97%e8%aa%ad%e5%8a%87%e3%80%8c%e5%a4%8f%e3%81%ae%e6%80%9d%e3%81%b2%e5%87%ba%e3%80%8d/%e6%9c%97%e8%aa%ad%e5%8a%87%e3%80%8c%e5%a4%8f%e3%81%ae%e6%80%9d%e3%81%b2%e5%87%ba%e3%80%8d/",
+    "title": {
+      "rendered": "朗読劇「夏の思ひ出」"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-254",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"212\" height=\"300\" src=\"https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-212x300.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-212x300.jpg 212w, https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-700x990.jpg 700w, https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-768x1086.jpg 768w, https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-1086x1536.jpg 1086w, https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-1448x2048.jpg 1448w, https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1.jpg 1810w\" sizes=\"auto, (max-width: 212px) 100vw, 212px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1810,
+      "height": 2560,
+      "file": "2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1.jpg",
+      "filesize": 429299,
+      "sizes": {
+        "medium": {
+          "file": "c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-212x300.jpg",
+          "width": 212,
+          "height": 300,
+          "filesize": 16988,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-212x300.jpg"
+        },
+        "large": {
+          "file": "c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-700x990.jpg",
+          "width": 700,
+          "height": 990,
+          "filesize": 113178,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-700x990.jpg"
+        },
+        "thumbnail": {
+          "file": "c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 6810,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-768x1086.jpg",
+          "width": 768,
+          "height": 1086,
+          "filesize": 128485,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-768x1086.jpg"
+        },
+        "1536x1536": {
+          "file": "c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-1086x1536.jpg",
+          "width": 1086,
+          "height": 1536,
+          "filesize": 206553,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-1086x1536.jpg"
+        },
+        "2048x2048": {
+          "file": "c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-1448x2048.jpg",
+          "width": 1448,
+          "height": 2048,
+          "filesize": 299893,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-1448x2048.jpg"
+        },
+        "post-thumbnail": {
+          "file": "c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-800x450.jpg",
+          "width": 800,
+          "height": 450,
+          "filesize": 54023,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-800x450.jpg"
+        },
+        "hatakiti-card": {
+          "file": "c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-480x270.jpg",
+          "width": 480,
+          "height": 270,
+          "filesize": 26345,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1-480x270.jpg"
+        },
+        "full": {
+          "file": "c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1.jpg",
+          "width": 1810,
+          "height": 2560,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": 253,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2024/07/c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1.jpg",
+    "filename": "c2f4644de2aa641126d0e1a3a4f19df807d0f6e8_jpg-scaled-1.jpg",
+    "filesize": 429299
+  },
+  {
+    "id": 257,
+    "date": "2026-08-22T12:22:57",
+    "date_gmt": "2026-08-22T03:22:57",
+    "modified": "2026-08-22T12:22:57",
+    "modified_gmt": "2026-08-22T03:22:57",
+    "slug": "%e6%a3%ae%e7%94%b0%e5%92%8c%e6%ad%a3%e3%83%97%e3%83%ad%e3%83%87%e3%83%a5%e3%83%bc%e3%82%b9-vol-%ef%bc%94%e3%80%8c%e5%a4%a9%e6%ad%a3%e3%81%ae%e3%83%8f%e3%83%a0%e3%83%ac%e3%83%83%e3%83%88%ef%bd%9e",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/katsudo/%e6%a3%ae%e7%94%b0%e5%92%8c%e6%ad%a3%e3%83%97%e3%83%ad%e3%83%87%e3%83%a5%e3%83%bc%e3%82%b9-vol-%ef%bc%94%e3%80%8c%e5%a4%a9%e6%ad%a3%e3%81%ae%e3%83%8f%e3%83%a0%e3%83%ac%e3%83%83%e3%83%88%ef%bd%9e/%e6%a3%ae%e7%94%b0%e5%92%8c%e6%ad%a3%e3%83%97%e3%83%ad%e3%83%87%e3%83%a5%e3%83%bc%e3%82%b9-vol-%ef%bc%94%e3%80%8c%e5%a4%a9%e6%ad%a3%e3%81%ae%e3%83%8f%e3%83%a0%e3%83%ac%e3%83%83%e3%83%88%ef%bd%9e/",
+    "title": {
+      "rendered": "森田和正プロデュース vol.４「天正のハムレット～夏目漱石推理帳～」"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-257",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2024/10/1726806786631.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"212\" height=\"300\" src=\"https://hatakiti.com/wp-content/uploads/2024/10/1726806786631-212x300.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2024/10/1726806786631-212x300.jpg 212w, https://hatakiti.com/wp-content/uploads/2024/10/1726806786631.jpg 595w\" sizes=\"auto, (max-width: 212px) 100vw, 212px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 595,
+      "height": 842,
+      "file": "2024/10/1726806786631.jpg",
+      "filesize": 90280,
+      "sizes": {
+        "medium": {
+          "file": "1726806786631-212x300.jpg",
+          "width": 212,
+          "height": 300,
+          "filesize": 22035,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/10/1726806786631-212x300.jpg"
+        },
+        "thumbnail": {
+          "file": "1726806786631-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 9739,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/10/1726806786631-150x150.jpg"
+        },
+        "post-thumbnail": {
+          "file": "1726806786631-595x450.jpg",
+          "width": 595,
+          "height": 450,
+          "filesize": 64843,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/10/1726806786631-595x450.jpg"
+        },
+        "hatakiti-card": {
+          "file": "1726806786631-480x270.jpg",
+          "width": 480,
+          "height": 270,
+          "filesize": 31385,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/10/1726806786631-480x270.jpg"
+        },
+        "full": {
+          "file": "1726806786631.jpg",
+          "width": 595,
+          "height": 842,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/10/1726806786631.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": 256,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2024/10/1726806786631.jpg",
+    "filename": "1726806786631.jpg",
+    "filesize": 90280
+  },
+  {
+    "id": 262,
+    "date": "2026-08-22T12:22:58",
+    "date_gmt": "2026-08-22T03:22:58",
+    "modified": "2026-08-22T12:22:58",
+    "modified_gmt": "2026-08-22T03:22:58",
+    "slug": "%e3%80%8c%e3%83%a9%e3%83%83%e3%83%94%e3%83%b3%e3%82%b0%e3%82%ab%e3%83%bc%e3%81%ab%e7%88%b6%e3%80%8d",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/katsudo/%e3%80%8c%e3%83%a9%e3%83%83%e3%83%94%e3%83%b3%e3%82%b0%e3%82%ab%e3%83%bc%e3%81%ab%e7%88%b6%e3%80%8d/%e3%80%8c%e3%83%a9%e3%83%83%e3%83%94%e3%83%b3%e3%82%b0%e3%82%ab%e3%83%bc%e3%81%ab%e7%88%b6%e3%80%8d/",
+    "title": {
+      "rendered": "「ラッピングカーに父」"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-262",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"212\" src=\"https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-300x212.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-300x212.jpg 300w, https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-700x495.jpg 700w, https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-768x543.jpg 768w, https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-1536x1086.jpg 1536w, https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-2048x1448.jpg 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 2560,
+      "height": 1810,
+      "file": "2024/12/ラッピングカーに父-チラシ表-scaled-1.jpg",
+      "filesize": 605441,
+      "sizes": {
+        "medium": {
+          "file": "ラッピングカーに父-チラシ表-scaled-1-300x212.jpg",
+          "width": 300,
+          "height": 212,
+          "filesize": 23376,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-300x212.jpg"
+        },
+        "large": {
+          "file": "ラッピングカーに父-チラシ表-scaled-1-700x495.jpg",
+          "width": 700,
+          "height": 495,
+          "filesize": 81015,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-700x495.jpg"
+        },
+        "thumbnail": {
+          "file": "ラッピングカーに父-チラシ表-scaled-1-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 11560,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "ラッピングカーに父-チラシ表-scaled-1-768x543.jpg",
+          "width": 768,
+          "height": 543,
+          "filesize": 94571,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-768x543.jpg"
+        },
+        "1536x1536": {
+          "file": "ラッピングカーに父-チラシ表-scaled-1-1536x1086.jpg",
+          "width": 1536,
+          "height": 1086,
+          "filesize": 268081,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-1536x1086.jpg"
+        },
+        "2048x2048": {
+          "file": "ラッピングカーに父-チラシ表-scaled-1-2048x1448.jpg",
+          "width": 2048,
+          "height": 1448,
+          "filesize": 408608,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-2048x1448.jpg"
+        },
+        "post-thumbnail": {
+          "file": "ラッピングカーに父-チラシ表-scaled-1-800x450.jpg",
+          "width": 800,
+          "height": 450,
+          "filesize": 84393,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-800x450.jpg"
+        },
+        "hatakiti-card": {
+          "file": "ラッピングカーに父-チラシ表-scaled-1-480x270.jpg",
+          "width": 480,
+          "height": 270,
+          "filesize": 38757,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1-480x270.jpg"
+        },
+        "full": {
+          "file": "ラッピングカーに父-チラシ表-scaled-1.jpg",
+          "width": 2560,
+          "height": 1810,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": 261,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2024/12/ラッピングカーに父-チラシ表-scaled-1.jpg",
+    "filename": "ラッピングカーに父-チラシ表-scaled-1.jpg",
+    "filesize": 605441
+  },
+  {
+    "id": 264,
+    "date": "2026-08-22T12:23:01",
+    "date_gmt": "2026-08-22T03:23:01",
+    "modified": "2026-08-22T12:23:01",
+    "modified_gmt": "2026-08-22T03:23:01",
+    "slug": "%e5%8a%87%e5%9b%a3%e3%82%a4%e3%83%b4%e3%82%a1%e3%83%8e%e3%83%b4%e3%82%a3%e3%83%83%e3%83%81%e7%ac%ac5%e5%9b%9e%e5%85%ac%e6%bc%94-%e3%80%8cmoscow%e3%80%8d",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/katsudo/%e5%8a%87%e5%9b%a3%e3%82%a4%e3%83%b4%e3%82%a1%e3%83%8e%e3%83%b4%e3%82%a3%e3%83%83%e3%83%81%e7%ac%ac5%e5%9b%9e%e5%85%ac%e6%bc%94-%e3%80%8cmoscow%e3%80%8d/%e5%8a%87%e5%9b%a3%e3%82%a4%e3%83%b4%e3%82%a1%e3%83%8e%e3%83%b4%e3%82%a3%e3%83%83%e3%83%81%e7%ac%ac5%e5%9b%9e%e5%85%ac%e6%bc%94-%e3%80%8cmoscow%e3%80%8d/",
+    "title": {
+      "rendered": "劇団イヴァノヴィッチ第5回公演 「Moscow」"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-264",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2025/03/1734171662558.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"212\" height=\"300\" src=\"https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-212x300.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-212x300.jpg 212w, https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-700x990.jpg 700w, https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-768x1086.jpg 768w, https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-1086x1536.jpg 1086w, https://hatakiti.com/wp-content/uploads/2025/03/1734171662558.jpg 1448w\" sizes=\"auto, (max-width: 212px) 100vw, 212px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1448,
+      "height": 2048,
+      "file": "2025/03/1734171662558.jpg",
+      "filesize": 701627,
+      "sizes": {
+        "medium": {
+          "file": "1734171662558-212x300.jpg",
+          "width": 212,
+          "height": 300,
+          "filesize": 21399,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-212x300.jpg"
+        },
+        "large": {
+          "file": "1734171662558-700x990.jpg",
+          "width": 700,
+          "height": 990,
+          "filesize": 182618,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-700x990.jpg"
+        },
+        "thumbnail": {
+          "file": "1734171662558-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 8176,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "1734171662558-768x1086.jpg",
+          "width": 768,
+          "height": 1086,
+          "filesize": 213444,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-768x1086.jpg"
+        },
+        "1536x1536": {
+          "file": "1734171662558-1086x1536.jpg",
+          "width": 1086,
+          "height": 1536,
+          "filesize": 382995,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-1086x1536.jpg"
+        },
+        "post-thumbnail": {
+          "file": "1734171662558-800x450.jpg",
+          "width": 800,
+          "height": 450,
+          "filesize": 98251,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-800x450.jpg"
+        },
+        "hatakiti-card": {
+          "file": "1734171662558-480x270.jpg",
+          "width": 480,
+          "height": 270,
+          "filesize": 39090,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/1734171662558-480x270.jpg"
+        },
+        "full": {
+          "file": "1734171662558.jpg",
+          "width": 1448,
+          "height": 2048,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/1734171662558.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": 263,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/1734171662558.jpg",
+    "filename": "1734171662558.jpg",
+    "filesize": 701627
+  },
+  {
+    "id": 266,
+    "date": "2026-08-22T12:23:02",
+    "date_gmt": "2026-08-22T03:23:02",
+    "modified": "2026-08-22T12:23:02",
+    "modified_gmt": "2026-08-22T03:23:02",
+    "slug": "%e6%9c%97%e8%aa%ad%e5%8a%87%e3%80%8c%e6%98%a5%e9%9b%b7%e3%80%8d",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/katsudo/%e6%9c%97%e8%aa%ad%e5%8a%87%e3%80%8c%e6%98%a5%e9%9b%b7%e3%80%8d/%e6%9c%97%e8%aa%ad%e5%8a%87%e3%80%8c%e6%98%a5%e9%9b%b7%e3%80%8d/",
+    "title": {
+      "rendered": "朗読劇「春雷」"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-266",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"212\" src=\"https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-300x212.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-300x212.jpg 300w, https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-700x495.jpg 700w, https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-768x543.jpg 768w, https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-1536x1085.jpg 1536w, https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-2048x1447.jpg 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 2560,
+      "height": 1809,
+      "file": "2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1.jpg",
+      "filesize": 436131,
+      "sizes": {
+        "medium": {
+          "file": "9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-300x212.jpg",
+          "width": 300,
+          "height": 212,
+          "filesize": 14911,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-300x212.jpg"
+        },
+        "large": {
+          "file": "9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-700x495.jpg",
+          "width": 700,
+          "height": 495,
+          "filesize": 60794,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-700x495.jpg"
+        },
+        "thumbnail": {
+          "file": "9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 6553,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-768x543.jpg",
+          "width": 768,
+          "height": 543,
+          "filesize": 70852,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-768x543.jpg"
+        },
+        "1536x1536": {
+          "file": "9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-1536x1085.jpg",
+          "width": 1536,
+          "height": 1085,
+          "filesize": 201906,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-1536x1085.jpg"
+        },
+        "2048x2048": {
+          "file": "9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-2048x1447.jpg",
+          "width": 2048,
+          "height": 1447,
+          "filesize": 299742,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-2048x1447.jpg"
+        },
+        "post-thumbnail": {
+          "file": "9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-800x450.jpg",
+          "width": 800,
+          "height": 450,
+          "filesize": 64936,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-800x450.jpg"
+        },
+        "hatakiti-card": {
+          "file": "9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-480x270.jpg",
+          "width": 480,
+          "height": 270,
+          "filesize": 27477,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1-480x270.jpg"
+        },
+        "full": {
+          "file": "9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1.jpg",
+          "width": 2560,
+          "height": 1809,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": 265,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2025/03/9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1.jpg",
+    "filename": "9681acb672806322f596614a7f6ec77410e1b394_jpg-scaled-1.jpg",
+    "filesize": 436131
+  },
+  {
+    "id": 280,
+    "date": "2026-08-23T11:20:05",
+    "date_gmt": "2026-08-23T02:20:05",
+    "modified": "2026-08-23T11:20:05",
+    "modified_gmt": "2026-08-23T02:20:05",
+    "slug": "1778207263949",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/katsudo/%e3%80%8c%e3%81%94%e4%b8%80%e7%b7%92%e3%81%ab%e3%82%b9%e3%83%9e%e3%82%a4%e3%83%ab%e3%81%84%e3%81%8b%e3%81%8c%e3%81%a7%e3%81%99%e3%81%8b%ef%bc%9f%ef%bd%9e%e5%a7%8b%e3%82%81%e3%82%88%e3%81%86%e6%84%8f/attachment/1778207263949/",
+    "title": {
+      "rendered": "1778207263949"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-280",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2026/08/1778207263949.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"212\" src=\"https://hatakiti.com/wp-content/uploads/2026/08/1778207263949-300x212.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2026/08/1778207263949-300x212.jpg 300w, https://hatakiti.com/wp-content/uploads/2026/08/1778207263949-700x495.jpg 700w, https://hatakiti.com/wp-content/uploads/2026/08/1778207263949-768x543.jpg 768w, https://hatakiti.com/wp-content/uploads/2026/08/1778207263949.jpg 928w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 928,
+      "height": 656,
+      "file": "2026/08/1778207263949.jpg",
+      "filesize": 129754,
+      "sizes": {
+        "medium": {
+          "file": "1778207263949-300x212.jpg",
+          "width": 300,
+          "height": 212,
+          "filesize": 28160,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1778207263949-300x212.jpg"
+        },
+        "large": {
+          "file": "1778207263949-700x495.jpg",
+          "width": 700,
+          "height": 495,
+          "filesize": 102785,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1778207263949-700x495.jpg"
+        },
+        "thumbnail": {
+          "file": "1778207263949-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 11936,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1778207263949-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "1778207263949-768x543.jpg",
+          "width": 768,
+          "height": 543,
+          "filesize": 117669,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1778207263949-768x543.jpg"
+        },
+        "post-thumbnail": {
+          "file": "1778207263949-800x450.jpg",
+          "width": 800,
+          "height": 450,
+          "filesize": 105137,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1778207263949-800x450.jpg"
+        },
+        "hatakiti-card": {
+          "file": "1778207263949-480x270.jpg",
+          "width": 480,
+          "height": 270,
+          "filesize": 48874,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1778207263949-480x270.jpg"
+        },
+        "full": {
+          "file": "1778207263949.jpg",
+          "width": 928,
+          "height": 656,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1778207263949.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": 273,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1778207263949.jpg",
+    "filename": "1778207263949.jpg",
+    "filesize": 129754
+  },
+  {
+    "id": 282,
+    "date": "2026-08-23T11:22:48",
+    "date_gmt": "2026-08-23T02:22:48",
+    "modified": "2026-08-23T11:22:48",
+    "modified_gmt": "2026-08-23T02:22:48",
+    "slug": "1748583367723",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/katsudo/%e3%80%8c%e6%8e%83%e9%99%a4%e5%b1%8b%e6%8e%a2%e5%81%b5%e3%80%80%e5%b2%a9%e5%8e%9f%e6%98%8e%e5%a5%88%e3%80%8d/attachment/1748583367723/",
+    "title": {
+      "rendered": "1748583367723"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-282",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-scaled.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"212\" src=\"https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-300x212.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-300x212.jpg 300w, https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-700x495.jpg 700w, https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-768x543.jpg 768w, https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-1536x1086.jpg 1536w, https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-2048x1448.jpg 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 2560,
+      "height": 1810,
+      "file": "2026/08/1748583367723-scaled.jpg",
+      "filesize": 859149,
+      "sizes": {
+        "medium": {
+          "file": "1748583367723-300x212.jpg",
+          "width": 300,
+          "height": 212,
+          "filesize": 20661,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-300x212.jpg"
+        },
+        "large": {
+          "file": "1748583367723-700x495.jpg",
+          "width": 700,
+          "height": 495,
+          "filesize": 97670,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-700x495.jpg"
+        },
+        "thumbnail": {
+          "file": "1748583367723-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 8197,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "1748583367723-768x543.jpg",
+          "width": 768,
+          "height": 543,
+          "filesize": 114174,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-768x543.jpg"
+        },
+        "1536x1536": {
+          "file": "1748583367723-1536x1086.jpg",
+          "width": 1536,
+          "height": 1086,
+          "filesize": 363583,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-1536x1086.jpg"
+        },
+        "2048x2048": {
+          "file": "1748583367723-2048x1448.jpg",
+          "width": 2048,
+          "height": 1448,
+          "filesize": 589244,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-2048x1448.jpg"
+        },
+        "post-thumbnail": {
+          "file": "1748583367723-800x450.jpg",
+          "width": 800,
+          "height": 450,
+          "filesize": 99987,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-800x450.jpg"
+        },
+        "hatakiti-card": {
+          "file": "1748583367723-480x270.jpg",
+          "width": 480,
+          "height": 270,
+          "filesize": 40033,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-480x270.jpg"
+        },
+        "full": {
+          "file": "1748583367723-scaled.jpg",
+          "width": 2560,
+          "height": 1810,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-scaled.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      },
+      "original_image": "1748583367723.jpg"
+    },
+    "post": 281,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/1748583367723-scaled.jpg",
+    "filename": "1748583367723.jpg",
+    "filesize": 859149
+  },
+  {
+    "id": 284,
+    "date": "2026-08-23T11:27:06",
+    "date_gmt": "2026-08-23T02:27:06",
+    "modified": "2026-08-23T11:27:06",
+    "modified_gmt": "2026-08-23T02:27:06",
+    "slug": "banaa_16-92",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/katsudo/%e3%80%8c%e6%9d%b1%e4%ba%aczoom%e3%80%8d/banaa_16-92/",
+    "title": {
+      "rendered": "banaa_16-92"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-284",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"168\" src=\"https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-300x168.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-300x168.jpg 300w, https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-700x392.jpg 700w, https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-768x430.jpg 768w, https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-800x450.jpg 800w, https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-480x270.jpg 480w, https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92.jpg 850w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 850,
+      "height": 476,
+      "file": "2026/08/banaa_16-92.jpg",
+      "filesize": 62755,
+      "sizes": {
+        "medium": {
+          "file": "banaa_16-92-300x168.jpg",
+          "width": 300,
+          "height": 168,
+          "filesize": 13718,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-300x168.jpg"
+        },
+        "large": {
+          "file": "banaa_16-92-700x392.jpg",
+          "width": 700,
+          "height": 392,
+          "filesize": 48937,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-700x392.jpg"
+        },
+        "thumbnail": {
+          "file": "banaa_16-92-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 8867,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "banaa_16-92-768x430.jpg",
+          "width": 768,
+          "height": 430,
+          "filesize": 56298,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-768x430.jpg"
+        },
+        "post-thumbnail": {
+          "file": "banaa_16-92-800x450.jpg",
+          "width": 800,
+          "height": 450,
+          "filesize": 60415,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-800x450.jpg"
+        },
+        "hatakiti-card": {
+          "file": "banaa_16-92-480x270.jpg",
+          "width": 480,
+          "height": 270,
+          "filesize": 28153,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-480x270.jpg"
+        },
+        "full": {
+          "file": "banaa_16-92.jpg",
+          "width": 850,
+          "height": 476,
+          "mime_type": "image/jpeg",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": 283,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92.jpg",
+    "filename": "banaa_16-92.jpg",
+    "filesize": 62755
+  },
+  {
+    "id": 734,
+    "date": "2026-10-02T15:51:48",
+    "date_gmt": "2026-10-02T06:51:48",
+    "modified": "2026-10-02T15:51:48",
+    "modified_gmt": "2026-10-02T06:51:48",
+    "slug": "chatgpt-image-2026%e5%b9%b410%e6%9c%882%e6%97%a5-15_51_06",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/chatgpt-image-2026%e5%b9%b410%e6%9c%882%e6%97%a5-15_51_06/",
+    "title": {
+      "rendered": "ChatGPT Image 2026年10月2日 15_51_06"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-734",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-300x300.png 300w, https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-700x700.png 700w, https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-150x150.png 150w, https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-768x768.png 768w, https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06.png 1254w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1254,
+      "height": 1254,
+      "file": "2026/10/ChatGPT-Image-2026年10月2日-15_51_06.png",
+      "filesize": 2017338,
+      "sizes": {
+        "medium": {
+          "file": "ChatGPT-Image-2026年10月2日-15_51_06-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 145558,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-300x300.png"
+        },
+        "large": {
+          "file": "ChatGPT-Image-2026年10月2日-15_51_06-700x700.png",
+          "width": 700,
+          "height": 700,
+          "filesize": 647791,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-700x700.png"
+        },
+        "thumbnail": {
+          "file": "ChatGPT-Image-2026年10月2日-15_51_06-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 43553,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-150x150.png"
+        },
+        "medium_large": {
+          "file": "ChatGPT-Image-2026年10月2日-15_51_06-768x768.png",
+          "width": 768,
+          "height": 768,
+          "filesize": 763983,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-768x768.png"
+        },
+        "post-thumbnail": {
+          "file": "ChatGPT-Image-2026年10月2日-15_51_06-800x450.png",
+          "width": 800,
+          "height": 450,
+          "filesize": 576415,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-800x450.png"
+        },
+        "hatakiti-card": {
+          "file": "ChatGPT-Image-2026年10月2日-15_51_06-480x270.png",
+          "width": 480,
+          "height": 270,
+          "filesize": 232072,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06-480x270.png"
+        },
+        "full": {
+          "file": "ChatGPT-Image-2026年10月2日-15_51_06.png",
+          "width": 1254,
+          "height": 1254,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": null,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/ChatGPT-Image-2026年10月2日-15_51_06.png",
+    "filename": "ChatGPT-Image-2026年10月2日-15_51_06.png",
+    "filesize": 2017338
+  },
+  {
+    "id": 735,
+    "date": "2026-10-02T15:52:01",
+    "date_gmt": "2026-10-02T06:52:01",
+    "modified": "2026-10-02T15:52:01",
+    "modified_gmt": "2026-10-02T06:52:01",
+    "slug": "cropped-chatgpt-image-2026%e5%b9%b410%e6%9c%882%e6%97%a5-15_51_06-png",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://hatakiti.com/chatgpt-image-2026%e5%b9%b410%e6%9c%882%e6%97%a5-15_51_06/cropped-chatgpt-image-2026%e5%b9%b410%e6%9c%882%e6%97%a5-15_51_06-png/",
+    "title": {
+      "rendered": "cropped-ChatGPT-Image-2026年10月2日-15_51_06.png"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "hatakiti_troupe": "",
+      "hatakiti_direction": "",
+      "hatakiti_script": "",
+      "hatakiti_viewing_date": "",
+      "hatakiti_run_start": "",
+      "hatakiti_run_end": "",
+      "hatakiti_venue": "",
+      "hatakiti_method": "",
+      "hatakiti_director": "",
+      "hatakiti_screenwriter": "",
+      "hatakiti_release_year": "",
+      "hatakiti_cast": ""
+    },
+    "class_list": [
+      "post-735",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-300x300.png 300w, https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-150x150.png 150w, https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-270x270.png 270w, https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-192x192.png 192w, https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-180x180.png 180w, https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-64x64.png 64w, https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-32x32.png 32w, https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06.png 512w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n<p>https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06.png</p>\n"
+    },
+    "caption": {
+      "rendered": "<p>https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06.png</p>\n"
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 512,
+      "height": 512,
+      "file": "2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06.png",
+      "filesize": 372433,
+      "sizes": {
+        "medium": {
+          "file": "cropped-ChatGPT-Image-2026年10月2日-15_51_06-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 144999,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-300x300.png"
+        },
+        "thumbnail": {
+          "file": "cropped-ChatGPT-Image-2026年10月2日-15_51_06-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 43801,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-150x150.png"
+        },
+        "post-thumbnail": {
+          "file": "cropped-ChatGPT-Image-2026年10月2日-15_51_06-512x450.png",
+          "width": 512,
+          "height": 450,
+          "filesize": 366605,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-512x450.png"
+        },
+        "hatakiti-card": {
+          "file": "cropped-ChatGPT-Image-2026年10月2日-15_51_06-480x270.png",
+          "width": 480,
+          "height": 270,
+          "filesize": 226441,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-480x270.png"
+        },
+        "site_icon-270": {
+          "file": "cropped-ChatGPT-Image-2026年10月2日-15_51_06-270x270.png",
+          "width": 270,
+          "height": 270,
+          "filesize": 120859,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-270x270.png"
+        },
+        "site_icon-192": {
+          "file": "cropped-ChatGPT-Image-2026年10月2日-15_51_06-192x192.png",
+          "width": 192,
+          "height": 192,
+          "filesize": 67104,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-192x192.png"
+        },
+        "site_icon-180": {
+          "file": "cropped-ChatGPT-Image-2026年10月2日-15_51_06-180x180.png",
+          "width": 180,
+          "height": 180,
+          "filesize": 59909,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-180x180.png"
+        },
+        "site_icon-64": {
+          "file": "cropped-ChatGPT-Image-2026年10月2日-15_51_06-64x64.png",
+          "width": 64,
+          "height": 64,
+          "filesize": 9998,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-64x64.png"
+        },
+        "site_icon-32": {
+          "file": "cropped-ChatGPT-Image-2026年10月2日-15_51_06-32x32.png",
+          "width": 32,
+          "height": 32,
+          "filesize": 3000,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06-32x32.png"
+        },
+        "full": {
+          "file": "cropped-ChatGPT-Image-2026年10月2日-15_51_06.png",
+          "width": 512,
+          "height": 512,
+          "mime_type": "image/png",
+          "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      }
+    },
+    "post": 734,
+    "source_url": "https://hatakiti.com/wp-content/uploads/2026/10/cropped-ChatGPT-Image-2026年10月2日-15_51_06.png",
+    "filename": "cropped-ChatGPT-Image-2026年10月2日-15_51_06.png",
+    "filesize": 372433
+  }
+]

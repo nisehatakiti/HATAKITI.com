@@ -1,0 +1,54 @@
+{
+  "id": 909,
+  "date": "2026-10-09T10:58:24",
+  "date_gmt": "2026-10-09T01:58:24",
+  "modified": "2026-10-09T10:58:24",
+  "modified_gmt": "2026-10-09T01:58:24",
+  "slug": "%e5%af%8c%e5%a3%ab%e5%90%89%e7%94%b0%e3%83%bb%e5%90%91%e5%8e%9f%e3%81%ae%e7%8b%90%e5%a1%9a",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e5%af%8c%e5%a3%ab%e5%90%89%e7%94%b0%e3%83%bb%e5%90%91%e5%8e%9f%e3%81%ae%e7%8b%90%e5%a1%9a/",
+  "title": {
+    "rendered": "富士吉田・向原の狐塚"
+  },
+  "content": {
+    "rendered": "<p>山梨県富士吉田市向原では、開墾が進んで狐の住む場所がなくなった。狐たちが集まって行き場がないと話し合ったという。祟りを恐れた人々が狐塚を建てて祀ったと伝えられる。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    976,
+    179,
+    974,
+    210,
+    977,
+    975
+  ],
+  "folktale_story_type": [
+    978,
+    763
+  ],
+  "folktale_being": [
+    511
+  ],
+  "class_list": [
+    "post-909",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-976",
+    "folktale_theme-179",
+    "folktale_theme-974",
+    "folktale_theme-210",
+    "folktale_theme-977",
+    "folktale_theme-975",
+    "folktale_story_type-978",
+    "folktale_story_type-763",
+    "folktale_being-511"
+  ],
+  "slug_decoded": "富士吉田・向原の狐塚",
+  "link_decoded": "https://hatakiti.com/minwa/富士吉田・向原の狐塚/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>富士吉田・向原の狐塚</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>山梨県 富士吉田市 向原</dd>\n                                                                <dt>場所</dt><dd>向原 / 狐塚</dd>\n                                                                <dt>分類</dt><dd>塚の由来譚 / 狐の伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>狐</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%8b%95%e7%89%a9%e3%81%ae%e6%a3%b2%e3%81%bf%e5%a0%b4%e6%89%80/\">#動物の棲み場所</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%8b%90/\">#狐</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%8b%90%e5%a1%9a/\">#狐塚</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%a5%9f%e3%82%8a/\">#祟り</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%a5%ad%e7%a5%80/\">#祭祀</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%96%8b%e5%a2%be/\">#開墾</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>開墾で居場所を失った狐たちの祟りを恐れ、人々が狐塚を建てて祀ったという伝承。</p>\n<p><strong>【民話の内容】</strong></p><p>『向原の民俗（上）』に収録された富士吉田市向原の伝承。昔の向原一帯は藪だったが、次第に開けて狐の居場所がなくなった。狐たちは一か所に集まり、行くところがなく困ったと話し合ったという。狐の祟りを恐れた人々は狐塚を建て、狐を祀ったとされる。開発による動物の棲み場所の変化と、祟りを避けるための塚の建立を結びつける地域伝承として記録する。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1310152\" target=\"_blank\" rel=\"noopener nofollow\">Ⅸ口承文芸 §3伝説</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    都留文科大学民俗学研究会（『向原の民俗（上）』）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

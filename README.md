@@ -21,3 +21,13 @@ See `docs/` for the current blueprint (`docs/05-Implementation.md` maps each blu
 ## Implementation
 
 `wp-content/themes/hatakiti` and `wp-content/plugins/hatakiti-core` are a working WordPress theme + companion plugin implementing this blueprint end to end: front page, article/record templates, 観劇記録 / 映画記録 custom post types with structured fields, tag-based theatre-essay organization, search/archives, and the draft-only `/wp-json/hatakiti/v1/draft` endpoint for the future ChatGPT integration. See `docs/05-Implementation.md` for setup steps.
+
+## Live site snapshot
+
+`site-export/` holds a snapshot of the public content currently on https://hatakiti.com (posts, pages, 観劇記録 / 映画記録 / 活動記録, 民話, taxonomies and media files), exported via the public REST API and rendered pages. Refresh it with:
+
+```text
+node tools/export-live-site.mjs
+```
+
+Drafts and private posts are not included. See `site-export/README.md` for counts and an item index.

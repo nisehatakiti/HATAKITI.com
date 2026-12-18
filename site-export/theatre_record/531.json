@@ -1,0 +1,29 @@
+{
+  "id": 531,
+  "date": "2026-09-02T05:08:28",
+  "date_gmt": "2026-09-01T20:08:28",
+  "modified": "2026-09-02T05:08:33",
+  "modified_gmt": "2026-09-01T20:08:33",
+  "slug": "%e3%80%8c%e3%82%b5%e3%83%a0%e3%81%a8%e3%83%8f%e3%83%ad%e3%83%ab%e3%83%89%e3%80%8d",
+  "status": "publish",
+  "type": "theatre_record",
+  "link": "https://hatakiti.com/kangeki/%e3%80%8c%e3%82%b5%e3%83%a0%e3%81%a8%e3%83%8f%e3%83%ad%e3%83%ab%e3%83%89%e3%80%8d/",
+  "featured_media": 0,
+  "template": "",
+  "tags": [
+    136,
+    287
+  ],
+  "class_list": [
+    "post-531",
+    "theatre_record",
+    "type-theatre_record",
+    "status-publish",
+    "hentry",
+    "tag-136",
+    "tag-287"
+  ],
+  "slug_decoded": "「サムとハロルド」",
+  "link_decoded": "https://hatakiti.com/kangeki/「サムとハロルド」/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">観劇記録</div>\n                <h1>「サムとハロルド」</h1>\n            </header>\n\n            \n                <div class=\"hk-record-box\">\n        <dl>\n                            <dt>劇団名</dt><dd>劇団東演</dd>\n                                        <dt>演出</dt><dd>西川伸廣</dd>\n                                        <dt>脚本</dt><dd>アソル・フガート（翻訳：安達紫帆）</dd>\n                                        <dt>観劇日</dt><dd>2026-03-20</dd>\n                                        <dt>公演期間</dt><dd>2026-03-13 ～ 2026-03-22</dd>\n                                        <dt>劇場</dt><dd>東演パラータ</dd>\n                                        <dt>観劇方法</dt><dd><span class=\"hk-method-badge\">劇場</span></dd>\n                    </dl>\n    </div>\n                <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">HATAKITIの感想</h2>\n            <div class=\"hk-article-body\">\n                <p>知り合いの星野さんからの誘いで観劇。<br />\n人種差別はよろしくないですね。<br />\n3人芝居でしたが見ごたえがありました。</p>\n            </div>\n\n            <hr class=\"hk-divider\">    <div class=\"hk-article-tags\">\n        <ul class=\"hk-tag-list\">\n                            <li><a href=\"https://hatakiti.com/tag/2026%e5%b9%b4/\">#2026年</a></li>\n                            <li><a href=\"https://hatakiti.com/tag/%e6%9d%b1%e6%bc%94%e3%83%91%e3%83%a9%e3%83%bc%e3%82%bf/\">#東演パラータ</a></li>\n                    </ul>\n    </div>\n            </article>"
+}

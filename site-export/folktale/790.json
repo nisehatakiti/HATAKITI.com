@@ -1,0 +1,50 @@
+{
+  "id": 790,
+  "date": "2026-10-09T10:57:24",
+  "date_gmt": "2026-10-09T01:57:24",
+  "modified": "2026-10-09T10:57:24",
+  "modified_gmt": "2026-10-09T01:57:24",
+  "slug": "%e9%81%a0%e9%87%8e%e3%83%bb%e5%ba%a7%e6%95%b7%e7%ab%a5%e5%ad%90%e3%81%ae%e4%bc%9d%e6%89%bf",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e9%81%a0%e9%87%8e%e3%83%bb%e5%ba%a7%e6%95%b7%e7%ab%a5%e5%ad%90%e3%81%ae%e4%bc%9d%e6%89%bf/",
+  "title": {
+    "rendered": "遠野・座敷童子の伝承"
+  },
+  "content": {
+    "rendered": "<p>岩手県遠野地方を含む東北各地では、家に住み着く子どもの姿の存在を座敷童子と呼び、家の繁栄と結び付けて語る伝承がある。遠野の伝承として知られるが、個々の家・話型を混同しないよう個別資料による確認が必要である。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    728,
+    729,
+    727,
+    730
+  ],
+  "folktale_story_type": [
+    151,
+    731
+  ],
+  "folktale_being": [
+    732
+  ],
+  "class_list": [
+    "post-790",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-728",
+    "folktale_theme-729",
+    "folktale_theme-727",
+    "folktale_theme-730",
+    "folktale_story_type-151",
+    "folktale_story_type-731",
+    "folktale_being-732"
+  ],
+  "slug_decoded": "遠野・座敷童子の伝承",
+  "link_decoded": "https://hatakiti.com/minwa/遠野・座敷童子の伝承/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>遠野・座敷童子の伝承</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>岩手県 遠野市 遠野地方</dd>\n                                                                                    <dt>分類</dt><dd>地域伝承 / 家の怪異伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>座敷童子</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%ae%b6%e3%81%ae%e5%ae%88%e8%ad%b7/\">#家の守護</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%ae%b6%e9%81%8b/\">#家運</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%ba%a7%e6%95%b7%e7%ab%a5%e5%ad%90/\">#座敷童子</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%b9%81%e6%a0%84/\">#繁栄</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>座敷童子は家に住み着く子どもの姿の存在とされ、姿を見たり気配を感じたりした家は栄えると語られることがある。地域や家ごとに語りの内容は異なる。</p>\n<p><strong>【民話の内容】</strong></p><p>遠野地方の民俗伝承として知られる座敷童子は、家の中にいる子どもの姿の存在として語られ、家運や繁栄と結び付けられる場合がある。ただし、座敷童子は遠野だけに限られる存在ではなく、伝承の内容も一様ではない。このレコードは地域の伝承群を示す入口として扱い、特定の家屋や個別の怪異談を確定するものではない。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://tonojikan.jp/\" target=\"_blank\" rel=\"noopener nofollow\">遠野物語と座敷童子に関する地域資料</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    遠野市立博物館（公式案内）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

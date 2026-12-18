@@ -1,0 +1,44 @@
+{
+  "id": 751,
+  "date": "2026-10-09T10:57:04",
+  "date_gmt": "2026-10-09T01:57:04",
+  "modified": "2026-10-09T10:57:04",
+  "modified_gmt": "2026-10-09T01:57:04",
+  "slug": "%e9%9d%92%e6%a3%ae%e3%83%bb%e6%81%90%e5%b1%b1%e3%81%ae%e7%8b%97%e8%b3%93%e3%83%bb%e5%a4%a9%e7%8b%97",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e9%9d%92%e6%a3%ae%e3%83%bb%e6%81%90%e5%b1%b1%e3%81%ae%e7%8b%97%e8%b3%93%e3%83%bb%e5%a4%a9%e7%8b%97/",
+  "title": {
+    "rendered": "青森・恐山の狗賓・天狗"
+  },
+  "content": {
+    "rendered": "<p>青森県恐山の明神堂では、女人が入ると雨が降るのは狗賓の仕業とされ、夕闇には白衣の天狗が現れて舞うという伝承が記録されている。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    616
+  ],
+  "folktale_story_type": [
+    151,
+    485
+  ],
+  "folktale_being": [
+    617
+  ],
+  "class_list": [
+    "post-751",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-616",
+    "folktale_story_type-151",
+    "folktale_story_type-485",
+    "folktale_being-617"
+  ],
+  "slug_decoded": "青森・恐山の狗賓・天狗",
+  "link_decoded": "https://hatakiti.com/minwa/青森・恐山の狗賓・天狗/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>青森・恐山の狗賓・天狗</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>青森県 むつ市・恐山</dd>\n                                                                <dt>場所</dt><dd>むつ市・恐山</dd>\n                                                                <dt>分類</dt><dd>地域伝承 / 怪異伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>明神堂</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%98%8e%e7%a5%9e%e5%a0%82/\">#明神堂</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>青森県恐山の明神堂では、女人が入ると雨が降るのは狗賓の仕業とされ、夕闇には白衣の天狗が現れて舞うという伝承が記録されている。</p>\n<p><strong>【民話の内容】</strong></p><p>青森県恐山の明神堂では、女人が入ると雨が降るのは狗賓の仕業とされ、夕闇には白衣の天狗が現れて舞うという伝承が記録されている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/YoukaiDB/\" target=\"_blank\" rel=\"noopener nofollow\">国際日本文化研究センター 怪異・妖怪伝承データベース</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国際日本文化研究センター                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

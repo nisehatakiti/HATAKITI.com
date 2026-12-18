@@ -1,0 +1,52 @@
+{
+  "id": 865,
+  "date": "2026-10-09T10:58:02",
+  "date_gmt": "2026-10-09T01:58:02",
+  "modified": "2026-10-09T10:58:02",
+  "modified_gmt": "2026-10-09T01:58:02",
+  "slug": "%e8%b6%8a%e7%94%9f%e3%83%bb%e7%8b%90%e3%81%ab%e8%bf%b7%e3%82%8f%e3%81%95%e3%82%8c%e3%81%9f%e5%8f%82%e8%a9%a3%e4%ba%ba",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e8%b6%8a%e7%94%9f%e3%83%bb%e7%8b%90%e3%81%ab%e8%bf%b7%e3%82%8f%e3%81%95%e3%82%8c%e3%81%9f%e5%8f%82%e8%a9%a3%e4%ba%ba/",
+  "title": {
+    "rendered": "越生・狐に迷わされた参詣人"
+  },
+  "content": {
+    "rendered": "<p>埼玉県越生の伝承。毎月28日に川越の不動様へ参詣していた人が、ある早朝に道に迷った。狐が出る場所だと思い出し、腰の火打石で火を点けると夜が明け始め、同じ山中をぐるぐる回っていたことに気づいたという。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    912,
+    584,
+    911,
+    179,
+    812
+  ],
+  "folktale_story_type": [
+    183,
+    815
+  ],
+  "folktale_being": [
+    511
+  ],
+  "class_list": [
+    "post-865",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-912",
+    "folktale_theme-584",
+    "folktale_theme-911",
+    "folktale_theme-179",
+    "folktale_theme-812",
+    "folktale_story_type-183",
+    "folktale_story_type-815",
+    "folktale_being-511"
+  ],
+  "slug_decoded": "越生・狐に迷わされた参詣人",
+  "link_decoded": "https://hatakiti.com/minwa/越生・狐に迷わされた参詣人/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>越生・狐に迷わされた参詣人</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>埼玉県 越生町</dd>\n                                                                <dt>場所</dt><dd>川越の不動様</dd>\n                                                                <dt>分類</dt><dd>狐伝承 / 道迷い譚</dd>\n                                                                <dt>登場人物・存在</dt><dd>参詣人 / 狐</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%8f%82%e8%a9%a3/\">#参詣</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%b1%b1/\">#山</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%81%ab%e6%89%93%e7%9f%b3/\">#火打石</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%8b%90/\">#狐</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%81%93%e8%bf%b7%e3%81%84/\">#道迷い</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>不動参詣の道中で迷った人が、狐の出る場所だと思い出して火打石を使うと、同じ山中を巡っていたことに気づいたという話。</p>\n<p><strong>【民話の内容】</strong></p><p>新井良輔「越生の妖怪ばなし」に収録された伝承。曽祖父は毎月28日に川越の不動様へ欠かさず参詣していたが、ある日の早朝、道に迷ってしまった。その辺りは狐が出る場所だと思い出し、腰の火打石で火を点けると、夜はたちまち明け始め、同じ山中をぐるぐる回っていたことに気づいたという。狐の仕業と考えられた道迷いの話として記録する。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0030371\" target=\"_blank\" rel=\"noopener nofollow\">越生の妖怪ばなし</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    山村民俗の会（『あしなか』通巻201号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

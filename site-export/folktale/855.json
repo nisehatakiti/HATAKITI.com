@@ -1,0 +1,48 @@
+{
+  "id": 855,
+  "date": "2026-10-09T10:57:57",
+  "date_gmt": "2026-10-09T01:57:57",
+  "modified": "2026-10-09T10:57:57",
+  "modified_gmt": "2026-10-09T01:57:57",
+  "slug": "%e5%b2%a1%e5%b1%b1%e3%83%bb%e5%a4%a7%e5%b1%b1%e8%b5%a4%e6%9d%be%e6%b1%a0%e3%81%ae%e5%a4%a7%e8%9b%87%e3%81%a8%e9%9b%a8%e4%b9%9e%e3%81%84",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e5%b2%a1%e5%b1%b1%e3%83%bb%e5%a4%a7%e5%b1%b1%e8%b5%a4%e6%9d%be%e6%b1%a0%e3%81%ae%e5%a4%a7%e8%9b%87%e3%81%a8%e9%9b%a8%e4%b9%9e%e3%81%84/",
+  "title": {
+    "rendered": "岡山・大山赤松池の大蛇と雨乞い"
+  },
+  "content": {
+    "rendered": "<p>岡山県の伝承では、雨乞いで酒を入れた五升樽を大山赤松池へ投げ込むと、池の大蛇が酒を飲んで樽を空にする。池の水を樽に入れて村へ持ち帰ると大雨が降るといわれた。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    624,
+    562
+  ],
+  "folktale_story_type": [
+    151,
+    626,
+    565
+  ],
+  "folktale_being": [
+    627
+  ],
+  "class_list": [
+    "post-855",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-624",
+    "folktale_theme-562",
+    "folktale_story_type-151",
+    "folktale_story_type-626",
+    "folktale_story_type-565",
+    "folktale_being-627"
+  ],
+  "slug_decoded": "岡山・大山赤松池の大蛇と雨乞い",
+  "link_decoded": "https://hatakiti.com/minwa/岡山・大山赤松池の大蛇と雨乞い/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>岡山・大山赤松池の大蛇と雨乞い</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>岡山県 岡山県内 大山赤松池</dd>\n                                                                <dt>場所</dt><dd>大山赤松池</dd>\n                                                                <dt>分類</dt><dd>地域伝承 / 水辺伝承 / 雨乞い伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>大蛇</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a4%a7%e8%9b%87/\">#大蛇</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%9b%a8%e4%b9%9e%e3%81%84/\">#雨乞い</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>岡山県の伝承では、雨乞いで酒を入れた五升樽を大山赤松池へ投げ込むと、池の大蛇が酒を飲んで樽を空にする。池の水を樽に入れて村へ持ち帰ると大雨が降るといわれた。</p>\n<p><strong>【民話の内容】</strong></p><p>岡山県の伝承では、雨乞いで酒を入れた五升樽を大山赤松池へ投げ込むと、池の大蛇が酒を飲んで樽を空にする。池の水を樽に入れて村へ持ち帰ると大雨が降るといわれた。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=2360999\" target=\"_blank\" rel=\"noopener nofollow\">国際日本文化研究センター 怪異・妖怪伝承データベース</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国際日本文化研究センター                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

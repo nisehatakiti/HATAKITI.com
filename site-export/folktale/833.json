@@ -1,0 +1,52 @@
+{
+  "id": 833,
+  "date": "2026-10-09T10:57:46",
+  "date_gmt": "2026-10-09T01:57:46",
+  "modified": "2026-10-09T10:57:46",
+  "modified_gmt": "2026-10-09T01:57:46",
+  "slug": "%e5%8c%97%e6%9c%89%e9%a6%ac%e3%83%bb%e8%8b%a5%e8%80%85%e3%81%a8%e6%80%a7%e6%82%aa%e7%8b%90",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e5%8c%97%e6%9c%89%e9%a6%ac%e3%83%bb%e8%8b%a5%e8%80%85%e3%81%a8%e6%80%a7%e6%82%aa%e7%8b%90/",
+  "title": {
+    "rendered": "北有馬・若者と性悪狐"
+  },
+  "content": {
+    "rendered": "<p>長崎県南島原市の旧北有馬町では、性悪な狐をだまそうとした若者が、狐の化けた姿を見破り、何度も策略を使って捕らえたという話が記録されている。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    610,
+    558,
+    179,
+    792
+  ],
+  "folktale_story_type": [
+    518,
+    148,
+    763
+  ],
+  "folktale_being": [
+    835
+  ],
+  "class_list": [
+    "post-833",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-610",
+    "folktale_theme-558",
+    "folktale_theme-179",
+    "folktale_theme-792",
+    "folktale_story_type-518",
+    "folktale_story_type-148",
+    "folktale_story_type-763",
+    "folktale_being-835"
+  ],
+  "slug_decoded": "北有馬・若者と性悪狐",
+  "link_decoded": "https://hatakiti.com/minwa/北有馬・若者と性悪狐/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>北有馬・若者と性悪狐</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>長崎県 南島原市（旧南高来郡北有馬町） 北有馬</dd>\n                                                                                    <dt>分類</dt><dd>化かし話 / 昔話 / 狐の伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>若者 / 性悪狐</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%8c%96%e3%81%91%e3%82%8b/\">#化ける</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a4%89%e5%8c%96/\">#変化</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%8b%90/\">#狐</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%9f%a5%e6%81%b5%e6%af%94%e3%81%b9/\">#知恵比べ</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>北有馬で、若者が人を化かす狐を逆にだまそうとする。狐は父親や位牌に化けて逃れようとするが、若者はさらに策略を重ねて捕らえたという。</p>\n<p><strong>【民話の内容】</strong></p><p>榊木敏「伝説の島原（三）」に記録された北有馬の狐話。性悪な狐を化かそうと若者が策略を練り、家にいない父親を迎えに行くように見せかけ、狐を馬の背に括り付けて連れ帰った。狐は釜でゆでられそうになると位牌に化けて逃れようとするが、若者はさらにだまして捕らえ、最後には釜で煮殺したという。狐の変化と人間側の知恵比べを中心とする昔話として登録する。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230064\" target=\"_blank\" rel=\"noopener nofollow\">伝説の島原（三）</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    三元社（『旅と伝説』2巻6号・通巻18号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

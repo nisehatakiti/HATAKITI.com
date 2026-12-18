@@ -1,0 +1,54 @@
+{
+  "id": 187,
+  "date": "2023-02-02T18:06:33",
+  "date_gmt": "2023-02-02T09:06:33",
+  "modified": "2023-02-02T18:17:25",
+  "modified_gmt": "2023-02-02T09:17:25",
+  "slug": "187-2",
+  "status": "publish",
+  "type": "page",
+  "link": "https://hatakiti.com/187-2/",
+  "title": {
+    "rendered": ""
+  },
+  "content": {
+    "rendered": "\n<div class=\"wp-block-query is-layout-flow wp-block-query-is-layout-flow\">\n\n\n\n<div class=\"wp-block-query-no-results\">\n\n<p class=\"wp-block-paragraph\"></p>\n\n</div></div>\n",
+    "protected": false
+  },
+  "excerpt": {
+    "rendered": "",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "hatakiti_troupe": "",
+    "hatakiti_direction": "",
+    "hatakiti_script": "",
+    "hatakiti_viewing_date": "",
+    "hatakiti_run_start": "",
+    "hatakiti_run_end": "",
+    "hatakiti_venue": "",
+    "hatakiti_method": "",
+    "hatakiti_director": "",
+    "hatakiti_screenwriter": "",
+    "hatakiti_release_year": "",
+    "hatakiti_cast": "",
+    "footnotes": ""
+  },
+  "class_list": [
+    "post-187",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "slug_decoded": "187-2",
+  "link_decoded": "https://hatakiti.com/187-2/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <h1></h1>\n            </header>\n\n            \n            <div class=\"hk-article-body\">\n                \n<div class=\"wp-block-query is-layout-flow wp-block-query-is-layout-flow\">\n\n\n\n<div class=\"wp-block-query-no-results\">\n\n<p class=\"wp-block-paragraph\"></p>\n\n</div></div>\n            </div>\n\n                    </article>"
+}

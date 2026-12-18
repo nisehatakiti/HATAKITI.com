@@ -1,0 +1,29 @@
+{
+  "id": 538,
+  "date": "2026-09-02T05:57:48",
+  "date_gmt": "2026-09-01T20:57:48",
+  "modified": "2026-09-02T05:57:48",
+  "modified_gmt": "2026-09-01T20:57:48",
+  "slug": "%e3%80%8c%e3%82%b7%e3%83%b3%e3%83%87%e3%83%ac%e3%83%a9%e3%82%b7%e3%83%a5%e3%83%bc%e3%83%bb%e3%82%a4%e3%83%b3%e3%83%bb%ef%bd%81%ef%bd%8d%e3%80%8d",
+  "status": "publish",
+  "type": "theatre_record",
+  "link": "https://hatakiti.com/kangeki/%e3%80%8c%e3%82%b7%e3%83%b3%e3%83%87%e3%83%ac%e3%83%a9%e3%82%b7%e3%83%a5%e3%83%bc%e3%83%bb%e3%82%a4%e3%83%b3%e3%83%bb%ef%bd%81%ef%bd%8d%e3%80%8d/",
+  "featured_media": 0,
+  "template": "",
+  "tags": [
+    126,
+    114
+  ],
+  "class_list": [
+    "post-538",
+    "theatre_record",
+    "type-theatre_record",
+    "status-publish",
+    "hentry",
+    "tag-126",
+    "tag-airstudio"
+  ],
+  "slug_decoded": "「シンデレラシュー・イン・ａｍ」",
+  "link_decoded": "https://hatakiti.com/kangeki/「シンデレラシュー・イン・ａｍ」/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">観劇記録</div>\n                <h1>「シンデレラシュー・イン・ＡＭ」</h1>\n            </header>\n\n            \n                <div class=\"hk-record-box\">\n        <dl>\n                            <dt>劇団名</dt><dd>MIRAI×Airstudio</dd>\n                                        <dt>演出</dt><dd>佐藤響</dd>\n                                        <dt>脚本</dt><dd>ｎａｋｏ．(ナコノアトリエ)</dd>\n                                        <dt>観劇日</dt><dd>2025-12-18</dd>\n                                        <dt>公演期間</dt><dd>2025-12-18 ～ 2025-12-22</dd>\n                                        <dt>劇場</dt><dd>AirStudio</dd>\n                                        <dt>観劇方法</dt><dd><span class=\"hk-method-badge\">劇場</span></dd>\n                    </dl>\n    </div>\n                <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">HATAKITIの感想</h2>\n            <div class=\"hk-article-body\">\n                <p>事務所の皆さんが出演するので観劇。<br />\n深夜から朝までやってる飲み屋があったら行ってみたい。</p>\n            </div>\n\n            <hr class=\"hk-divider\">    <div class=\"hk-article-tags\">\n        <ul class=\"hk-tag-list\">\n                            <li><a href=\"https://hatakiti.com/tag/2025%e5%b9%b4/\">#2025年</a></li>\n                            <li><a href=\"https://hatakiti.com/tag/airstudio/\">#AirStudio</a></li>\n                    </ul>\n    </div>\n            </article>"
+}

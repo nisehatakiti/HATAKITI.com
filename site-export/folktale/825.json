@@ -1,0 +1,49 @@
+{
+  "id": 825,
+  "date": "2026-10-09T10:57:42",
+  "date_gmt": "2026-10-09T01:57:42",
+  "modified": "2026-10-09T10:57:42",
+  "modified_gmt": "2026-10-09T01:57:42",
+  "slug": "%e9%95%b7%e9%87%8e%e3%81%ae%e3%83%87%e3%83%bc%e3%83%a9%e3%83%9c%e3%83%83%e3%83%81%e3%83%a3",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e9%95%b7%e9%87%8e%e3%81%ae%e3%83%87%e3%83%bc%e3%83%a9%e3%83%9c%e3%83%83%e3%83%81%e3%83%a3/",
+  "title": {
+    "rendered": "長野のデーラボッチャ"
+  },
+  "content": {
+    "rendered": "<p>長野県にはデーラボッチャが山を運び、足跡や背負った土などが山・岩・窪地になったとする複数の伝承が記録されている。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    676,
+    809,
+    584,
+    677,
+    678
+  ],
+  "folktale_story_type": [
+    682,
+    681
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-825",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-676",
+    "folktale_theme-809",
+    "folktale_theme-584",
+    "folktale_theme-677",
+    "folktale_theme-678",
+    "folktale_story_type-682",
+    "folktale_story_type-681"
+  ],
+  "slug_decoded": "長野のデーラボッチャ",
+  "link_decoded": "https://hatakiti.com/minwa/長野のデーラボッチャ/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>長野のデーラボッチャ</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>長野県 松本市ほか 松本・安曇野・塩尻周辺</dd>\n                                                                <dt>場所</dt><dd>室山・背負山・中山・足跡伝承地</dd>\n                                                                <dt>分類</dt><dd>地形由来伝承 / 巨人伝説</dd>\n                                                        </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e3%83%80%e3%82%a4%e3%83%80%e3%83%a9%e3%83%9c%e3%83%83%e3%83%81/\">#ダイダラボッチ</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%9c%b0%e5%bd%a2%e7%94%b1%e6%9d%a5/\">#地形由来</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%b1%b1/\">#山</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%b7%a8%e4%ba%ba/\">#巨人</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%b6%b3%e8%b7%a1/\">#足跡</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>長野県の伝承では、デーラボッチャが山を担いで運び、室山を作った、背負子の土が背中という山になった、草履の土を払った場所が中山になった、足跡が各地の窪地になったなど、巨人の身体や行動を地形に結び付ける話が複数記録されている。</p>\n<p><strong>【民話の内容】</strong></p><p>長野県の伝承では、デーラボッチャが山を担いで運び、室山を作った、背負子の土が背中という山になった、草履の土を払った場所が中山になった、足跡が各地の窪地になったなど、巨人の身体や行動を地形に結び付ける話が複数記録されている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=C2030411-000\" target=\"_blank\" rel=\"noopener nofollow\">デイラボッチ・デーラボッチャ等</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国際日本文化研究センター                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

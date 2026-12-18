@@ -1,0 +1,54 @@
+{
+  "id": 73,
+  "date": "2023-01-23T15:06:06",
+  "date_gmt": "2023-01-23T06:06:06",
+  "modified": "2023-01-23T15:06:06",
+  "modified_gmt": "2023-01-23T06:06:06",
+  "slug": "%e8%87%aa%e5%b7%b1%e7%b4%b9%e4%bb%8b",
+  "status": "publish",
+  "type": "page",
+  "link": "https://hatakiti.com/%e8%87%aa%e5%b7%b1%e7%b4%b9%e4%bb%8b/",
+  "title": {
+    "rendered": "自己紹介"
+  },
+  "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">名前：hatakiti</p>\n\n\n\n<p class=\"wp-block-paragraph\">出身地：千葉県</p>\n\n\n\n<p class=\"wp-block-paragraph\">好きなもの：アニメ・漫画・映画・演劇・音楽</p>\n",
+    "protected": false
+  },
+  "excerpt": {
+    "rendered": "<p>名前：hatakiti 出身地：千葉県 好きなもの：アニメ・漫画・映画・演劇・音楽</p>\n",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "hatakiti_troupe": "",
+    "hatakiti_direction": "",
+    "hatakiti_script": "",
+    "hatakiti_viewing_date": "",
+    "hatakiti_run_start": "",
+    "hatakiti_run_end": "",
+    "hatakiti_venue": "",
+    "hatakiti_method": "",
+    "hatakiti_director": "",
+    "hatakiti_screenwriter": "",
+    "hatakiti_release_year": "",
+    "hatakiti_cast": "",
+    "footnotes": ""
+  },
+  "class_list": [
+    "post-73",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "slug_decoded": "自己紹介",
+  "link_decoded": "https://hatakiti.com/自己紹介/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <h1>自己紹介</h1>\n            </header>\n\n            \n            <div class=\"hk-article-body\">\n                \n<p class=\"wp-block-paragraph\">名前：hatakiti</p>\n\n\n\n<p class=\"wp-block-paragraph\">出身地：千葉県</p>\n\n\n\n<p class=\"wp-block-paragraph\">好きなもの：アニメ・漫画・映画・演劇・音楽</p>\n            </div>\n\n                    </article>"
+}

@@ -1,0 +1,29 @@
+{
+  "id": 274,
+  "date": "2026-08-23T10:18:57",
+  "date_gmt": "2026-08-23T01:18:57",
+  "modified": "2026-08-23T10:38:32",
+  "modified_gmt": "2026-08-23T01:38:32",
+  "slug": "%e3%80%8c%e3%81%82%e3%81%98%e3%81%95%e3%81%84%e3%81%ae%e8%a8%98%e3%80%8d",
+  "status": "publish",
+  "type": "theatre_record",
+  "link": "https://hatakiti.com/kangeki/%e3%80%8c%e3%81%82%e3%81%98%e3%81%95%e3%81%84%e3%81%ae%e8%a8%98%e3%80%8d/",
+  "featured_media": 0,
+  "template": "",
+  "tags": [
+    136,
+    143
+  ],
+  "class_list": [
+    "post-274",
+    "theatre_record",
+    "type-theatre_record",
+    "status-publish",
+    "hentry",
+    "tag-136",
+    "tag-143"
+  ],
+  "slug_decoded": "「あじさいの記」",
+  "link_decoded": "https://hatakiti.com/kangeki/「あじさいの記」/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">観劇記録</div>\n                <h1>「あじさいの記」</h1>\n            </header>\n\n            \n                <div class=\"hk-record-box\">\n        <dl>\n                            <dt>劇団名</dt><dd>演劇ユニット夢桟敷</dd>\n                                        <dt>演出</dt><dd>妹尾江身子</dd>\n                                        <dt>脚本</dt><dd>妹尾江身子</dd>\n                                        <dt>観劇日</dt><dd>2026-05-23</dd>\n                                        <dt>公演期間</dt><dd>2026-05-23 ～ 2026-05-24</dd>\n                                        <dt>劇場</dt><dd>ムーブホール</dd>\n                                        <dt>観劇方法</dt><dd><span class=\"hk-method-badge\">劇場</span></dd>\n                    </dl>\n    </div>\n                <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">HATAKITIの感想</h2>\n            <div class=\"hk-article-body\">\n                <p>事務所の知人が出演するので観劇。<br />\n時代ものでした。<br />\n着物着て芝居したいな。</p>\n            </div>\n\n            <hr class=\"hk-divider\">    <div class=\"hk-article-tags\">\n        <ul class=\"hk-tag-list\">\n                            <li><a href=\"https://hatakiti.com/tag/2026%e5%b9%b4/\">#2026年</a></li>\n                            <li><a href=\"https://hatakiti.com/tag/%e3%83%a0%e3%83%bc%e3%83%96%e3%83%9b%e3%83%bc%e3%83%ab/\">#ムーブホール</a></li>\n                    </ul>\n    </div>\n            </article>"
+}

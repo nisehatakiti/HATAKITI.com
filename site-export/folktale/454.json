@@ -1,0 +1,50 @@
+{
+  "id": 454,
+  "date": "2026-08-26T21:48:04",
+  "date_gmt": "2026-08-26T12:48:04",
+  "modified": "2026-08-26T21:48:04",
+  "modified_gmt": "2026-08-26T12:48:04",
+  "slug": "%e8%9b%87%e3%81%ae%e6%b3%a1%e3%81%a8%e3%82%8a",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e8%9b%87%e3%81%ae%e6%b3%a1%e3%81%a8%e3%82%8a/",
+  "title": {
+    "rendered": "蛇の泡とり"
+  },
+  "content": {
+    "rendered": "<p>千葉県立図書館の浦安市民話索引で『浦安の世間話』と『浦安の昔ばなし』の双方への収録を確認。本文未確認のため、題名から筋や『ヒャッケンノイリ』の意味は補完しない。浦安市バッチ001（urayasu/2026-08-batch-001）にも同一record_idの重複recordが存在したため、本recordへ統合し、当該バッチ側は削除・deduplicated_records化した（2026-08-26）。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    277,
+    223,
+    158,
+    274,
+    270
+  ],
+  "folktale_story_type": [
+    149
+  ],
+  "folktale_being": [
+    271
+  ],
+  "class_list": [
+    "post-454",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-277",
+    "folktale_theme-223",
+    "folktale_theme-158",
+    "folktale_theme-274",
+    "folktale_theme-270",
+    "folktale_story_type-149",
+    "folktale_being-271"
+  ],
+  "slug_decoded": "蛇の泡とり",
+  "link_decoded": "https://hatakiti.com/minwa/蛇の泡とり/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>蛇の泡とり</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>千葉県 浦安市</dd>\n                                                                <dt>場所</dt><dd>当代島 / 堀江</dd>\n                                                                <dt>分類</dt><dd>民話</dd>\n                                                                <dt>登場人物・存在</dt><dd>蛇</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%9c%b0%e5%9f%9f%e4%bc%9d%e6%89%bf/\">#地域伝承</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%80%aa%e7%95%b0/\">#怪異</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b0%b4%e8%be%ba/\">#水辺</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b0%b4%e8%be%ba%e4%bc%9d%e6%89%bf/\">#水辺伝承</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%9b%87%e4%bc%9d%e6%89%bf/\">#蛇伝承</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p>この民話は現在、詳しい内容を調査中です。資料に収録されていることは確認されています。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html\" target=\"_blank\" rel=\"noopener nofollow\">千葉県立図書館 千葉県の民話資料一覧 浦安市</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    参照日: 2026-08-26                                </div>\n                            </div>\n                        </li>\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://ndlsearch.ndl.go.jp/books/R100000002-I000002197466\" target=\"_blank\" rel=\"noopener nofollow\">浦安の世間話 : 前田治郎助の語り 国立国会図書館サーチ</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    参照日: 2026-08-26                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

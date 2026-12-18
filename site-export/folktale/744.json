@@ -1,0 +1,44 @@
+{
+  "id": 744,
+  "date": "2026-10-09T10:57:01",
+  "date_gmt": "2026-10-09T01:57:01",
+  "modified": "2026-10-09T10:57:01",
+  "modified_gmt": "2026-10-09T01:57:01",
+  "slug": "%e8%b1%8a%e6%a0%b9%e3%83%bb%e9%ad%9a%e3%82%92%e5%b1%8a%e3%81%91%e3%82%8b%e6%b2%b3%e7%ab%a5",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e8%b1%8a%e6%a0%b9%e3%83%bb%e9%ad%9a%e3%82%92%e5%b1%8a%e3%81%91%e3%82%8b%e6%b2%b3%e7%ab%a5/",
+  "title": {
+    "rendered": "豊根・魚を届ける河童"
+  },
+  "content": {
+    "rendered": "<p>愛知県北設楽郡豊根村では、青淵の河童が農作業を手伝い、来客時にはアメノウオを二尾ずつ届けたという。河童が使ったとされる器も伝わるという記録がある。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    157
+  ],
+  "folktale_story_type": [
+    151,
+    485
+  ],
+  "folktale_being": [
+    159
+  ],
+  "class_list": [
+    "post-744",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-157",
+    "folktale_story_type-151",
+    "folktale_story_type-485",
+    "folktale_being-159"
+  ],
+  "slug_decoded": "豊根・魚を届ける河童",
+  "link_decoded": "https://hatakiti.com/minwa/豊根・魚を届ける河童/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>豊根・魚を届ける河童</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>愛知県 北設楽郡豊根村 青淵・田原家</dd>\n                                                                <dt>場所</dt><dd>青淵・田原家</dd>\n                                                                <dt>分類</dt><dd>地域伝承 / 怪異伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>河童</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b2%b3%e7%ab%a5/\">#河童</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>愛知県北設楽郡豊根村では、青淵の河童が農作業を手伝い、来客時にはアメノウオを二尾ずつ届けたという。河童が使ったとされる器も伝わるという記録がある。</p>\n<p><strong>【民話の内容】</strong></p><p>愛知県北設楽郡豊根村では、青淵の河童が農作業を手伝い、来客時にはアメノウオを二尾ずつ届けたという。河童が使ったとされる器も伝わるという記録がある。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1140644\" target=\"_blank\" rel=\"noopener nofollow\">国際日本文化研究センター 怪異・妖怪伝承データベース</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国際日本文化研究センター                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

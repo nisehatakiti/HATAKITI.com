@@ -1,0 +1,31 @@
+{
+  "id": 537,
+  "date": "2026-09-02T05:50:59",
+  "date_gmt": "2026-09-01T20:50:59",
+  "modified": "2026-09-02T05:50:59",
+  "modified_gmt": "2026-09-01T20:50:59",
+  "slug": "%e3%80%8c%e6%ad%93%e5%96%9c%e3%81%ae%e6%ad%8c-%e3%82%88%e3%82%8d%e3%81%93%e3%81%b3%e3%81%ae%e3%81%86%e3%81%9f%e3%80%8d",
+  "status": "publish",
+  "type": "theatre_record",
+  "link": "https://hatakiti.com/kangeki/%e3%80%8c%e6%ad%93%e5%96%9c%e3%81%ae%e6%ad%8c-%e3%82%88%e3%82%8d%e3%81%93%e3%81%b3%e3%81%ae%e3%81%86%e3%81%9f%e3%80%8d/",
+  "featured_media": 0,
+  "template": "",
+  "tags": [
+    126,
+    291,
+    290
+  ],
+  "class_list": [
+    "post-537",
+    "theatre_record",
+    "type-theatre_record",
+    "status-publish",
+    "hentry",
+    "tag-126",
+    "tag-291",
+    "tag-290"
+  ],
+  "slug_decoded": "「歓喜の歌-よろこびのうた」",
+  "link_decoded": "https://hatakiti.com/kangeki/「歓喜の歌-よろこびのうた」/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">観劇記録</div>\n                <h1>「歓喜の歌 ~よろこびのうた~」</h1>\n            </header>\n\n            \n                <div class=\"hk-record-box\">\n        <dl>\n                            <dt>劇団名</dt><dd>パン・プランニング</dd>\n                                        <dt>演出</dt><dd>是枝正彦</dd>\n                                        <dt>脚本</dt><dd>是枝正彦</dd>\n                                        <dt>観劇日</dt><dd>2025-12-10</dd>\n                                        <dt>公演期間</dt><dd>2025-12-10 ～ 2025-12-12</dd>\n                                        <dt>劇場</dt><dd>座・高円寺 2</dd>\n                                </dl>\n    </div>\n                <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">HATAKITIの感想</h2>\n            <div class=\"hk-article-body\">\n                <p>知り合いが出演するので観劇。<br />\n年末のオムニバス。<br />\nおぼんさんが素晴らしい。</p>\n            </div>\n\n            <hr class=\"hk-divider\">    <div class=\"hk-article-tags\">\n        <ul class=\"hk-tag-list\">\n                            <li><a href=\"https://hatakiti.com/tag/2025%e5%b9%b4/\">#2025年</a></li>\n                            <li><a href=\"https://hatakiti.com/tag/%e3%81%8a%e3%81%bc%e3%82%93/\">#おぼん</a></li>\n                            <li><a href=\"https://hatakiti.com/tag/%e5%ba%a7%e3%83%bb%e9%ab%98%e5%86%86%e5%af%ba/\">#座・高円寺</a></li>\n                    </ul>\n    </div>\n            </article>"
+}

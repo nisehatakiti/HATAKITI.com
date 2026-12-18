@@ -1,0 +1,29 @@
+{
+  "id": 276,
+  "date": "2026-08-23T10:47:32",
+  "date_gmt": "2026-08-23T01:47:32",
+  "modified": "2026-08-23T10:47:32",
+  "modified_gmt": "2026-08-23T01:47:32",
+  "slug": "%e3%80%8cmissing%e3%80%8d",
+  "status": "publish",
+  "type": "theatre_record",
+  "link": "https://hatakiti.com/kangeki/%e3%80%8cmissing%e3%80%8d/",
+  "featured_media": 0,
+  "template": "",
+  "tags": [
+    136,
+    144
+  ],
+  "class_list": [
+    "post-276",
+    "theatre_record",
+    "type-theatre_record",
+    "status-publish",
+    "hentry",
+    "tag-136",
+    "tag-a-root-akasaka"
+  ],
+  "slug_decoded": "「missing」",
+  "link_decoded": "https://hatakiti.com/kangeki/「missing」/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">観劇記録</div>\n                <h1>「MissinG」</h1>\n            </header>\n\n            \n                <div class=\"hk-record-box\">\n        <dl>\n                                        <dt>演出</dt><dd>田島英明</dd>\n                                        <dt>脚本</dt><dd>田島英明</dd>\n                                        <dt>観劇日</dt><dd>2026-05-21</dd>\n                                        <dt>公演期間</dt><dd>2026-05-20 ～ 2026-05-24</dd>\n                                        <dt>劇場</dt><dd>A-root akasaka</dd>\n                                        <dt>観劇方法</dt><dd><span class=\"hk-method-badge\">劇場</span></dd>\n                    </dl>\n    </div>\n                <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">HATAKITIの感想</h2>\n            <div class=\"hk-article-body\">\n                <p>妻がお世話になっている演出家さんの作品を観劇。<br />\n幽霊って便利ですよね。見える人と見えない人の境界で話が作りやすい。<br />\n面白かったです。</p>\n            </div>\n\n            <hr class=\"hk-divider\">    <div class=\"hk-article-tags\">\n        <ul class=\"hk-tag-list\">\n                            <li><a href=\"https://hatakiti.com/tag/2026%e5%b9%b4/\">#2026年</a></li>\n                            <li><a href=\"https://hatakiti.com/tag/a-root-akasaka/\">#A-root akasaka</a></li>\n                    </ul>\n    </div>\n            </article>"
+}

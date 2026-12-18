@@ -1,0 +1,36 @@
+{
+  "id": 432,
+  "date": "2026-08-26T21:48:14",
+  "date_gmt": "2026-08-26T12:48:14",
+  "modified": "2026-09-06T19:43:19",
+  "modified_gmt": "2026-09-06T10:43:19",
+  "slug": "%e3%81%8b%e3%81%be%e3%81%9f%e3%81%8d%e3%81%a8%e3%82%ad%e3%83%84%e3%83%8d",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e3%81%8b%e3%81%be%e3%81%9f%e3%81%8d%e3%81%a8%e3%82%ad%e3%83%84%e3%83%8d/",
+  "title": {
+    "rendered": "かまたきとキツネ"
+  },
+  "content": {
+    "rendered": "",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [],
+  "folktale_story_type": [
+    183
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-432",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_story_type-183"
+  ],
+  "slug_decoded": "かまたきとキツネ",
+  "link_decoded": "https://hatakiti.com/minwa/かまたきとキツネ/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>かまたきとキツネ</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                                                                    <dt>分類</dt><dd>狐伝承</dd>\n                                                        </dl>\n            </div>\n\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p>この民話は現在、詳しい内容を調査中です。資料に収録されていることは確認されています。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            お母さんがきいたむかしばなし                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                                                    </div>\n                            </div>\n                        </li>\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            千葉県の民話 市川市                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    参照日: 2026-08-26                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

@@ -1,0 +1,50 @@
+{
+  "id": 451,
+  "date": "2026-08-26T21:48:06",
+  "date_gmt": "2026-08-26T12:48:06",
+  "modified": "2026-08-26T21:48:06",
+  "modified_gmt": "2026-08-26T12:48:06",
+  "slug": "%e8%9b%87%e3%81%ae%e7%9b%ae%e7%8e%89%e3%81%ab%e6%89%8b%e3%81%88%e7%aa%81%e3%81%a3%e3%81%93%e3%82%93%e3%81%a0",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e8%9b%87%e3%81%ae%e7%9b%ae%e7%8e%89%e3%81%ab%e6%89%8b%e3%81%88%e7%aa%81%e3%81%a3%e3%81%93%e3%82%93%e3%81%a0/",
+  "title": {
+    "rendered": "蛇の目玉に手え突っこんだ"
+  },
+  "content": {
+    "rendered": "<p>『浦安の昔ばなし 続』収録。本文未確認。出典・地域根拠のみを保持。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    223,
+    158,
+    248,
+    270
+  ],
+  "folktale_story_type": [
+    229,
+    149
+  ],
+  "folktale_being": [
+    271
+  ],
+  "class_list": [
+    "post-451",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-223",
+    "folktale_theme-158",
+    "folktale_theme-248",
+    "folktale_theme-270",
+    "folktale_story_type-229",
+    "folktale_story_type-149",
+    "folktale_being-271"
+  ],
+  "slug_decoded": "蛇の目玉に手え突っこんだ",
+  "link_decoded": "https://hatakiti.com/minwa/蛇の目玉に手え突っこんだ/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>蛇の目玉に手え突っこんだ</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>千葉県 市川市</dd>\n                                                                <dt>場所</dt><dd>新井 / 相之川</dd>\n                                                                <dt>分類</dt><dd>怪異譚 / 民話</dd>\n                                                                <dt>登場人物・存在</dt><dd>蛇</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%80%aa%e7%95%b0/\">#怪異</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b0%b4%e8%be%ba/\">#水辺</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%9b%87/\">#蛇</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%9b%87%e4%bc%9d%e6%89%bf/\">#蛇伝承</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p>この民話は現在、詳しい内容を調査中です。資料に収録されていることは確認されています。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/ichikawa.html\" target=\"_blank\" rel=\"noopener nofollow\">千葉県立図書館 千葉県の民話資料一覧 市川市</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    参照日: 2026-08-26                                </div>\n                            </div>\n                        </li>\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html\" target=\"_blank\" rel=\"noopener nofollow\">千葉県立図書館 千葉県の民話資料一覧 浦安市</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    参照日: 2026-08-26                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

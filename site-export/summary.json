@@ -1,0 +1,27 @@
+{
+  "base": "https://hatakiti.com",
+  "exported_at": "2026-12-18T07:33:12.381Z",
+  "site": {
+    "name": "HATAKITI",
+    "description": "",
+    "timezone": "Asia/Tokyo"
+  },
+  "counts": {
+    "taxonomy:categories": 9,
+    "taxonomy:tags": 111,
+    "taxonomy:film_genre": 11,
+    "taxonomy:activity_type": 5,
+    "taxonomy:activity_category": 3,
+    "taxonomy:folktale_theme": 491,
+    "taxonomy:folktale_story_type": 156,
+    "taxonomy:folktale_being": 58,
+    "posts": 11,
+    "pages": 4,
+    "theatre_record": 18,
+    "film_record": 15,
+    "activity_record": 14,
+    "folktale": 215,
+    "occult_weekly": 0,
+    "media": 23
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 128,
+    "count": 14,
+    "description": "",
+    "link": "https://hatakiti.com/katsudo-shubetsu/%e5%87%ba%e6%bc%94/",
+    "name": "出演",
+    "slug": "%e5%87%ba%e6%bc%94",
+    "taxonomy": "activity_type",
+    "meta": []
+  },
+  {
+    "id": 129,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/katsudo-shubetsu/%e6%bc%94%e5%87%ba/",
+    "name": "演出",
+    "slug": "%e6%bc%94%e5%87%ba",
+    "taxonomy": "activity_type",
+    "meta": []
+  },
+  {
+    "id": 130,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/katsudo-shubetsu/%e5%88%b6%e4%bd%9c/",
+    "name": "制作",
+    "slug": "%e5%88%b6%e4%bd%9c",
+    "taxonomy": "activity_type",
+    "meta": []
+  },
+  {
+    "id": 131,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/katsudo-shubetsu/%e8%84%9a%e6%9c%ac/",
+    "name": "脚本",
+    "slug": "%e8%84%9a%e6%9c%ac",
+    "taxonomy": "activity_type",
+    "meta": []
+  },
+  {
+    "id": 132,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/katsudo-shubetsu/%e3%81%9d%e3%81%ae%e4%bb%96/",
+    "name": "その他",
+    "slug": "%e3%81%9d%e3%81%ae%e4%bb%96",
+    "taxonomy": "activity_type",
+    "meta": []
+  }
+]

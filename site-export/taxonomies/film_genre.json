@@ -1,0 +1,112 @@
+[
+  {
+    "id": 20,
+    "count": 2,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/%e3%82%a2%e3%83%8b%e3%83%a1/",
+    "name": "アニメ",
+    "slug": "%e3%82%a2%e3%83%8b%e3%83%a1",
+    "taxonomy": "film_genre",
+    "meta": []
+  },
+  {
+    "id": 21,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/%e3%83%9b%e3%83%a9%e3%83%bc/",
+    "name": "ホラー",
+    "slug": "%e3%83%9b%e3%83%a9%e3%83%bc",
+    "taxonomy": "film_genre",
+    "meta": []
+  },
+  {
+    "id": 22,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/%e3%83%a9%e3%83%96%e3%82%b3%e3%83%a1/",
+    "name": "恋愛コメディ",
+    "slug": "%e3%83%a9%e3%83%96%e3%82%b3%e3%83%a1",
+    "taxonomy": "film_genre",
+    "meta": []
+  },
+  {
+    "id": 23,
+    "count": 12,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/%e3%83%89%e3%83%a9%e3%83%9e/",
+    "name": "ドラマ",
+    "slug": "%e3%83%89%e3%83%a9%e3%83%9e",
+    "taxonomy": "film_genre",
+    "meta": []
+  },
+  {
+    "id": 24,
+    "count": 3,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/%e3%82%b3%e3%83%a1%e3%83%87%e3%82%a3/",
+    "name": "コメディ",
+    "slug": "%e3%82%b3%e3%83%a1%e3%83%87%e3%82%a3",
+    "taxonomy": "film_genre",
+    "meta": []
+  },
+  {
+    "id": 25,
+    "count": 3,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/%e3%82%a2%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3/",
+    "name": "アクション",
+    "slug": "%e3%82%a2%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3",
+    "taxonomy": "film_genre",
+    "meta": []
+  },
+  {
+    "id": 26,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/%e3%82%b9%e3%83%aa%e3%83%a9%e3%83%bc/",
+    "name": "スリラー",
+    "slug": "%e3%82%b9%e3%83%aa%e3%83%a9%e3%83%bc",
+    "taxonomy": "film_genre",
+    "meta": []
+  },
+  {
+    "id": 27,
+    "count": 3,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/%e3%82%b5%e3%82%b9%e3%83%9a%e3%83%b3%e3%82%b9/",
+    "name": "サスペンス",
+    "slug": "%e3%82%b5%e3%82%b9%e3%83%9a%e3%83%b3%e3%82%b9",
+    "taxonomy": "film_genre",
+    "meta": []
+  },
+  {
+    "id": 28,
+    "count": 3,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/%e3%83%89%e3%82%ad%e3%83%a5%e3%83%a1%e3%83%b3%e3%82%bf%e3%83%aa%e3%83%bc/",
+    "name": "ドキュメンタリー",
+    "slug": "%e3%83%89%e3%82%ad%e3%83%a5%e3%83%a1%e3%83%b3%e3%82%bf%e3%83%aa%e3%83%bc",
+    "taxonomy": "film_genre",
+    "meta": []
+  },
+  {
+    "id": 29,
+    "count": 5,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/sf/",
+    "name": "SF",
+    "slug": "sf",
+    "taxonomy": "film_genre",
+    "meta": []
+  },
+  {
+    "id": 127,
+    "count": 3,
+    "description": "",
+    "link": "https://hatakiti.com/film-genre/%e6%ad%b4%e5%8f%b2/",
+    "name": "歴史",
+    "slug": "%e6%ad%b4%e5%8f%b2",
+    "taxonomy": "film_genre",
+    "meta": []
+  }
+]

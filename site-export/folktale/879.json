@@ -1,0 +1,44 @@
+{
+  "id": 879,
+  "date": "2026-10-09T10:58:09",
+  "date_gmt": "2026-10-09T01:58:09",
+  "modified": "2026-10-09T10:58:09",
+  "modified_gmt": "2026-10-09T01:58:09",
+  "slug": "%e4%bc%8a%e8%b1%86%e6%9d%be%e5%b4%8e%e3%83%bb%e6%b5%b7%e5%9d%8a%e4%b8%bb%e3%81%af%e6%b5%b7%e9%9b%a3%e8%80%85%e3%81%ae%e9%9c%8a",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e4%bc%8a%e8%b1%86%e6%9d%be%e5%b4%8e%e3%83%bb%e6%b5%b7%e5%9d%8a%e4%b8%bb%e3%81%af%e6%b5%b7%e9%9b%a3%e8%80%85%e3%81%ae%e9%9c%8a/",
+  "title": {
+    "rendered": "伊豆松崎・海坊主は海難者の霊"
+  },
+  "content": {
+    "rendered": "<p>静岡県賀茂郡松崎町岩地では、海坊主は海で遭難した人だとする俗信が記録されている。海の怪異を水難者の霊と結び付ける地域伝承である。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    928
+  ],
+  "folktale_story_type": [
+    151,
+    485
+  ],
+  "folktale_being": [
+    929
+  ],
+  "class_list": [
+    "post-879",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-928",
+    "folktale_story_type-151",
+    "folktale_story_type-485",
+    "folktale_being-929"
+  ],
+  "slug_decoded": "伊豆松崎・海坊主は海難者の霊",
+  "link_decoded": "https://hatakiti.com/minwa/伊豆松崎・海坊主は海難者の霊/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>伊豆松崎・海坊主は海難者の霊</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>静岡県 賀茂郡松崎町 岩地</dd>\n                                                                <dt>場所</dt><dd>岩地</dd>\n                                                                <dt>分類</dt><dd>地域伝承 / 怪異伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>海坊主・水死者の霊</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b5%b7%e5%9d%8a%e4%b8%bb%e3%83%bb%e6%b0%b4%e6%ad%bb%e8%80%85%e3%81%ae%e9%9c%8a/\">#海坊主・水死者の霊</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>静岡県賀茂郡松崎町岩地では、海坊主は海で遭難した人だとする俗信が記録されている。海の怪異を水難者の霊と結び付ける地域伝承である。</p>\n<p><strong>【民話の内容】</strong></p><p>静岡県賀茂郡松崎町岩地では、海坊主は海で遭難した人だとする俗信が記録されている。海の怪異を水難者の霊と結び付ける地域伝承である。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1400057\" target=\"_blank\" rel=\"noopener nofollow\">国際日本文化研究センター 怪異・妖怪伝承データベース</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国際日本文化研究センター                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

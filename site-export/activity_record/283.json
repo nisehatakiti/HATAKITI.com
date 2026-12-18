@@ -1,0 +1,36 @@
+{
+  "id": 283,
+  "date": "2026-08-23T11:26:41",
+  "date_gmt": "2026-08-23T02:26:41",
+  "modified": "2026-08-23T12:05:59",
+  "modified_gmt": "2026-08-23T03:05:59",
+  "slug": "%e3%80%8c%e6%9d%b1%e4%ba%aczoom%e3%80%8d",
+  "status": "publish",
+  "type": "activity_record",
+  "link": "https://hatakiti.com/katsudo/%e3%80%8c%e6%9d%b1%e4%ba%aczoom%e3%80%8d/",
+  "featured_media": 284,
+  "template": "",
+  "tags": [
+    114
+  ],
+  "activity_type": [
+    128
+  ],
+  "activity_category": [
+    146
+  ],
+  "class_list": [
+    "post-283",
+    "activity_record",
+    "type-activity_record",
+    "status-publish",
+    "has-post-thumbnail",
+    "hentry",
+    "tag-airstudio",
+    "activity_type-128",
+    "activity_category-146"
+  ],
+  "slug_decoded": "「東京zoom」",
+  "link_decoded": "https://hatakiti.com/katsudo/「東京zoom」/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">活動履歴</div>\n                <h1>「東京ZOOM」</h1>\n                <div class=\"hk-article-meta\">\n                    <time datetime=\"2025-12-02\">2025-12-02 ～ 2025-12-07</time> ・ 出演 ・ 舞台                </div>\n            </header>\n\n                            <div class=\"hk-article-thumb\"><img width=\"700\" height=\"392\" src=\"https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-700x392.jpg\" class=\"attachment-large size-large wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-700x392.jpg 700w, https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-300x168.jpg 300w, https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-768x430.jpg 768w, https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92-480x270.jpg 480w, https://hatakiti.com/wp-content/uploads/2026/08/banaa_16-92.jpg 850w\" sizes=\"(max-width: 700px) 100vw, 700px\" /></div>\n            \n                            <div class=\"hk-record-box\">\n                    <dl>\n                                                    <dt>演出</dt><dd>桂絵美子</dd>\n                                                                            <dt>脚本</dt><dd>藤森一朗</dd>\n                                                                            <dt>会場</dt><dd>A-root akasaka</dd>\n                                            </dl>\n                </div>\n            \n            <div class=\"hk-article-body\">\n                <p>悲しき酔っ払いの役でした。<br />\n酒に飲まれたい日もあるよね。</p>\n            </div>\n\n            \n            <hr class=\"hk-divider\">    <div class=\"hk-article-tags\">\n        <ul class=\"hk-tag-list\">\n                            <li><a href=\"https://hatakiti.com/tag/airstudio/\">#AirStudio</a></li>\n                    </ul>\n    </div>\n            </article>"
+}

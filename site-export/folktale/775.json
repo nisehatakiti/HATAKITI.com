@@ -1,0 +1,44 @@
+{
+  "id": 775,
+  "date": "2026-10-09T10:57:16",
+  "date_gmt": "2026-10-09T01:57:16",
+  "modified": "2026-10-09T10:57:16",
+  "modified_gmt": "2026-10-09T01:57:16",
+  "slug": "%e8%97%a4%e5%b2%a1%e3%83%bb%e8%9b%87%e5%96%b0%e6%b8%93%e8%b0%b7%e3%81%ae%e5%a4%a7%e8%9b%87",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e8%97%a4%e5%b2%a1%e3%83%bb%e8%9b%87%e5%96%b0%e6%b8%93%e8%b0%b7%e3%81%ae%e5%a4%a7%e8%9b%87/",
+  "title": {
+    "rendered": "藤岡・蛇喰渓谷の大蛇"
+  },
+  "content": {
+    "rendered": "<p>群馬県藤岡市の鮎川にある蛇喰渓谷には、大蛇を退治したという伝説が記録されている。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    624
+  ],
+  "folktale_story_type": [
+    151,
+    216
+  ],
+  "folktale_being": [
+    627
+  ],
+  "class_list": [
+    "post-775",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-624",
+    "folktale_story_type-151",
+    "folktale_story_type-216",
+    "folktale_being-627"
+  ],
+  "slug_decoded": "藤岡・蛇喰渓谷の大蛇",
+  "link_decoded": "https://hatakiti.com/minwa/藤岡・蛇喰渓谷の大蛇/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>藤岡・蛇喰渓谷の大蛇</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>群馬県 藤岡市 鮎川・蛇喰渓谷</dd>\n                                                                <dt>場所</dt><dd>鮎川・蛇喰渓谷</dd>\n                                                                <dt>分類</dt><dd>地域伝承 / 場所伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>大蛇</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a4%a7%e8%9b%87/\">#大蛇</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>群馬県藤岡市の鮎川にある蛇喰渓谷には、大蛇を退治したという伝説が記録されている。</p>\n<p><strong>【民話の内容】</strong></p><p>群馬県藤岡市の鮎川にある蛇喰渓谷には、大蛇を退治したという伝説が記録されている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/YoukaiDB/\" target=\"_blank\" rel=\"noopener nofollow\">国際日本文化研究センター 怪異・妖怪伝承データベース</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国際日本文化研究センター                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

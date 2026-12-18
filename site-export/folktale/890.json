@@ -1,0 +1,48 @@
+{
+  "id": 890,
+  "date": "2026-10-09T10:58:14",
+  "date_gmt": "2026-10-09T01:58:14",
+  "modified": "2026-10-09T10:58:14",
+  "modified_gmt": "2026-10-09T01:58:14",
+  "slug": "%e6%97%a5%e9%87%8e%e5%b7%9d%e3%81%ae%e6%b2%b3%e7%ab%a5%e4%bc%9d%e8%aa%ac",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e6%97%a5%e9%87%8e%e5%b7%9d%e3%81%ae%e6%b2%b3%e7%ab%a5%e4%bc%9d%e8%aa%ac/",
+  "title": {
+    "rendered": "日野川の河童伝説"
+  },
+  "content": {
+    "rendered": "<p>鳥取県の日野川周辺には河童伝説が多く集められていると鳥取県立図書館が案内している。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    657,
+    158,
+    157
+  ],
+  "folktale_story_type": [
+    954,
+    639
+  ],
+  "folktale_being": [
+    159
+  ],
+  "class_list": [
+    "post-890",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-657",
+    "folktale_theme-158",
+    "folktale_theme-157",
+    "folktale_story_type-954",
+    "folktale_story_type-639",
+    "folktale_being-159"
+  ],
+  "slug_decoded": "日野川の河童伝説",
+  "link_decoded": "https://hatakiti.com/minwa/日野川の河童伝説/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>日野川の河童伝説</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>鳥取県 日野郡・日野川流域 日野川周辺</dd>\n                                                                <dt>場所</dt><dd>日野川</dd>\n                                                                <dt>分類</dt><dd>地域伝説 / 河童伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>河童</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%b7%9d/\">#川</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b0%b4%e8%be%ba/\">#水辺</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b2%b3%e7%ab%a5/\">#河童</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>日野川沿いでは河童伝説が地域の代表的な伝承として知られ、鳥取県立図書館も日野川の伝説資料として河童伝説を紹介している。</p>\n<p><strong>【民話の内容】</strong></p><p>日野川沿いでは河童伝説が地域の代表的な伝承として知られ、鳥取県立図書館も日野川の伝説資料として河童伝説を紹介している。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.library.pref.tottori.jp/information/cat16/cat5/5-4.html\" target=\"_blank\" rel=\"noopener nofollow\">自然・災害編7 河川について調べよう！</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    鳥取県立図書館                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

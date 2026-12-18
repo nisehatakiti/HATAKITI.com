@@ -1,0 +1,31 @@
+{
+  "id": 534,
+  "date": "2026-09-02T05:28:08",
+  "date_gmt": "2026-09-01T20:28:08",
+  "modified": "2026-09-02T05:51:16",
+  "modified_gmt": "2026-09-01T20:51:16",
+  "slug": "%e3%80%8cmylife-yourlife%e3%80%8d",
+  "status": "publish",
+  "type": "theatre_record",
+  "link": "https://hatakiti.com/kangeki/%e3%80%8cmylife-yourlife%e3%80%8d/",
+  "featured_media": 0,
+  "template": "",
+  "tags": [
+    136,
+    291,
+    288
+  ],
+  "class_list": [
+    "post-534",
+    "theatre_record",
+    "type-theatre_record",
+    "status-publish",
+    "hentry",
+    "tag-136",
+    "tag-291",
+    "tag--big-tree-theater"
+  ],
+  "slug_decoded": "「mylife-yourlife」",
+  "link_decoded": "https://hatakiti.com/kangeki/「mylife-yourlife」/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">観劇記録</div>\n                <h1>「Mylife Yourlife」</h1>\n            </header>\n\n            \n                <div class=\"hk-record-box\">\n        <dl>\n                            <dt>劇団名</dt><dd>劇団アルファー</dd>\n                                        <dt>演出</dt><dd>時風静恵</dd>\n                                        <dt>脚本</dt><dd>時風静恵</dd>\n                                        <dt>観劇日</dt><dd>2026-08-22</dd>\n                                        <dt>公演期間</dt><dd>2026-08-19 ～ 2026-08-23</dd>\n                                        <dt>劇場</dt><dd>池袋シアターグリーン BIG TREE THEATER</dd>\n                                        <dt>観劇方法</dt><dd><span class=\"hk-method-badge\">劇場</span></dd>\n                    </dl>\n    </div>\n                <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">HATAKITIの感想</h2>\n            <div class=\"hk-article-body\">\n                <p>知り合いが出演するので観劇。<br />\n地震からの地震。結婚遍歴がわからない。<br />\nおぼんさんは素敵でした。</p>\n            </div>\n\n            <hr class=\"hk-divider\">    <div class=\"hk-article-tags\">\n        <ul class=\"hk-tag-list\">\n                            <li><a href=\"https://hatakiti.com/tag/2026%e5%b9%b4/\">#2026年</a></li>\n                            <li><a href=\"https://hatakiti.com/tag/%e3%81%8a%e3%81%bc%e3%82%93/\">#おぼん</a></li>\n                            <li><a href=\"https://hatakiti.com/tag/%e6%b1%a0%e8%a2%8b%e3%82%b7%e3%82%a2%e3%82%bf%e3%83%bc%e3%82%b0%e3%83%aa%e3%83%bc%e3%83%b3-big-tree-theater/\">#池袋シアターグリーン BIG TREE THEATER</a></li>\n                    </ul>\n    </div>\n            </article>"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 821,
+  "date": "2026-10-09T10:57:40",
+  "date_gmt": "2026-10-09T01:57:40",
+  "modified": "2026-10-09T10:57:40",
+  "modified_gmt": "2026-10-09T01:57:40",
+  "slug": "%e8%8c%85%e9%87%8e%e3%83%bb%e9%8b%a4%e6%9f%84%e3%81%ae%e8%b0%b7%e3%81%ae%e9%9b%aa%e5%a5%b3",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e8%8c%85%e9%87%8e%e3%83%bb%e9%8b%a4%e6%9f%84%e3%81%ae%e8%b0%b7%e3%81%ae%e9%9b%aa%e5%a5%b3/",
+  "title": {
+    "rendered": "茅野・鋤柄の谷の雪女"
+  },
+  "content": {
+    "rendered": "<p>長野県茅野市の伝承では、雪女は積雪の霊女で人に害をなさず、木こりが切り倒した大木を夜のうちに鋤柄の谷へ横たえて橋にすることがあるといわれた。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    805,
+    806,
+    804,
+    600
+  ],
+  "folktale_story_type": [
+    151,
+    808,
+    807
+  ],
+  "folktale_being": [
+    601
+  ],
+  "class_list": [
+    "post-821",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-805",
+    "folktale_theme-806",
+    "folktale_theme-804",
+    "folktale_theme-600",
+    "folktale_story_type-151",
+    "folktale_story_type-808",
+    "folktale_story_type-807",
+    "folktale_being-601"
+  ],
+  "slug_decoded": "茅野・鋤柄の谷の雪女",
+  "link_decoded": "https://hatakiti.com/minwa/茅野・鋤柄の谷の雪女/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>茅野・鋤柄の谷の雪女</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>長野県 茅野市 蓼科山・鋤柄の谷</dd>\n                                                                <dt>場所</dt><dd>鋤柄の谷</dd>\n                                                                <dt>分類</dt><dd>地域伝承 / 自然由来伝承 / 雪の伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>雪女</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%9c%a8%e3%81%93%e3%82%8a/\">#木こり</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%a9%8b%e3%81%ae%e7%94%b1%e6%9d%a5/\">#橋の由来</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%9b%aa/\">#雪</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%9b%aa%e5%a5%b3/\">#雪女</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>雪女は雪の霊女とされるが、人に害をなさないという。木こりが大木を切り倒して置いておくと、夜のうちに雪女がその木を鋤柄の谷へ運び、橋にすることがあると伝えられた。</p>\n<p><strong>【民話の内容】</strong></p><p>高橋宏一「蓼科山紀行」に記録された茅野市の伝承。雪女は積雪の霊女であるが害をなさないとされる。杣人が大木を切って置いておくと、夜のうちに鋤柄の谷へ横たえ、橋にすることがあるといわれた。雪女を見たという古老は、夢のように影がちらちらと見えたと語っている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1232102\" target=\"_blank\" rel=\"noopener nofollow\">蓼科山紀行</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    三元社（『旅と伝説』4巻7号・通巻43号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 808,
+  "date": "2026-10-09T10:57:33",
+  "date_gmt": "2026-10-09T01:57:33",
+  "modified": "2026-10-09T10:57:33",
+  "modified_gmt": "2026-10-09T01:57:33",
+  "slug": "%e3%81%84%e3%81%aa%e3%81%b9%e3%83%bb%e4%b8%80%e7%9b%ae%e9%80%a3%e7%a4%be%e3%81%a8%e5%a4%a9%e7%8b%97%e3%81%ae%e7%a5%9f%e3%82%8a",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e3%81%84%e3%81%aa%e3%81%b9%e3%83%bb%e4%b8%80%e7%9b%ae%e9%80%a3%e7%a4%be%e3%81%a8%e5%a4%a9%e7%8b%97%e3%81%ae%e7%a5%9f%e3%82%8a/",
+  "title": {
+    "rendered": "いなべ・一目連社と天狗の祟り"
+  },
+  "content": {
+    "rendered": "<p>三重県いなべ市大安町の伝説。災いをもたらす天狗を退けたり、一目連社の扉を蹴破って祟りを防いだりした善知識がいて、村人から尊敬を集めたという。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    765,
+    575,
+    764,
+    766,
+    210
+  ],
+  "folktale_story_type": [
+    708,
+    767
+  ],
+  "folktale_being": [
+    581
+  ],
+  "class_list": [
+    "post-808",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-765",
+    "folktale_theme-575",
+    "folktale_theme-764",
+    "folktale_theme-766",
+    "folktale_theme-210",
+    "folktale_story_type-708",
+    "folktale_story_type-767",
+    "folktale_being-581"
+  ],
+  "slug_decoded": "いなべ・一目連社と天狗の祟り",
+  "link_decoded": "https://hatakiti.com/minwa/いなべ・一目連社と天狗の祟り/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>いなべ・一目連社と天狗の祟り</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>三重県 いなべ市大安町</dd>\n                                                                <dt>場所</dt><dd>一目連社</dd>\n                                                                <dt>分類</dt><dd>天狗伝承 / 祟り鎮め譚</dd>\n                                                                <dt>登場人物・存在</dt><dd>善知識 / 天狗</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e4%b8%80%e7%9b%ae%e9%80%a3%e7%a4%be/\">#一目連社</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a4%a9%e7%8b%97/\">#天狗</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%8a%98%e4%bc%8f/\">#折伏</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%9d%91%e3%81%ae%e4%bf%a1%e4%bb%b0/\">#村の信仰</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%a5%9f%e3%82%8a/\">#祟り</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>天狗の災いを鎮め、一目連社に関わる祟りを防いだ人物が村人に尊敬されたという伝承。</p>\n<p><strong>【民話の内容】</strong></p><p>小川重太郎「北勢の伝説 其一」に記録された三重県いなべ市大安町の伝承。昔、禍をもたらす天狗を折伏したり、一目連社の扉を蹴破って祟りを防いだりした善知識がいた。その人物は村人の尊敬を集めたとされる。短い記録のため、人物名や出来事の詳しい経緯は補わず、天狗の祟りと社の信仰に関わる伝承として残す。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0150016\" target=\"_blank\" rel=\"noopener nofollow\">北勢の伝説 其一</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    伊勢民俗学会（『伊勢民俗』1巻1号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

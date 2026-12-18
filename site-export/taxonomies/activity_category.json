@@ -1,0 +1,32 @@
+[
+  {
+    "id": 145,
+    "count": 6,
+    "description": "",
+    "link": "https://hatakiti.com/katsudo-category/%e3%83%80%e3%83%b3%e3%82%b9/",
+    "name": "ダンス",
+    "slug": "%e3%83%80%e3%83%b3%e3%82%b9",
+    "taxonomy": "activity_category",
+    "meta": []
+  },
+  {
+    "id": 146,
+    "count": 6,
+    "description": "",
+    "link": "https://hatakiti.com/katsudo-category/%e8%88%9e%e5%8f%b0/",
+    "name": "舞台",
+    "slug": "%e8%88%9e%e5%8f%b0",
+    "taxonomy": "activity_category",
+    "meta": []
+  },
+  {
+    "id": 147,
+    "count": 2,
+    "description": "",
+    "link": "https://hatakiti.com/katsudo-category/%e6%9c%97%e8%aa%ad%e5%8a%87/",
+    "name": "朗読劇",
+    "slug": "%e6%9c%97%e8%aa%ad%e5%8a%87",
+    "taxonomy": "activity_category",
+    "meta": []
+  }
+]

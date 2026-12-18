@@ -1,0 +1,47 @@
+{
+  "id": 802,
+  "date": "2026-10-09T10:57:30",
+  "date_gmt": "2026-10-09T01:57:30",
+  "modified": "2026-10-09T10:57:30",
+  "modified_gmt": "2026-10-09T01:57:30",
+  "slug": "%e4%ba%94%e5%92%8c%e3%81%ae%e6%b2%b3%e7%ab%a5%e7%9b%b8%e6%92%b2",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e4%ba%94%e5%92%8c%e3%81%ae%e6%b2%b3%e7%ab%a5%e7%9b%b8%e6%92%b2/",
+  "title": {
+    "rendered": "五和の河童相撲"
+  },
+  "content": {
+    "rendered": "<p>天草市の五和に伝わる、河童が人間に相撲を挑む伝承。夜通し相撲を取り、夜明けに河童が逃げたと記録されている。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    753,
+    157,
+    161,
+    752
+  ],
+  "folktale_story_type": [
+    229,
+    639
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-802",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-753",
+    "folktale_theme-157",
+    "folktale_theme-161",
+    "folktale_theme-752",
+    "folktale_story_type-229",
+    "folktale_story_type-639"
+  ],
+  "slug_decoded": "五和の河童相撲",
+  "link_decoded": "https://hatakiti.com/minwa/五和の河童相撲/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>五和の河童相撲</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>熊本県 天草市 五和</dd>\n                                                                <dt>場所</dt><dd>五和の伝承地</dd>\n                                                                <dt>分類</dt><dd>怪異譚 / 河童伝承</dd>\n                                                        </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a4%9c/\">#夜</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b2%b3%e7%ab%a5/\">#河童</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%9b%b8%e6%92%b2/\">#相撲</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%85%92/\">#酒</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>五和の民話では、相撲好きの河童がほろ酔い気分の男に試合を挑み、夜通し相撲になった。光が差して夜が明けると河童が逃げ出し、男は助かった。</p>\n<p><strong>【民話の内容】</strong></p><p>五和の民話では、相撲好きの河童がほろ酔い気分の男に試合を挑み、夜通し相撲になった。光が差して夜が明けると河童が逃げ出し、男は助かった。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0040006\" target=\"_blank\" rel=\"noopener nofollow\">河童（五和の民話）</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国際日本文化研究センター                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

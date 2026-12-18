@@ -1,0 +1,52 @@
+{
+  "id": 908,
+  "date": "2026-10-09T10:58:23",
+  "date_gmt": "2026-10-09T01:58:23",
+  "modified": "2026-10-09T10:58:23",
+  "modified_gmt": "2026-10-09T01:58:23",
+  "slug": "%e9%81%93%e5%bf%97%e3%83%bb%e4%b8%b8%e6%9c%a8%e6%a9%8b%e3%81%ab%e5%8c%96%e3%81%91%e3%81%9f%e5%a4%a7%e8%9b%87",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e9%81%93%e5%bf%97%e3%83%bb%e4%b8%b8%e6%9c%a8%e6%a9%8b%e3%81%ab%e5%8c%96%e3%81%91%e3%81%9f%e5%a4%a7%e8%9b%87/",
+  "title": {
+    "rendered": "道志・丸木橋に化けた大蛇"
+  },
+  "content": {
+    "rendered": "<p>山梨県南都留郡道志村の採録。渓流へ網打ちに行った男が見慣れない丸木橋を渡ると、橋が動き出し、実は大蛇だったと気づく。大蛇は草ずれの音を立てて薮へ消えたという。また、巨木に巻き付く大蛇を見たという話も記録されている。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    972,
+    558,
+    624,
+    973,
+    971
+  ],
+  "folktale_story_type": [
+    662,
+    229
+  ],
+  "folktale_being": [
+    627
+  ],
+  "class_list": [
+    "post-908",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-972",
+    "folktale_theme-558",
+    "folktale_theme-624",
+    "folktale_theme-973",
+    "folktale_theme-971",
+    "folktale_story_type-662",
+    "folktale_story_type-229",
+    "folktale_being-627"
+  ],
+  "slug_decoded": "道志・丸木橋に化けた大蛇",
+  "link_decoded": "https://hatakiti.com/minwa/道志・丸木橋に化けた大蛇/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>道志・丸木橋に化けた大蛇</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>山梨県 道志村</dd>\n                                                                <dt>場所</dt><dd>渓流</dd>\n                                                                <dt>分類</dt><dd>大蛇伝承 / 怪異譚</dd>\n                                                                <dt>登場人物・存在</dt><dd>網打ちに出かけた男 / 大蛇</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e4%b8%b8%e6%9c%a8%e6%a9%8b/\">#丸木橋</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a4%89%e5%8c%96/\">#変化</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a4%a7%e8%9b%87/\">#大蛇</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%b1%b1%e6%9d%91%e4%bc%9d%e6%89%bf/\">#山村伝承</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b8%93%e6%b5%81/\">#渓流</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>丸木橋だと思って渡ったものが動き出し、大蛇だったとわかる。日常の風景に潜む大蛇の怪異を語る道志村の伝承。</p>\n<p><strong>【民話の内容】</strong></p><p>伊藤堅吉「道志炉辺談」に採録された話。ある男が渓流へ網打ちに行くと、見慣れない丸木橋が架かっていた。戸惑いながらも渡ると橋が動き出し、それが大蛇であることがわかった。大蛇は草ずれの音を立てながら薮へ姿を消したという。同じ資料には、巨木に巻き付く大蛇について語った老母の話も記録されている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0030139\" target=\"_blank\" rel=\"noopener nofollow\">道志炉辺談</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    山村民俗の会（『あしなか』通巻47号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

@@ -1,0 +1,50 @@
+{
+  "id": 858,
+  "date": "2026-10-09T10:57:58",
+  "date_gmt": "2026-10-09T01:57:58",
+  "modified": "2026-10-09T10:57:58",
+  "modified_gmt": "2026-10-09T01:57:58",
+  "slug": "%e6%b4%a5%e5%b1%b1%e3%81%ae%e6%b2%b3%e7%ab%a5%e3%81%a8%e6%8e%a5%e9%aa%a8%e6%b3%95",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e6%b4%a5%e5%b1%b1%e3%81%ae%e6%b2%b3%e7%ab%a5%e3%81%a8%e6%8e%a5%e9%aa%a8%e6%b3%95/",
+  "title": {
+    "rendered": "津山の河童と接骨法"
+  },
+  "content": {
+    "rendered": "<p>津山市では、怪我をした河童を助けた人が、後に子どもの脱臼を河童に治してもらい、接骨法を教えられたという恩返し型の伝承が記録されている。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    207,
+    890,
+    157,
+    889
+  ],
+  "folktale_story_type": [
+    891,
+    639
+  ],
+  "folktale_being": [
+    159
+  ],
+  "class_list": [
+    "post-858",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-207",
+    "folktale_theme-890",
+    "folktale_theme-157",
+    "folktale_theme-889",
+    "folktale_story_type-891",
+    "folktale_story_type-639",
+    "folktale_being-159"
+  ],
+  "slug_decoded": "津山の河童と接骨法",
+  "link_decoded": "https://hatakiti.com/minwa/津山の河童と接骨法/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>津山の河童と接骨法</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>岡山県 津山市 千代雫山のふもと</dd>\n                                                                <dt>場所</dt><dd>千代雫山</dd>\n                                                                <dt>分類</dt><dd>恩返し譚 / 河童伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>河童</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%81%a9%e8%bf%94%e3%81%97/\">#恩返し</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%8e%a5%e9%aa%a8/\">#接骨</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b2%b3%e7%ab%a5/\">#河童</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b2%bb%e7%99%82/\">#治療</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>山仕事の途中で怪我をした河童に出会った男が薬で手当てをした。後日その子どもが足を脱臼すると河童が現れ、接骨法を教えてくれたという。</p>\n<p><strong>【民話の内容】</strong></p><p>山仕事の途中で怪我をした河童に出会った男が薬で手当てをした。後日その子どもが足を脱臼すると河童が現れ、接骨法を教えてくれたという。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0310049\" target=\"_blank\" rel=\"noopener nofollow\">久米町の伝説</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国際日本文化研究センター                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

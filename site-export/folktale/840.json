@@ -1,0 +1,50 @@
+{
+  "id": 840,
+  "date": "2026-10-09T10:57:49",
+  "date_gmt": "2026-10-09T01:57:49",
+  "modified": "2026-10-09T10:57:49",
+  "modified_gmt": "2026-10-09T01:57:49",
+  "slug": "%e5%a4%a7%e5%92%8c%e3%83%bb%e3%80%8e%e5%a4%9a%e8%81%9e%e9%99%a2%e6%97%a5%e8%a8%98%e3%80%8f%e3%81%ab%e8%a8%98%e3%81%95%e3%82%8c%e3%81%9f%e7%8b%90%e7%81%ab",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e5%a4%a7%e5%92%8c%e3%83%bb%e3%80%8e%e5%a4%9a%e8%81%9e%e9%99%a2%e6%97%a5%e8%a8%98%e3%80%8f%e3%81%ab%e8%a8%98%e3%81%95%e3%82%8c%e3%81%9f%e7%8b%90%e7%81%ab/",
+  "title": {
+    "rendered": "大和・『多聞院日記』に記された狐火"
+  },
+  "content": {
+    "rendered": "<p>奈良県の狐火に関する記録として、『多聞院日記』の天承14年8月21日の条に、17日・18日に京都や大阪で狐火が飛んだと記されている。特定の村の口承というより、日記に残された歴史的な怪異記録である。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    848,
+    223,
+    849,
+    594
+  ],
+  "folktale_story_type": [
+    850,
+    598
+  ],
+  "folktale_being": [
+    599
+  ],
+  "class_list": [
+    "post-840",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-848",
+    "folktale_theme-223",
+    "folktale_theme-849",
+    "folktale_theme-594",
+    "folktale_story_type-850",
+    "folktale_story_type-598",
+    "folktale_being-599"
+  ],
+  "slug_decoded": "大和・『多聞院日記』に記された狐火",
+  "link_decoded": "https://hatakiti.com/minwa/大和・『多聞院日記』に記された狐火/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>大和・『多聞院日記』に記された狐火</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>奈良県 奈良周辺の歴史的記録</dd>\n                                                                                    <dt>分類</dt><dd>歴史記録 / 狐火伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>狐火</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a4%9a%e8%81%9e%e9%99%a2%e6%97%a5%e8%a8%98/\">#多聞院日記</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%80%aa%e7%95%b0/\">#怪異</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%ad%b4%e5%8f%b2%e7%9a%84%e8%a8%98%e9%8c%b2/\">#歴史的記録</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%8b%90%e7%81%ab/\">#狐火</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>『多聞院日記』に、17日・18日に京都や大阪で狐火が飛んだという記録がある。日記に記された狐火の記録として扱う。</p>\n<p><strong>【民話の内容】</strong></p><p>田村吉永「狐に関する民俗資料」に引用された『多聞院日記』の記録。天承14年8月21日の条に、17日・18日に京都・大阪で狐火が飛んだとある。採録された一つの村の昔話ではなく、日記に記された狐火の記録として登録し、日付や地名表記は出典に従う。暦年の換算や出来事の実証的解釈は別途史料確認が必要。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2240314\" target=\"_blank\" rel=\"noopener nofollow\">狐に関する民俗資料</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    民族発行所（『民族』1巻4号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}
