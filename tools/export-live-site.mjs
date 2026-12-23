@@ -65,7 +65,9 @@ function strip(item) {
 
 function extractMain(html) {
   const m = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
-  return (m ? m[1] : '').trim();
+  // Normalize line endings: files saved through wp-admin's theme editor
+  // come back as CRLF, which would otherwise churn every snapshot file.
+  return (m ? m[1] : '').replace(/\r\n?/g, '\n').trim();
 }
 
 const decode = (s) => {
