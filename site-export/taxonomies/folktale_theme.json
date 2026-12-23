@@ -41,7 +41,7 @@
   },
   {
     "id": 179,
-    "count": 16,
+    "count": 17,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e7%8b%90/",
     "name": "狐",
@@ -61,7 +61,7 @@
   },
   {
     "id": 181,
-    "count": 7,
+    "count": 8,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e8%a1%8c%e5%be%b3/",
     "name": "行徳",
@@ -371,7 +371,7 @@
   },
   {
     "id": 223,
-    "count": 10,
+    "count": 11,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e6%80%aa%e7%95%b0/",
     "name": "怪異",
@@ -521,7 +521,7 @@
   },
   {
     "id": 244,
-    "count": 12,
+    "count": 11,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e5%9c%b0%e5%90%8d%e7%94%b1%e6%9d%a5/",
     "name": "地名由来",
@@ -551,7 +551,7 @@
   },
   {
     "id": 248,
-    "count": 5,
+    "count": 7,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e8%9b%87/",
     "name": "蛇",
@@ -721,7 +721,7 @@
   },
   {
     "id": 270,
-    "count": 4,
+    "count": 2,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e8%9b%87%e4%bc%9d%e6%89%bf/",
     "name": "蛇伝承",
@@ -731,7 +731,7 @@
   },
   {
     "id": 273,
-    "count": 3,
+    "count": 2,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e6%a9%8b/",
     "name": "橋",
@@ -741,7 +741,7 @@
   },
   {
     "id": 274,
-    "count": 3,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e6%b0%b4%e8%be%ba%e4%bc%9d%e6%89%bf/",
     "name": "水辺伝承",
@@ -751,7 +751,7 @@
   },
   {
     "id": 275,
-    "count": 1,
+    "count": 0,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e6%a9%8b%e3%81%ae%e4%bc%9d%e6%89%bf/",
     "name": "橋の伝承",
@@ -761,7 +761,7 @@
   },
   {
     "id": 277,
-    "count": 2,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e5%9c%b0%e5%9f%9f%e4%bc%9d%e6%89%bf/",
     "name": "地域伝承",
@@ -1791,7 +1791,7 @@
   },
   {
     "id": 516,
-    "count": 3,
+    "count": 4,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e5%8c%96%e3%81%8b%e3%81%97/",
     "name": "化かし",
@@ -2851,7 +2851,7 @@
   },
   {
     "id": 679,
-    "count": 3,
+    "count": 4,
     "description": "",
     "link": "https://hatakiti.com/minwa-theme/%e6%b1%a0/",
     "name": "池",
@@ -4906,6 +4906,216 @@
     "link": "https://hatakiti.com/minwa-theme/%e7%a5%ad%e3%82%8a%e3%81%ae%e7%94%b1%e6%9d%a5/",
     "name": "祭りの由来",
     "slug": "%e7%a5%ad%e3%82%8a%e3%81%ae%e7%94%b1%e6%9d%a5",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 985,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e6%96%b0%e5%a0%b4/",
+    "name": "新場",
+    "slug": "%e6%96%b0%e5%a0%b4",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 987,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e5%a0%80%e6%b1%9f/",
+    "name": "堀江",
+    "slug": "%e5%a0%80%e6%b1%9f",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 989,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e5%a4%a7%e6%bc%81/",
+    "name": "大漁",
+    "slug": "%e5%a4%a7%e6%bc%81",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 990,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e7%99%be%e9%96%93%e3%81%ae%e5%85%a5/",
+    "name": "百間の入",
+    "slug": "%e7%99%be%e9%96%93%e3%81%ae%e5%85%a5",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 992,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e6%b6%88%e5%a4%b1%e3%81%a8%e5%86%8d%e5%87%ba%e7%8f%be/",
+    "name": "消失と再出現",
+    "slug": "%e6%b6%88%e5%a4%b1%e3%81%a8%e5%86%8d%e5%87%ba%e7%8f%be",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 993,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e4%ba%ba%e3%81%ae%e7%81%af%e3%82%8a%e3%81%a8%e3%81%ae%e6%af%94%e8%bc%83/",
+    "name": "人の灯りとの比較",
+    "slug": "%e4%ba%ba%e3%81%ae%e7%81%af%e3%82%8a%e3%81%a8%e3%81%ae%e6%af%94%e8%bc%83",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 994,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e7%8b%90%e7%81%ab%e3%81%ae%e8%ad%98%e5%88%a5%e7%89%b9%e5%be%b4/",
+    "name": "狐火の識別特徴",
+    "slug": "%e7%8b%90%e7%81%ab%e3%81%ae%e8%ad%98%e5%88%a5%e7%89%b9%e5%be%b4",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 995,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e7%b6%99%e7%b6%9a%e7%9a%84%e3%81%aa%e8%b4%88%e4%b8%8e/",
+    "name": "継続的な贈与",
+    "slug": "%e7%b6%99%e7%b6%9a%e7%9a%84%e3%81%aa%e8%b4%88%e4%b8%8e",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 996,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e7%b4%84%e6%9d%9f%e3%81%ae%e7%a0%b4%e7%b6%bb/",
+    "name": "約束の破綻",
+    "slug": "%e7%b4%84%e6%9d%9f%e3%81%ae%e7%a0%b4%e7%b6%bb",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 997,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e6%88%b8%e5%8f%a3%e3%81%ae%e9%81%93%e5%85%b7/",
+    "name": "戸口の道具",
+    "slug": "%e6%88%b8%e5%8f%a3%e3%81%ae%e9%81%93%e5%85%b7",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 998,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e5%a4%a2%e3%81%ab%e3%82%88%e3%82%8b%e4%be%9d%e9%a0%bc/",
+    "name": "夢による依頼",
+    "slug": "%e5%a4%a2%e3%81%ab%e3%82%88%e3%82%8b%e4%be%9d%e9%a0%bc",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 999,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e5%b7%9d%e5%ba%95%e3%81%ae%e6%b4%9e%e7%aa%9f/",
+    "name": "川底の洞窟",
+    "slug": "%e5%b7%9d%e5%ba%95%e3%81%ae%e6%b4%9e%e7%aa%9f",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 1000,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e7%b6%b2%e3%81%ae%e9%99%a4%e5%8e%bb/",
+    "name": "網の除去",
+    "slug": "%e7%b6%b2%e3%81%ae%e9%99%a4%e5%8e%bb",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 1001,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e5%85%b1%e5%90%8c%e4%bd%93%e3%81%ae%e6%b0%b4%e9%9b%a3%e9%98%b2%e6%ad%a2/",
+    "name": "共同体の水難防止",
+    "slug": "%e5%85%b1%e5%90%8c%e4%bd%93%e3%81%ae%e6%b0%b4%e9%9b%a3%e9%98%b2%e6%ad%a2",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 1002,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e8%bf%94%e7%a4%bc%e3%81%a8%e3%81%97%e3%81%a6%e3%81%ae%e5%a4%a7%e9%ad%9a/",
+    "name": "返礼としての大魚",
+    "slug": "%e8%bf%94%e7%a4%bc%e3%81%a8%e3%81%97%e3%81%a6%e3%81%ae%e5%a4%a7%e9%ad%9a",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 1003,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e7%b5%8c%e6%96%87%e7%9f%b3%e3%81%ab%e3%82%88%e3%82%8b%e5%a2%83%e7%95%8c/",
+    "name": "経文石による境界",
+    "slug": "%e7%b5%8c%e6%96%87%e7%9f%b3%e3%81%ab%e3%82%88%e3%82%8b%e5%a2%83%e7%95%8c",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 1004,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e4%ba%8c%e6%ae%b5%e9%9a%8e%e3%81%ae%e8%aa%93%e7%b4%84/",
+    "name": "二段階の誓約",
+    "slug": "%e4%ba%8c%e6%ae%b5%e9%9a%8e%e3%81%ae%e8%aa%93%e7%b4%84",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 1005,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e6%b2%b3%e7%ab%a5%e3%81%a8%e3%81%ae%e9%96%a2%e4%bf%82%e3%81%ae%e5%86%8d%e8%a8%ad%e5%ae%9a/",
+    "name": "河童との関係の再設定",
+    "slug": "%e6%b2%b3%e7%ab%a5%e3%81%a8%e3%81%ae%e9%96%a2%e4%bf%82%e3%81%ae%e5%86%8d%e8%a8%ad%e5%ae%9a",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 1006,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e8%88%b9%e5%b0%be%e3%81%ae%e5%ae%88%e8%ad%b7/",
+    "name": "船尾の守護",
+    "slug": "%e8%88%b9%e5%b0%be%e3%81%ae%e5%ae%88%e8%ad%b7",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 1007,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e6%80%aa%e7%95%b0%e3%81%ae%e4%be%b5%e5%85%a5%e6%96%b9%e5%90%91/",
+    "name": "怪異の侵入方向",
+    "slug": "%e6%80%aa%e7%95%b0%e3%81%ae%e4%be%b5%e5%85%a5%e6%96%b9%e5%90%91",
+    "taxonomy": "folktale_theme",
+    "meta": []
+  },
+  {
+    "id": 1008,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-theme/%e8%88%aa%e6%b5%b7%e5%ae%89%e5%85%a8%e3%81%ae%e5%ae%9f%e8%b7%b5%e7%9f%a5/",
+    "name": "航海安全の実践知",
+    "slug": "%e8%88%aa%e6%b5%b7%e5%ae%89%e5%85%a8%e3%81%ae%e5%ae%9f%e8%b7%b5%e7%9f%a5",
     "taxonomy": "folktale_theme",
     "meta": []
   }

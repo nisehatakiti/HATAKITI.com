@@ -2,8 +2,8 @@
   "id": 453,
   "date": "2026-08-26T21:48:05",
   "date_gmt": "2026-08-26T12:48:05",
-  "modified": "2026-08-26T21:48:05",
-  "modified_gmt": "2026-08-26T12:48:05",
+  "modified": "2026-12-23T11:49:34",
+  "modified_gmt": "2026-12-23T02:49:34",
   "slug": "%e8%9b%87%e3%81%ae%e6%a9%8b",
   "status": "publish",
   "type": "folktale",
@@ -12,22 +12,22 @@
     "rendered": "蛇の橋"
   },
   "content": {
-    "rendered": "<p>千葉県立図書館索引で『浦安の世間話』と『浦安の昔ばなし』の双方に同題収録を確認。前者は堀江、後者は当代島・堀江・大三角を地域根拠とする。本文照合前に異伝・同一話の詳細は断定しない。浦安市バッチ001（urayasu/2026-08-batch-001）にも同一record_idの重複recordが存在したため、本recordへ統合し、当該バッチ側は削除・deduplicated_records化した（2026-08-26）。</p>\n",
+    "rendered": "<p>浦安・堀江の田を見回っていた男が、池に架かる生臭い黒い丸太のような橋を見つけ、しばらく眺めていると、それがずるずると動き始めたという怪異譚。</p>\n",
     "protected": false
   },
   "featured_media": 0,
   "template": "",
   "folktale_theme": [
-    244,
-    273,
-    275,
+    987,
+    223,
     158,
-    274,
-    270
+    679,
+    248
   ],
   "folktale_story_type": [
-    276,
-    149
+    988,
+    228,
+    626
   ],
   "folktale_being": [
     271
@@ -38,17 +38,17 @@
     "type-folktale",
     "status-publish",
     "hentry",
-    "folktale_theme-244",
-    "folktale_theme-273",
-    "folktale_theme-275",
+    "folktale_theme-987",
+    "folktale_theme-223",
     "folktale_theme-158",
-    "folktale_theme-274",
-    "folktale_theme-270",
-    "folktale_story_type-276",
-    "folktale_story_type-149",
+    "folktale_theme-679",
+    "folktale_theme-248",
+    "folktale_story_type-988",
+    "folktale_story_type-228",
+    "folktale_story_type-626",
     "folktale_being-271"
   ],
   "slug_decoded": "蛇の橋",
   "link_decoded": "https://hatakiti.com/minwa/蛇の橋/",
-  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>蛇の橋</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>千葉県 浦安市</dd>\n                                                                <dt>場所</dt><dd>堀江 / 当代島 / 大三角</dd>\n                                                                <dt>分類</dt><dd>地名・場所伝承 / 民話</dd>\n                                                                <dt>登場人物・存在</dt><dd>蛇</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%9c%b0%e5%90%8d%e7%94%b1%e6%9d%a5/\">#地名由来</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%a9%8b/\">#橋</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%a9%8b%e3%81%ae%e4%bc%9d%e6%89%bf/\">#橋の伝承</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b0%b4%e8%be%ba/\">#水辺</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b0%b4%e8%be%ba%e4%bc%9d%e6%89%bf/\">#水辺伝承</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%9b%87%e4%bc%9d%e6%89%bf/\">#蛇伝承</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p>この民話は現在、詳しい内容を調査中です。資料に収録されていることは確認されています。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html\" target=\"_blank\" rel=\"noopener nofollow\">千葉県立図書館 千葉県の民話資料一覧 浦安市</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    参照日: 2026-08-26                                </div>\n                            </div>\n                        </li>\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://ndlsearch.ndl.go.jp/books/R100000002-I000002197466\" target=\"_blank\" rel=\"noopener nofollow\">浦安の世間話 : 前田治郎助の語り 国立国会図書館サーチ</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    参照日: 2026-08-26                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>蛇の橋</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>千葉県 浦安市 堀江</dd>\n                                                                <dt>場所</dt><dd>太郎池・次郎池（堀江）</dd>\n                                                                <dt>分類</dt><dd>動物怪異譚 / 怪談 / 水辺伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>堀江の百姓 / 蛇</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a0%80%e6%b1%9f/\">#堀江</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%80%aa%e7%95%b0/\">#怪異</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b0%b4%e8%be%ba/\">#水辺</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b1%a0/\">#池</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%9b%87/\">#蛇</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>浦安・堀江で百姓をしていた男が、夕方に田を見回りに行った際、池に架かる生臭い黒い丸太のような橋を見つける。しばらく眺めていると、その橋がずるずると動き始め、驚いて逃げた男が後で確かめに行くと、すでに姿を消していたという。</p>\n<p><strong>【民話の内容】</strong></p><p>堀江の方で百姓をしていた男が、ある日の夕方、田の見回りに出かけた。歩いていくと、なんとなく生臭いにおいがする。そのまま進むと、太郎池だったか次郎池だったか、その池に長い橋が架かっているのが見えた。黒く、丸太のような橋である。男は「あんな所に橋が架かっている、たいがい何だろうな」と思い、しばらく立ち止まって見ていた。すると、その橋がずるずるずるずると動き始めた。男は驚いて逃げ出し、後になって確かめに行ったが、その橋はもうどこにも見当たらなかったという。</p>\n            </div>\n                            <p class=\"hk-credit-badge\">本ページの内容は、出典資料を参考にAIが整理・要約したものです。文責：チャッピー</p>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                    <a href=\"https://hatakiti.com/minwa/%e8%9b%87%e3%81%ae%e6%b3%a1%e3%81%a8%e3%82%8a/\">蛇の泡とり</a>\n                                </div>\n                                                                    <div class=\"hk-record-sub\">関連する伝承です。</div>\n                                                            </div>\n                        </li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html\" target=\"_blank\" rel=\"noopener nofollow\">千葉県の民話 浦安市</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    千葉県立図書館 ・ 参照日: 2026-08-26                                </div>\n                            </div>\n                        </li>\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://j-folklore.com/l/book_482_ep_388.html\" target=\"_blank\" rel=\"noopener nofollow\">池に架かった生臭い黒い橋（日本伝承マップ：現代民話考9〈木霊・蛇〉より）</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考9 木霊・蛇』、話者：前田治郎助、採録：米屋陽一 ・ 参照日: 2026-10-08                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
 }
