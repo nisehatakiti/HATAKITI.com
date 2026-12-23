@@ -52,7 +52,7 @@ for (const f of allFiles) {
 }
 
 // Words that indicate internal research notes leaking into public text.
-const INTERNAL = /本文未確認|未確認|要確認|調査中|research|record_id|GitHub|batch|TODO|推定|おそらく|と思われる|題名から|不明だが/i;
+const INTERNAL = /補わない|補わず|補完しない|推測しない|本文未確認|未確認|要確認|調査中|research|record_id|GitHub|batch|TODO|推定|おそらく|と思われる|題名から|不明だが/i;
 const AGGREGATE = /伝承群|ネットワーク|network|traditions|総覧|諸説|一覧/i;
 // Body text that only describes the *research state* (title known, story
 // text not read) — it would render as a confirmed story but has none.

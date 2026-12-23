@@ -1,0 +1,481 @@
+{
+  "records": [
+    {
+      "schema_version": "1.0",
+      "record_id": "niigata-ghost-ship-bottomless-ladle",
+      "status": "draft",
+      "title": "難破船の幽霊船と底抜け柄杓",
+      "title_normalized": "難破船の幽霊船と底抜け柄杓",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "新潟県の伝承記録では、海で難破した船を幽霊船と呼び、出会うと絶叫するような声で柄杓をくれと呼ぶという。底を抜いた柄杓を与えなければ、その柄杓で海水を汲み入れ、こちらの船を沈めると伝えられる。",
+        "based_on_source_ids": [
+          "0780106"
+        ]
+      },
+      "story_summary": "海難で失われた船を幽霊船と呼び、その姿に出会うと絶叫するような声で柄杓を求められる。底を抜いた柄杓を渡さないと海水を汲み入れられて沈没するという、難破船の記憶と実用的な回避法が結び付いた短い伝承。",
+      "story_content": "佐藤豊「郷土の伝説（四）」には、海で難破した船を幽霊船と呼び、それに出会うと絶入るような声で柄杓をくれと呼ぶという話が収録されている。その際は底を抜いた柄杓を与えなければならず、万一、普通の柄杓を貸すと、それで水を汲み入れて船を沈めると伝えられる。\n\nこの記録で明示されるのは、幽霊船の由来を難破船と結び付ける説明、強い声による要求、柄杓を介した沈没の仕組み、底抜け柄杓という対処法である。地理情報も県名を超えて特定できないので、現段階では新潟県の広域事例として保持する。",
+      "region": {
+        "prefecture": "新潟県",
+        "historical_province": "越後国",
+        "municipality": null,
+        "area_name": null
+      },
+      "locations": [
+        "海上"
+      ],
+      "characters": [],
+      "beings": [
+        "幽霊船"
+      ],
+      "themes": [
+        "難破船",
+        "海上の怪異",
+        "底抜け柄杓",
+        "難破・水難の記憶",
+        "声による接近",
+        "記録の地域的不詳"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "0780106",
+          "title": "郷土の伝説（四）",
+          "publisher": "新潟県民俗学会（『高志路』5巻5号・通巻53号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0780106",
+          "publication_date": "1939-05",
+          "relevant_section": "掲載頁25",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。市町村の記載がないため、県より細かい地域を推定していない。本文にない出現時刻・姿・由来の詳細は追加せず、難破船という呼称の説明と対処法を区別して記録した。\n[2026-12-23 公開テキストから移動] story_content: 出現する時刻や具体的な海域、船幽霊の姿の細部は記録されていないため、他地域の話から補わない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "tenryu-river-kappa-ryugu-messenger-tatami",
+      "status": "draft",
+      "title": "天竜川流域・竜宮から来る水中の使者",
+      "title_normalized": "天竜川流域・竜宮から来る水中の使者",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "天竜川流域では、年に一度、水中の竜宮から使者が来て、その家の繁栄を保証すると伝えられた。ただし、蓼だけは食べさせないという約束を破ると、使者は淵へ戻って出てこなくなり、その家は衰えたという。",
+        "based_on_source_ids": [
+          "tenryu-kappa-ryugu-messenger-src"
+        ]
+      },
+      "story_summary": "竜宮から年に一度来る使者が家の繁栄を支えるが、蓼を食べさせない約束を破ると淵へ帰り、家が衰えるという話。",
+      "story_content": "柳田国男「河童の話」に記録された天竜川流域の伝承。水の中の竜宮から年に一度使者が来て、その家の繁栄を保証するとされる。ところが、蓼だけは食べさせないという約束を破ったため、使者は淵の中へ入ってしまい、戻ってこなくなった。その後、その家は衰えたという。話の中心は、河童が人を襲うことではなく、水界の使者と家の繁栄が約束によって結び付けられている点、そして禁じられた食物を与えたことが関係の断絶につながる点にある。\n\n蓼をめぐる約束は、単に食べ物の好みを語るものではなく、家の繁栄をもたらす水界の使者との関係を維持する条件として機能している。使者が年に一度訪れること、繁栄を保証すること、禁じた食物を与えること、使者が淵へ帰ること、家が衰えることが連続しており、約束違反が異界との関係を切断する筋立てになっている。記録上は使者の姿や正体が詳述されないため、一般的な河童像をそのまま当てはめず、「水中の竜宮から来る使者」という記述を保持する。",
+      "region": {
+        "prefecture": null,
+        "historical_province": null,
+        "municipality": null,
+        "area_name": "天竜川流域"
+      },
+      "locations": [
+        {
+          "name": "天竜川流域の淵",
+          "type": "水辺・伝承地域",
+          "description": "竜宮の使者が戻り、姿を消したとされる水域。固有名は資料要約にない。",
+          "source_ids": [
+            "tenryu-kappa-ryugu-messenger-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "竜宮からの使者",
+          "type": "水界の存在",
+          "description": "年に一度訪れて家の繁栄を保証するが、蓼を食べさせない約束が破られると淵へ戻る。",
+          "source_ids": [
+            "tenryu-kappa-ryugu-messenger-src"
+          ]
+        }
+      ],
+      "themes": [
+        "竜宮",
+        "水界の使者",
+        "家の繁栄",
+        "食物の禁忌",
+        "約束の破綻",
+        "淵",
+        "年一度の来訪",
+        "異界との関係維持",
+        "約束違反による繁栄の喪失"
+      ],
+      "story_type": [
+        "水界の来訪譚",
+        "禁忌譚",
+        "繁栄と衰退の由来譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "tenryu-kappa-ryugu-messenger-src",
+          "title": "河童の話",
+          "publisher": "実業之日本社（『日本民俗学』2巻2号）",
+          "publication_date": "1954-09-30",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1710008",
+          "relevant_section": "掲載頁5–6",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード1710008に基づく。来訪周期・繁栄の保証・蓼の禁忌・淵への帰還・家の衰退という因果の順序を明確化。地域は天竜川流域という資料表記を維持する。\n[2026-12-23 公開テキストから移動] story_content: 記録の地域表記は天竜川流域であり、具体的な市町村や家の所在地は補わない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-akai-torii",
+      "status": "draft",
+      "title": "赤い鳥居",
+      "title_normalized": "赤い鳥居",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "『浦安の世間話』に収録される「赤い鳥居」は、羽田の穴守さまの赤い鳥居にまつわる災いの伝承として、浦安の漁師の海上交通・信仰の記憶の中で語られている。工事を始めると人身事故が起こるという語りが紹介されている。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-URAYASU-AKAITORII",
+          "SRC-ALLREVIEWS-URAYASU-AKAITORII"
+        ]
+      },
+      "story_summary": "浦安の漁師の語りを紹介した書評では、羽田の穴守さまの赤い鳥居について、工事を始めると人身事故が起きるという伝承が語られている。浦安の漁村から見た海上交通と、海辺の信仰対象に対する畏れを示す話として記録されている。",
+      "story_content": "『浦安の世間話』の書評で紹介されている「赤い鳥居」の語りでは、羽田の穴守さまの赤い鳥居について、「あれを工事しかかってくんと人身事故が起きる」という話が伝えられている。これは浦安の海上交通によって結ばれた地域の信仰・怪異観念の一端として紹介されたものである。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安・江戸前の海上交通圏",
+        "source_description": "浦安民話索引と『浦安の世間話』の書評による。話中の信仰対象は羽田の穴守さま。"
+      },
+      "locations": [
+        {
+          "name": "羽田の穴守さま",
+          "location_type": "shrine_tradition_site",
+          "description": "赤い鳥居にまつわる災いの伝承の対象として語られる。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-ALLREVIEWS-URAYASU-AKAITORII"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "穴守さま",
+          "type": "神・信仰対象",
+          "role": "赤い鳥居にまつわる信仰対象"
+        }
+      ],
+      "themes": [
+        "鳥居",
+        "海上交通",
+        "信仰",
+        "災い",
+        "人身事故",
+        "江戸前漁村"
+      ],
+      "story_type": [
+        "信仰伝承",
+        "災異伝承",
+        "漁村世間話"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-AKAITORII",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "赤い鳥居／浦安の世間話／1992",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ALLREVIEWS-URAYASU-AKAITORII",
+          "title": "『浦安の世間話―前田治郎助の語り』書評",
+          "publisher": "ALL REVIEWS",
+          "source_type": "book_review",
+          "url": "https://allreviews.jp/review/1819/",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "羽田の穴守さまの赤い鳥居に関する引用",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館で正式収録題を確認し、ALL REVIEWSの書評から浦安の語りとして赤い鳥居と人身事故の具体的内容を確認した。『浦安の世間話』本文そのものは未直接閲覧のため、書評で確認できた範囲に限定した。\n[2026-12-23 公開テキストから移動] story_content: ここでは書評で確認できた部分だけを記録し、事故の具体例や鳥居の由来など、本文で確認できていない内容は補わない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "ehime-uwajima-umibozu-no-racing",
+      "status": "draft",
+      "title": "宇和島・海坊主の船と競漕してはならない",
+      "title_normalized": "宇和島・海坊主の船と競漕してはならない",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "愛媛県宇和島市の伝承では、海坊主の船には帆柱の滑車（セミ）が付いていないため見分けられるとされ、その船と競漕しても勝ち目がないので競争してはならないという。",
+        "based_on_source_ids": [
+          "ehime-uwajima-umibozu-no-racing-src"
+        ]
+      },
+      "story_summary": "海坊主の船は帆柱の滑車がないことを目印に見分けられ、競漕しても勝てないため、競争を避けるべきだと語られる。",
+      "story_content": "国際日本文化研究センター「怪異・妖怪伝承データベース」に収録された愛媛県宇和島市の記録。海坊主の船には帆柱のセミ（滑車）がついていないので、すぐに見分けられるという。その船と競漕しても勝ち目はないため、競漕してはいけないとされる。記録の中心は、海坊主の姿や船を沈める方法ではなく、船の装備に現れる異常な徴候と、それを見た際に避けるべき行動である。\n\n演劇的・民俗学的に筋を分解すると、「船具の欠落に気づく（徴候）→海坊主の船だと見分ける（認識）→競漕しない（回避行動）」という短い因果の形を持つ。危険を回避する知恵は、怪異との格闘や撃退ではなく、異常な徴候を見逃さず、勝ち目のない競争に入らないことに置かれている。これは資料要約から導ける構造の整理であり、伝承に記されていない遭遇後の展開を付け足すものではない。",
+      "region": {
+        "prefecture": "愛媛県",
+        "historical_province": "伊予",
+        "municipality": "宇和島市",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "宇和島市沿岸",
+          "type": "伝承地域",
+          "description": "海坊主の船に関する伝承の記録地域。個別の出現地点は資料要約からは特定できない。",
+          "source_ids": [
+            "ehime-uwajima-umibozu-no-racing-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "海坊主",
+          "type": "伝承存在",
+          "description": "帆柱の滑車がない船と結び付けられ、その船と競漕することを避けるよう伝えられる。",
+          "source_ids": [
+            "ehime-uwajima-umibozu-no-racing-src"
+          ]
+        }
+      ],
+      "themes": [
+        "海坊主",
+        "異常な船の特徴",
+        "競漕の禁忌",
+        "海上安全",
+        "徴候による識別",
+        "回避行動の教訓"
+      ],
+      "story_type": [
+        "海の怪異",
+        "禁忌伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-sea-bozu-traditions",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "related_motif"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "ehime-uwajima-umibozu-no-racing-src",
+          "title": "第五章 第三節：二 憑きもの・妖怪伝承",
+          "publisher": "愛媛県（『愛媛県史 民俗上巻』）",
+          "publication_date": "1983-03-31",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C3820086-000",
+          "relevant_section": "掲載頁829",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードC3820086-000に基づく。カード要約に記された船の特徴・競漕の禁忌のみを採録し、他地域の海坊主伝承と混同しない。 既存記述を深掘りし、船具の欠落を徴候、識別を認識、競漕を避けることを行動として整理。出典にない勝負の経過や怪異の正体は補っていない。\n[2026-12-23 公開テキストから移動] story_content: 資料要約にない競漕の結果や海坊主の正体は補わない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "hamamatsu-tenryu-tengu-forest-lantern-kamikakushi",
+      "status": "draft",
+      "title": "天竜・天狗の森に連なる提灯と神隠し",
+      "title_normalized": "天竜・天狗の森に連なる提灯と神隠し",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "静岡県浜松市天竜区の記録では、天狗の森に赤く少し青みがかった提灯のような光が数珠つなぎに見えることがあり、その近くで考え事や居眠りをするなど気が緩むと、天狗にさらわれるとされた。",
+        "based_on_source_ids": [
+          "hamamatsu-tengu-forest-lantern-src"
+        ]
+      },
+      "story_summary": "天狗の森に連なる提灯のような光が現れ、その近くで気を緩めると天狗にさらわれるとされた伝承。",
+      "story_content": "久谷哲久・斉藤八千代・井上まなみ「伝説」に記録された静岡県浜松市天竜区の伝承。天狗の森には、赤く、少し青みがかった提灯のようなものが数珠つなぎに見えることがある。その近くで考え事をしたり居眠りをしたりするなど、心に隙があると天狗にさらわれるとされた。同じ地域の別カードには、天狗が提灯を持って通り、その火を見ると赤痢や疫痢にかかるという話もある。本記録は、光を見ること自体を病と結び付ける話ではなく、光の近くで注意を失うことが連れ去りにつながる話として区別する。",
+      "region": {
+        "prefecture": "静岡県",
+        "historical_province": "遠江",
+        "municipality": "浜松市天竜区",
+        "area_name": "天狗の森"
+      },
+      "locations": [
+        {
+          "name": "天狗の森",
+          "type": "伝承地",
+          "description": "提灯状の光が連なって見え、天狗による神隠しが語られる場所。現在の具体的地点は資料要約からは特定できない。",
+          "source_ids": [
+            "hamamatsu-tengu-forest-lantern-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "伝承存在",
+          "description": "森の提灯状の光の近くで気を緩めた者をさらうとされる。",
+          "source_ids": [
+            "hamamatsu-tengu-forest-lantern-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "天狗の森",
+        "提灯状の光",
+        "神隠し",
+        "注意の弛緩",
+        "山林の禁忌"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "神隠し伝承",
+        "禁忌伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "hamamatsu-tengu-forest-lantern-src",
+          "title": "伝説",
+          "publisher": "中京大学郷土研究会『中京民俗』通巻8号",
+          "publication_date": "1971-04-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1260003",
+          "relevant_section": "掲載頁86",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード1260003に基づく。大茂沢の「提灯の火を見ると病になる」カード1260004とは別記録で、前者は光の近くでの神隠し、後者は火を見る禁忌として別々に保持する。\n[2026-12-23 公開テキストから移動] story_content: 資料要約にない具体的な被害者や帰還の展開は補わない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "ishikawa-hakusan-tengu-abducted-disciple-thirty-three-years",
+      "status": "draft",
+      "title": "白山・天狗にさらわれ弟子となった男の帰還",
+      "title_normalized": "白山・天狗にさらわれ弟子となった男の帰還",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "石川県白山市の天狗伝承。天狗にだまされて連れ去られ、弟子として修行した男が33年目に帰還する。その男が雑木原を燃やす際、畑の周囲を指でなぞる「天狗さんの水縄」を行うと、火がそこから先へ燃え広がらなかったと語られる。",
+        "based_on_source_ids": [
+          "2470002"
+        ]
+      },
+      "story_summary": "天狗に連れ去られて弟子となった男が33年目に帰り、天狗から得たとされる火除けの技を示す伝承。",
+      "story_content": "国際日本文化研究センター「怪異・妖怪伝承データベース」カード2470002に収録された石川県白山市の伝承。男は天狗にだまされて連れて行かれ、弟子となって修行した。33年目に帰ってきた男が雑木原を燃やすとき、「天狗さんの水縄」と呼ばれる方法として、畑の周囲を指で書くと、火は延焼せず、その場所で消えたという。その際、天狗の使者とされる鳶が鳴き、天狗の親方である「ミナカミの旦那」が現れる。\n\n筋の構造は、連れ去りと修行、長期間の不在、帰還後に示される技、天狗側の使者・親方の出現という段階に分かれる。「天狗さんの水縄」は火の広がりを境界線で止める技として語られるが、資料が伝える民俗的な説明であり、実際の防火方法として扱うものではない。",
+      "region": {
+        "prefecture": "石川県",
+        "historical_province": "加賀国",
+        "municipality": "白山市",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "白山市（具体地点不詳）",
+          "type": "伝承地域",
+          "description": "カードには市名が記載されるが、細かな地区・山名は特定できない。",
+          "source_ids": [
+            "2470002"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "天狗にさらわれた男",
+          "role": "天狗の弟子となり、33年目に帰還する人物"
+        },
+        {
+          "name": "ミナカミの旦那",
+          "role": "天狗の親方として語られる存在"
+        }
+      ],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "伝承存在",
+          "description": "男を連れ去って弟子とし、帰還後の火除けの技や鳶の使者と結び付けられる。",
+          "source_ids": [
+            "2470002"
+          ]
+        },
+        {
+          "name": "鳶",
+          "type": "天狗の使者",
+          "description": "男が雑木原を燃やす際に鳴いたと記録される。",
+          "source_ids": [
+            "2470002"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗隠し",
+        "異界での修行",
+        "長期不在と帰還",
+        "火除け",
+        "境界を引く技"
+      ],
+      "story_type": [
+        "神隠し譚",
+        "天狗伝承",
+        "由来・技法伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "2470002",
+          "title": "加賀・能登の天狗伝説考",
+          "author": "小倉学",
+          "publisher": "昔話伝説研究会『昔話伝説研究』通巻2号",
+          "publication_date": "1972-04-30",
+          "relevant_section": "掲載頁19",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2470002",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研カード2470002に基づく。33年、天狗さんの水縄、鳶、ミナカミの旦那の要素を採録。水縄を現実の防火技術として説明せず、具体的な修行場所など未記載情報を補わない。\n[2026-12-23 公開テキストから移動] story_content: カードに記された以上の修行内容や、男がどこで過ごしたかは補わない。"
+    }
+  ]
+}
