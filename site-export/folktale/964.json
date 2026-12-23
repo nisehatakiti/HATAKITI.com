@@ -1,0 +1,47 @@
+{
+  "id": 964,
+  "date": "2026-12-23T13:58:02",
+  "date_gmt": "2026-12-23T04:58:02",
+  "modified": "2026-12-23T13:58:02",
+  "modified_gmt": "2026-12-23T04:58:02",
+  "slug": "%e5%8b%9d%e7%94%b0%e3%81%ae%e6%b2%b3%e7%ab%a5",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e5%8b%9d%e7%94%b0%e3%81%ae%e6%b2%b3%e7%ab%a5/",
+  "title": {
+    "rendered": "勝田の河童"
+  },
+  "content": {
+    "rendered": "<p>八千代市勝田の民俗資料に記録された河童伝承。深い川で泳いだり遊んだりしていると河童が現れて悪さをすると語られている。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    799,
+    657,
+    748,
+    157
+  ],
+  "folktale_story_type": [
+    537,
+    639
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-964",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-799",
+    "folktale_theme-657",
+    "folktale_theme-748",
+    "folktale_theme-157",
+    "folktale_story_type-537",
+    "folktale_story_type-639"
+  ],
+  "slug_decoded": "勝田の河童",
+  "link_decoded": "https://hatakiti.com/minwa/勝田の河童/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>勝田の河童</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>千葉県 八千代市 勝田</dd>\n                                                                <dt>場所</dt><dd>勝田の川</dd>\n                                                                <dt>分類</dt><dd>世間話 / 河童伝承</dd>\n                                                        </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%ad%90%e3%81%a9%e3%82%82/\">#子ども</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%b7%9d/\">#川</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b0%b4%e9%9b%a3/\">#水難</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b2%b3%e7%ab%a5/\">#河童</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>勝田では、川の深いところで泳いだり遊んだりしていると河童が出てきて悪さをするという世間話が記録されている。</p>\n<p><strong>【民話の内容】</strong></p><p>勝田では、川の深いところで泳いだり遊んだりしていると河童が出てきて悪さをするという世間話が記録されている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/YoukaiCard/1310111.html\" target=\"_blank\" rel=\"noopener nofollow\">河童（勝田の民俗 千葉県八千代市勝田）</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国際日本文化研究センター                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

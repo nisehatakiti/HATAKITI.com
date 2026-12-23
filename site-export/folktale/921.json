@@ -1,0 +1,47 @@
+{
+  "id": 921,
+  "date": "2026-12-23T13:58:06",
+  "date_gmt": "2026-12-23T04:58:06",
+  "modified": "2026-12-23T13:58:06",
+  "modified_gmt": "2026-12-23T04:58:06",
+  "slug": "%e5%ae%89%e9%a3%9f%e3%83%bb%e9%be%8d%e8%a7%92%e5%af%ba%e3%81%ae%e3%83%87%e3%82%a8%e3%83%80%e3%83%a9%e3%83%9c%e3%83%83%e3%83%81",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e5%ae%89%e9%a3%9f%e3%83%bb%e9%be%8d%e8%a7%92%e5%af%ba%e3%81%ae%e3%83%87%e3%82%a8%e3%83%80%e3%83%a9%e3%83%9c%e3%83%83%e3%83%81/",
+  "title": {
+    "rendered": "安食・龍角寺のデエダラボッチ"
+  },
+  "content": {
+    "rendered": "<p>安食周辺では、デエダラボッチの足跡や背負っていたものが地形になったとする伝承が記録され、印旛沼も巨人の行動と結び付けられている。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    676,
+    1011,
+    809,
+    677,
+    1012
+  ],
+  "folktale_story_type": [
+    151
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-921",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-676",
+    "folktale_theme-1011",
+    "folktale_theme-809",
+    "folktale_theme-677",
+    "folktale_theme-1012",
+    "folktale_story_type-151"
+  ],
+  "slug_decoded": "安食・龍角寺のデエダラボッチ",
+  "link_decoded": "https://hatakiti.com/minwa/安食・龍角寺のデエダラボッチ/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>安食・龍角寺のデエダラボッチ</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>千葉県 印旛郡栄町・印西周辺 安食・龍角寺周辺</dd>\n                                                                <dt>場所</dt><dd>龍角寺・大鷲神社・印旛沼</dd>\n                                                                <dt>分類</dt><dd>地域伝承</dd>\n                                                        </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e3%83%80%e3%82%a4%e3%83%80%e3%83%a9%e3%83%9c%e3%83%83%e3%83%81/\">#ダイダラボッチ</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%8d%b0%e6%97%9b%e6%b2%bc/\">#印旛沼</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%9c%b0%e5%bd%a2%e7%94%b1%e6%9d%a5/\">#地形由来</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%b7%a8%e4%ba%ba/\">#巨人</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%be%8d%e8%a7%92%e5%af%ba/\">#龍角寺</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>デエダラボッチの足跡だとされる場所が各地にあり、安食町の龍角寺付近の足跡や、印旛沼、大鷲神社の山が巨人の行動によってできたと伝えられている。</p>\n<p><strong>【民話の内容】</strong></p><p>デエダラボッチの足跡だとされる場所が各地にあり、安食町の龍角寺付近の足跡や、印旛沼、大鷲神社の山が巨人の行動によってできたと伝えられている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=2210031\" target=\"_blank\" rel=\"noopener nofollow\">国際日本文化研究センター 怪異・妖怪伝承データベース</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国際日本文化研究センター                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

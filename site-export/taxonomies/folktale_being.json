@@ -1,7 +1,7 @@
 [
   {
     "id": 159,
-    "count": 28,
+    "count": 38,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e6%b2%b3%e7%ab%a5/",
     "name": "河童",
@@ -31,7 +31,7 @@
   },
   {
     "id": 272,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%99%bd%e8%9b%87/",
     "name": "白蛇",
@@ -41,7 +41,7 @@
   },
   {
     "id": 309,
-    "count": 1,
+    "count": 2,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e5%b9%bd%e9%9c%8a/",
     "name": "幽霊",
@@ -51,7 +51,7 @@
   },
   {
     "id": 511,
-    "count": 14,
+    "count": 29,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%8b%90/",
     "name": "狐",
@@ -61,7 +61,7 @@
   },
   {
     "id": 524,
-    "count": 1,
+    "count": 4,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%83%a0%e3%82%b8%e3%83%8a/",
     "name": "ムジナ",
@@ -71,7 +71,7 @@
   },
   {
     "id": 532,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e4%b8%8d%e5%8b%95%e6%98%8e%e7%8e%8b/",
     "name": "不動明王",
@@ -141,7 +141,7 @@
   },
   {
     "id": 581,
-    "count": 25,
+    "count": 38,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e5%a4%a9%e7%8b%97/",
     "name": "天狗",
@@ -161,7 +161,7 @@
   },
   {
     "id": 599,
-    "count": 4,
+    "count": 7,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%8b%90%e7%81%ab/",
     "name": "狐火",
@@ -201,7 +201,7 @@
   },
   {
     "id": 627,
-    "count": 25,
+    "count": 26,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e5%a4%a7%e8%9b%87/",
     "name": "大蛇",
@@ -211,7 +211,7 @@
   },
   {
     "id": 635,
-    "count": 12,
+    "count": 16,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e5%b1%b1%e5%a7%a5/",
     "name": "山姥",
@@ -221,7 +221,7 @@
   },
   {
     "id": 642,
-    "count": 10,
+    "count": 11,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e6%b5%b7%e5%9d%8a%e4%b8%bb/",
     "name": "海坊主",
@@ -261,7 +261,7 @@
   },
   {
     "id": 690,
-    "count": 5,
+    "count": 7,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e8%88%b9%e5%b9%bd%e9%9c%8a/",
     "name": "船幽霊",
@@ -281,7 +281,7 @@
   },
   {
     "id": 717,
-    "count": 1,
+    "count": 2,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e9%b3%b6/",
     "name": "鳶",
@@ -361,7 +361,7 @@
   },
   {
     "id": 783,
-    "count": 2,
+    "count": 3,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%8b%bc/",
     "name": "狼",
@@ -571,7 +571,7 @@
   },
   {
     "id": 984,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%99%bd%e9%bc%a0/",
     "name": "白鼠",
@@ -581,7 +581,7 @@
   },
   {
     "id": 1010,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e5%b1%b1%e9%96%93%e3%81%ae%e8%b7%af%e5%82%8d%e3%81%ae%e7%a4%be/",
     "name": "山間の路傍の社",
@@ -591,7 +591,7 @@
   },
   {
     "id": 1016,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%81%a7%e3%81%88%e3%81%a0%e3%82%89%e3%81%bc%e3%81%86/",
     "name": "でえだらぼう",
@@ -601,7 +601,7 @@
   },
   {
     "id": 1022,
-    "count": 0,
+    "count": 3,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e5%9c%b0%e8%94%b5%e8%8f%a9%e8%96%a9/",
     "name": "地蔵菩薩",
@@ -611,7 +611,7 @@
   },
   {
     "id": 1031,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e9%bb%92%e3%81%84%e5%a4%a7%e8%9b%87/",
     "name": "黒い大蛇",
@@ -621,7 +621,7 @@
   },
   {
     "id": 1043,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%a9%b4%e5%ae%88%e3%81%95%e3%81%be/",
     "name": "穴守さま",
@@ -631,7 +631,7 @@
   },
   {
     "id": 1054,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e4%ba%94%e9%83%8e%e3%81%95%e3%82%93%e3%81%ae%e9%9c%8a/",
     "name": "五郎さんの霊",
@@ -641,7 +641,7 @@
   },
   {
     "id": 1058,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e8%9b%87%ef%bc%88%e5%bc%81%e5%a4%a9%e6%a7%98%e3%81%ae%e5%8c%96%e8%ba%ab%ef%bc%89/",
     "name": "蛇（弁天様の化身）",
@@ -651,7 +651,7 @@
   },
   {
     "id": 1067,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e6%b5%b7%e3%81%a7%e4%ba%a1%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%9f%e4%ba%ba%e3%80%85%e3%81%ae%e9%9c%8a/",
     "name": "海で亡くなった人々の霊",
@@ -661,7 +661,7 @@
   },
   {
     "id": 1070,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e4%ba%80%e4%b9%97%e8%96%ac%e5%b8%ab%e5%a6%82%e6%9d%a5/",
     "name": "亀乗薬師如来",
@@ -671,7 +671,7 @@
   },
   {
     "id": 1089,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e9%9d%92%e9%9d%a2%e9%87%91%e5%89%9b%e8%8f%a9%e8%96%a9/",
     "name": "青面金剛菩薩",
@@ -681,7 +681,7 @@
   },
   {
     "id": 1090,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e4%b8%89%e7%8c%bf/",
     "name": "三猿",
@@ -691,7 +691,7 @@
   },
   {
     "id": 1100,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%a8%b2%e8%8d%b7%e7%a5%9e/",
     "name": "稲荷神",
@@ -701,7 +701,7 @@
   },
   {
     "id": 1107,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%83%ad%e3%82%af%e3%83%96%e3%83%8e%e3%83%9b%e3%82%b7%ef%bc%88%e5%85%ad%e9%83%a8%e3%81%ae%e6%98%9f%ef%bc%89/",
     "name": "ロクブノホシ（六部の星）",
@@ -711,7 +711,7 @@
   },
   {
     "id": 1112,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%83%9f%e3%83%8e%e3%82%ac%e3%83%a1/",
     "name": "ミノガメ",
@@ -721,7 +721,7 @@
   },
   {
     "id": 1118,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%81%8a%e7%8a%ac%e6%a7%98%ef%bc%88%e4%b8%89%e5%b3%b0%e3%81%ae%e7%8b%bc%e7%a5%9e%ef%bc%89/",
     "name": "お犬様（三峰の狼神）",
@@ -731,7 +731,7 @@
   },
   {
     "id": 1119,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%8b%90%ef%bc%88%e7%8b%90%e3%81%a4%e3%81%8d%ef%bc%89/",
     "name": "狐（狐つき）",
@@ -741,7 +741,7 @@
   },
   {
     "id": 1122,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%82%bf%e3%83%8c%e3%82%ad/",
     "name": "タヌキ",
@@ -751,7 +751,7 @@
   },
   {
     "id": 1127,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e5%8c%96%e3%81%91%e7%8c%ab/",
     "name": "化け猫",
@@ -761,7 +761,7 @@
   },
   {
     "id": 1134,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%8c%ab%e5%ae%9f%e3%81%ae%e5%bc%81%e5%a4%a9%e6%a7%98/",
     "name": "猫実の弁天様",
@@ -771,7 +771,7 @@
   },
   {
     "id": 1137,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%81%ad%e3%82%93%e3%81%ad%e3%82%8d%e3%82%88%e3%82%a9%e3%81%ae%e5%a5%b3/",
     "name": "ねんねろよォの女",
@@ -781,7 +781,7 @@
   },
   {
     "id": 1154,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e4%b8%89%e9%80%94%e3%81%ae%e5%b7%9d%e3%81%ae%e8%88%b9%e9%a0%ad/",
     "name": "三途の川の船頭",
@@ -791,7 +791,7 @@
   },
   {
     "id": 1159,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e6%ad%bb%e8%80%85%e3%81%ae%e9%9c%8a/",
     "name": "死者の霊",
@@ -801,7 +801,7 @@
   },
   {
     "id": 1164,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e9%8e%ae%e5%ae%88%e3%81%95%e3%81%be/",
     "name": "鎮守さま",
@@ -811,7 +811,7 @@
   },
   {
     "id": 1168,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%8c%ab/",
     "name": "猫",
@@ -821,7 +821,7 @@
   },
   {
     "id": 1174,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e6%b5%b7%e3%81%bc%e3%81%86%e3%81%9a/",
     "name": "海ぼうず",
@@ -831,7 +831,7 @@
   },
   {
     "id": 1188,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e9%9b%a3%e8%88%b9%e3%81%97%e3%81%9f%e4%ba%a1%e9%9c%8a/",
     "name": "難船した亡霊",
@@ -841,7 +841,7 @@
   },
   {
     "id": 1238,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%ab%9c%e5%ae%ae/",
     "name": "竜宮",
@@ -851,7 +851,7 @@
   },
   {
     "id": 1321,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e5%b9%bd%e9%9c%8a%e8%88%b9/",
     "name": "幽霊船",
@@ -861,7 +861,7 @@
   },
   {
     "id": 1328,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%82%b7%e3%83%96%e3%83%a4%e3%82%b5%e3%83%b3/",
     "name": "シブヤサン",
@@ -871,7 +871,7 @@
   },
   {
     "id": 1329,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e5%b1%b1%e7%ab%a5/",
     "name": "山童",
@@ -881,7 +881,7 @@
   },
   {
     "id": 1341,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%82%bb%e3%82%b3/",
     "name": "セコ",
@@ -891,7 +891,7 @@
   },
   {
     "id": 1348,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%82%ac%e3%82%b3%ef%bc%8f%e3%82%ac%e3%83%af%e3%83%83%e3%83%91/",
     "name": "ガコ／ガワッパ",
@@ -901,7 +901,7 @@
   },
   {
     "id": 1411,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e9%95%b7%e5%9b%9b%e9%83%8e%e7%8b%90/",
     "name": "長四郎狐",
@@ -911,7 +911,7 @@
   },
   {
     "id": 1412,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e3%81%8a%e3%81%95%e3%82%93%e7%8b%90/",
     "name": "おさん狐",
@@ -921,7 +921,7 @@
   },
   {
     "id": 1413,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e9%95%b7%e5%8d%81%e9%83%8e%e7%8b%90/",
     "name": "長十郎狐",
@@ -931,7 +931,7 @@
   },
   {
     "id": 1457,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%a8%b2%e8%8d%b7/",
     "name": "稲荷",
@@ -951,7 +951,7 @@
   },
   {
     "id": 1470,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%8b%b8/",
     "name": "狸",
@@ -961,7 +961,7 @@
   },
   {
     "id": 1481,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%ab%9c%e5%ae%ae%e3%81%8b%e3%82%89%e3%81%ae%e4%bd%bf%e8%80%85/",
     "name": "竜宮からの使者",
@@ -971,7 +971,7 @@
   },
   {
     "id": 1497,
-    "count": 0,
+    "count": 1,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/%e7%ab%8b%e5%b1%b1%e7%b8%9b%e4%b9%97%e5%9d%8a/",
     "name": "立山縛乗坊",

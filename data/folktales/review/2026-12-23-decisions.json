@@ -32,8 +32,8 @@
       "reason": "「伝わる」という所在情報のみで、話の筋がない。"
     },
     "chiba-urayasu-disneyland-shirayuki-izumi": {
-      "verdict": "owner decision",
-      "reason": "1990年代の学生の噂（現代伝説）で、実在のテーマパーク名が中心。民話として掲載するかはHATAKITIが判断する。"
+      "verdict": "excluded",
+      "reason": "2026-12-23 HATAKITI判断：民話として掲載しない（現代の噂・実在テーマパーク中心）。"
     },
     "chiba-ichikawa-kitsune-to-oihagi": {
       "verdict": "hold (no confirmed story)",
@@ -42,6 +42,10 @@
     "chiba-urayasu-onatsu-kitsune": {
       "verdict": "hold (no confirmed story)",
       "reason": "調査メモを除くと、書評で紹介された一場面（「綿ちょうだい」）しか残らず、話の筋がない。"
+    },
+    "okinawa-miyako-maiyaka-gi-tree-tradition": {
+      "verdict": "hold (no confirmed story)",
+      "reason": "2026-12-23 HATAKITI判断：話の筋が未確認のため下書きに戻した（サイト上 post 859）。"
     }
   }
 }

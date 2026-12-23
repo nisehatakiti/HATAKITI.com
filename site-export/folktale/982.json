@@ -1,0 +1,50 @@
+{
+  "id": 982,
+  "date": "2026-12-23T13:58:01",
+  "date_gmt": "2026-12-23T04:58:01",
+  "modified": "2026-12-23T13:58:01",
+  "modified_gmt": "2026-12-23T04:58:01",
+  "slug": "%e5%a4%a7%e6%9d%b1%e3%83%bb%e5%a5%b3%e3%81%ab%e5%8c%96%e3%81%91%e3%81%9f%e7%8b%90%e3%81%8c%e9%ad%9a%e3%82%92%e5%a5%aa%e3%81%86",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e5%a4%a7%e6%9d%b1%e3%83%bb%e5%a5%b3%e3%81%ab%e5%8c%96%e3%81%91%e3%81%9f%e7%8b%90%e3%81%8c%e9%ad%9a%e3%82%92%e5%a5%aa%e3%81%86/",
+  "title": {
+    "rendered": "大東・女に化けた狐が魚を奪う"
+  },
+  "content": {
+    "rendered": "<p>岩手県一関市大東町の伝承。魚を担いでいた人が、女に化けた狐に魚を取られたという。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    516,
+    510,
+    179,
+    1276,
+    1189
+  ],
+  "folktale_story_type": [
+    814
+  ],
+  "folktale_being": [
+    511
+  ],
+  "class_list": [
+    "post-982",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-516",
+    "folktale_theme-510",
+    "folktale_theme-179",
+    "folktale_theme-1276",
+    "folktale_theme-1189",
+    "folktale_story_type-814",
+    "folktale_being-511"
+  ],
+  "slug_decoded": "大東・女に化けた狐が魚を奪う",
+  "link_decoded": "https://hatakiti.com/minwa/大東・女に化けた狐が魚を奪う/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>大東・女に化けた狐が魚を奪う</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>岩手県 一関市大東町 旧中川村</dd>\n                                                                <dt>場所</dt><dd>道</dd>\n                                                                <dt>分類</dt><dd>狐の化かし譚</dd>\n                                                                <dt>登場人物・存在</dt><dd>魚を担いでいた人 / 狐</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%8c%96%e3%81%8b%e3%81%97/\">#化かし</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a4%89%e8%ba%ab/\">#変身</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%8b%90/\">#狐</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%a3%9f%e3%81%b9%e7%89%a9%e3%82%92%e5%a5%aa%e3%81%86/\">#食べ物を奪う</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%ad%9a/\">#魚</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>魚を運ぶ人が女に化けた狐にだまされ、魚を奪われたという短い伝承。</p>\n<p><strong>【民話の内容】</strong></p><p>東洋大学民俗研究会『旧中川村の民俗―岩手県東磐井郡大東町旧中川村―』に記録された伝承。魚を担いでいた人が、女に化けた狐に魚を取られたという。個別カードの要約は短く、女がどのように話しかけたか、魚を取られたと気づいた経緯は記されていないため、詳細は補わずに記録する。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1460500\" target=\"_blank\" rel=\"noopener nofollow\">九 口承文芸</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    東洋大学民俗研究会（『旧中川村の民俗―岩手県東磐井郡大東町旧中川村―』昭和47年度号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

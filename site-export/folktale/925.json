@@ -1,0 +1,53 @@
+{
+  "id": 925,
+  "date": "2026-12-23T13:58:05",
+  "date_gmt": "2026-12-23T04:58:05",
+  "modified": "2026-12-23T13:58:05",
+  "modified_gmt": "2026-12-23T04:58:05",
+  "slug": "%e3%81%8a%e7%b5%8c%e5%a1%9a",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e3%81%8a%e7%b5%8c%e5%a1%9a/",
+  "title": {
+    "rendered": "お経塚"
+  },
+  "content": {
+    "rendered": "<p>1680年の暴風雨と津波で苦しむ村人を救うため、新井寺の慈たん和尚がハマグリの貝殻一つ一つに法華経文を書いて埋め、塚を築いて祈祷したと伝える話。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    1026,
+    1023,
+    1024,
+    278,
+    1027,
+    1025
+  ],
+  "folktale_story_type": [
+    155,
+    803,
+    281
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-925",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-1026",
+    "folktale_theme-1023",
+    "folktale_theme-1024",
+    "folktale_theme-278",
+    "folktale_theme-1027",
+    "folktale_theme-1025",
+    "folktale_story_type-155",
+    "folktale_story_type-803",
+    "folktale_story_type-281"
+  ],
+  "slug_decoded": "お経塚",
+  "link_decoded": "https://hatakiti.com/minwa/お経塚/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>お経塚</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>千葉県 市川市 新井・相之川・欠真間</dd>\n                                                                <dt>場所</dt><dd>新井寺</dd>\n                                                                <dt>分類</dt><dd>信仰伝承 / 寺院伝承 / 災害伝承</dd>\n                                                                <dt>登場人物・存在</dt><dd>慈たん和尚</dd>\n                                    </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%a1%9a/\">#塚</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%9a%b4%e9%a2%a8%e9%9b%a8/\">#暴風雨</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b3%95%e8%8f%af%e7%b5%8c/\">#法華経</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b4%a5%e6%b3%a2/\">#津波</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%b5%b7%e8%be%ba/\">#海辺</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%a5%88%e7%a5%b7/\">#祈祷</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>延宝8年の暴風雨と津波に見舞われた新井・相之川・欠真間の村々で、新井寺の慈たん和尚が村人を救おうと、海辺で拾ったハマグリの貝殻に法華経文を書き、土に埋めて塚を築き祈祷したという。</p>\n<p><strong>【民話の内容】</strong></p><p>今から約300年前、現在の新井、相之川、欠真間の前面は海で、村人たちは塩を焼き、魚や貝を採り、田畑を耕して暮らしていた。延宝8年（1680年）8月6日、前夜からの大雨と暴風が続き、大津波が堤防を壊して塩田や田畑を越え、民家へ押し寄せた。被害を目の当たりにした新井村・新井寺の慈たん和尚は村人を救うことを決意し、海辺からハマグリの貝殻を集めた。一つ一つの貝殻に法華経文を書き、それを土に埋めて塚を築き、その上で祈祷したと伝えられる。</p>\n            </div>\n                            <p class=\"hk-credit-badge\">本ページの内容は、出典資料を参考にAIが整理・要約したものです。文責：チャッピー</p>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://www.city.ichikawa.lg.jp/site/library/2359.html\" target=\"_blank\" rel=\"noopener nofollow\">お経塚</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    市川市立図書館 ・ 参照日: 2026-09-07                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

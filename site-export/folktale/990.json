@@ -1,0 +1,47 @@
+{
+  "id": 990,
+  "date": "2026-12-23T13:58:00",
+  "date_gmt": "2026-12-23T04:58:00",
+  "modified": "2026-12-23T13:58:00",
+  "modified_gmt": "2026-12-23T04:58:00",
+  "slug": "%e5%b7%9d%e5%a4%a9%e7%8b%97%e3%81%ae%e7%81%ab%e3%81%ae%e7%8e%89%e3%81%a8%e9%ad%9a%e3%81%ae%e4%be%9b%e3%81%88%e7%89%a9",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e5%b7%9d%e5%a4%a9%e7%8b%97%e3%81%ae%e7%81%ab%e3%81%ae%e7%8e%89%e3%81%a8%e9%ad%9a%e3%81%ae%e4%be%9b%e3%81%88%e7%89%a9/",
+  "title": {
+    "rendered": "川天狗の火の玉と魚の供え物"
+  },
+  "content": {
+    "rendered": "<p>神奈川県相模原市の伝承では、夜中に川へ行くと暗闇の中を火の玉が転がってくることがあり、川天狗と呼ばれた。現れたときは河原の石を洗い清め、獲れた魚を供えると消えるという。また、投網をする人影や大勢の声、松明の灯が見えても実際には何もない現象も川天狗の仕業とされた。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    1309,
+    1311,
+    1308,
+    1310
+  ],
+  "folktale_story_type": [
+    651,
+    152
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-990",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-1309",
+    "folktale_theme-1311",
+    "folktale_theme-1308",
+    "folktale_theme-1310",
+    "folktale_story_type-651",
+    "folktale_story_type-152"
+  ],
+  "slug_decoded": "川天狗の火の玉と魚の供え物",
+  "link_decoded": "https://hatakiti.com/minwa/川天狗の火の玉と魚の供え物/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>川天狗の火の玉と魚の供え物</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>神奈川県 相模原市 旧相州内郷村</dd>\n                                                                                    <dt>分類</dt><dd>俗信 / 妖怪伝承</dd>\n                                                        </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%b7%9d%e3%81%ae%e6%80%aa%e7%95%b0/\">#川の怪異</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%bc%81%e3%81%ae%e7%a6%81%e5%bf%8c/\">#漁の禁忌</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%81%ab%e3%81%ae%e7%8e%89/\">#火の玉</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%ad%9a%e3%81%ae%e4%be%9b%e3%81%88%e7%89%a9/\">#魚の供え物</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>夜の川の火の玉や、姿の見えない漁人の気配を川天狗とし、魚を供えて鎮める伝承。</p>\n<p><strong>【民話の内容】</strong></p><p>『神奈川県史 各論編5 民俗』の「川天狗」には、夜中に川へ行くと、真っ暗な中を火の玉が転がってくることがあり、それを川天狗と呼ぶとある。川天狗が出たときは、河原の石を洗い清め、獲れた魚を供えると消えるという。投網をしていると少し離れた場所でも同じように投網をする者が見える場合や、大勢の声と松明の灯があるように感じられても実際には何もない場合も、川天狗の仕業と説明されている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C1450062-000\" target=\"_blank\" rel=\"noopener nofollow\">第六編 信仰生活 第三章 俗信 第一節 妖怪・憑きもの</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    神奈川県（『神奈川県史 各論編5 民俗』）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

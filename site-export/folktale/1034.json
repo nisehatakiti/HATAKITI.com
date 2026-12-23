@@ -1,0 +1,47 @@
+{
+  "id": 1034,
+  "date": "2026-12-23T13:57:57",
+  "date_gmt": "2026-12-23T04:57:57",
+  "modified": "2026-12-23T13:57:57",
+  "modified_gmt": "2026-12-23T04:57:57",
+  "slug": "%e5%a4%a9%e7%8b%97%e3%81%ab%e9%9a%a0%e3%81%95%e3%82%8c%e3%81%9f%e9%8e%8c%e3%82%92%e8%a8%80%e8%91%89%e3%81%a7%e5%8f%96%e3%82%8a%e6%88%bb%e3%81%99",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e5%a4%a9%e7%8b%97%e3%81%ab%e9%9a%a0%e3%81%95%e3%82%8c%e3%81%9f%e9%8e%8c%e3%82%92%e8%a8%80%e8%91%89%e3%81%a7%e5%8f%96%e3%82%8a%e6%88%bb%e3%81%99/",
+  "title": {
+    "rendered": "天狗に隠された鎌を言葉で取り戻す"
+  },
+  "content": {
+    "rendered": "<p>富山県富山市の伝承では、稲刈りや草刈りの際に天狗が鎌を隠すことがある。そのとき、決まった言い回しを口にすると鎌がすぐ見つかるという。天狗はその言葉を嫌うため、鎌を返すと説明されている。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    1500,
+    285,
+    1501,
+    605
+  ],
+  "folktale_story_type": [
+    651,
+    152
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-1034",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-1500",
+    "folktale_theme-285",
+    "folktale_theme-1501",
+    "folktale_theme-605",
+    "folktale_story_type-651",
+    "folktale_story_type-152"
+  ],
+  "slug_decoded": "天狗に隠された鎌を言葉で取り戻す",
+  "link_decoded": "https://hatakiti.com/minwa/天狗に隠された鎌を言葉で取り戻す/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>天狗に隠された鎌を言葉で取り戻す</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>富山県 富山市</dd>\n                                                                                    <dt>分類</dt><dd>俗信 / 妖怪伝承</dd>\n                                                        </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%a8%80%e8%91%89%e3%81%ae%e7%a6%81%e5%bf%8c/\">#言葉の禁忌</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%be%b2%e4%bd%9c%e6%a5%ad/\">#農作業</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%81%93%e5%85%b7%e9%9a%a0%e3%81%97/\">#道具隠し</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%8e%8c/\">#鎌</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>天狗に鎌を隠されたとき、特定の言い回しを唱えると鎌が見つかるという伝承。</p>\n<p><strong>【民話の内容】</strong></p><p>高崎正秀「天狗の話」によると、富山県富山市では、天狗は「醒さ物」を嫌うとされ、稲刈りや草刈りの際に鎌を隠すことがある。その場合、「今朝塩鮪きっただが、何処へ行ったろうかの」と言うと、鎌がすぐ見つかるという。資料では、天狗がその言葉を嫌うので鎌を返すのだと説明されている。引用句は古い記録の表記を尊重し、意味の不明な語を現代語に置き換えていない。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2240220\" target=\"_blank\" rel=\"noopener nofollow\">天狗の話</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    民族発行所（『民族』4巻1号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

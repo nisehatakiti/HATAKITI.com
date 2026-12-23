@@ -148,6 +148,7 @@ if (m > 0) {
     'hold (no confirmed story)': '保留：話の筋が未確認',
     'fix-before-import': '保留：出典なし／調査用ファイル',
     'owner decision': '要判断',
+    excluded: '掲載しない',
   };
   const esc = (s) => String(s).replace(/\|/g, '\\|');
   const out = ['# 未公開の民話レコード 精査結果', '', `- 生成: \`node tools/audit-folktales.mjs --md\`（${new Date().toISOString().slice(0, 10)}）`, '- 手動判定: `data/folktales/review/*.json`', ''];

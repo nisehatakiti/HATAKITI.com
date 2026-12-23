@@ -1,0 +1,47 @@
+{
+  "id": 1014,
+  "date": "2026-12-23T13:57:58",
+  "date_gmt": "2026-12-23T04:57:58",
+  "modified": "2026-12-23T13:57:58",
+  "modified_gmt": "2026-12-23T04:57:58",
+  "slug": "%e4%bd%90%e6%b8%a1%e3%82%92%e5%8f%96%e3%82%8d%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e9%ac%bc%e3%81%a8%e7%af%80%e5%88%86%e3%81%ae%e8%b1%86",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e4%bd%90%e6%b8%a1%e3%82%92%e5%8f%96%e3%82%8d%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e9%ac%bc%e3%81%a8%e7%af%80%e5%88%86%e3%81%ae%e8%b1%86/",
+  "title": {
+    "rendered": "佐渡を取ろうとした鬼と節分の豆"
+  },
+  "content": {
+    "rendered": "<p>新潟県佐渡市金沢村の伝承では、北から来た鬼が佐渡を取ると言うと、金北山大権現は節分の豆から芽が出たら渡すと答えた。豆が芽を出したため、権現は土竜を作って豆を枯らそうとしたが、鬼は猫を作って土竜を捕らえさせた。この話から節分の豆はよく炒らなければならないと説明される。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    1266,
+    1415,
+    1414,
+    1416
+  ],
+  "folktale_story_type": [
+    154,
+    1417
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-1014",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-1266",
+    "folktale_theme-1415",
+    "folktale_theme-1414",
+    "folktale_theme-1416",
+    "folktale_story_type-154",
+    "folktale_story_type-1417"
+  ],
+  "slug_decoded": "佐渡を取ろうとした鬼と節分の豆",
+  "link_decoded": "https://hatakiti.com/minwa/佐渡を取ろうとした鬼と節分の豆/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>佐渡を取ろうとした鬼と節分の豆</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>新潟県 佐渡市 旧金沢村</dd>\n                                                                                    <dt>分類</dt><dd>由来譚 / 神仏譚</dd>\n                                                        </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%af%80%e5%88%86/\">#節分</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%bf%92%e4%bf%97%e3%81%ae%e7%94%b1%e6%9d%a5/\">#習俗の由来</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%b1%86%e3%81%be%e3%81%8d/\">#豆まき</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%ac%bc%e3%81%a8%e3%81%ae%e9%a7%86%e3%81%91%e5%bc%95%e3%81%8d/\">#鬼との駆け引き</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>鬼と金北山大権現の駆け引きから、節分の豆を炒る習俗の由来を語る伝承。</p>\n<p><strong>【民話の内容】</strong></p><p>茅原鐵蔵「佐渡金澤村より」によれば、昔、北から来た鬼が佐渡を取ると言った。金北山大権現は、節分の豆から芽が出たら佐渡を渡そうと応じたが、豆は芽を出した。そこで権現は土竜を作って大豆を枯らそうとしたものの、鬼は猫を作り、土竜を捕まえさせたという。この由来譚は、節分の豆をよく炒る習俗を説明する形で伝えられている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0640237_001\" target=\"_blank\" rel=\"noopener nofollow\">佐渡金澤村より</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    郷土研究社（『郷土研究』4巻1号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

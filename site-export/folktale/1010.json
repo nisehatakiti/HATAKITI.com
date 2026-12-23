@@ -1,0 +1,47 @@
+{
+  "id": 1010,
+  "date": "2026-12-23T13:57:59",
+  "date_gmt": "2026-12-23T04:57:59",
+  "modified": "2026-12-23T13:57:59",
+  "modified_gmt": "2026-12-23T04:57:59",
+  "slug": "%e7%84%bc%e3%81%84%e3%81%9f%e9%b0%af%e3%81%a8%e6%9f%8a%e3%82%92%e6%81%90%e3%82%8c%e3%81%a6%e9%80%83%e3%81%92%e3%82%8b%e9%ac%bc",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e7%84%bc%e3%81%84%e3%81%9f%e9%b0%af%e3%81%a8%e6%9f%8a%e3%82%92%e6%81%90%e3%82%8c%e3%81%a6%e9%80%83%e3%81%92%e3%82%8b%e9%ac%bc/",
+  "title": {
+    "rendered": "焼いた鰯と柊を恐れて逃げる鬼"
+  },
+  "content": {
+    "rendered": "<p>奈良県奈良市の年中行事記録では、節分の夜、鬼は焼いた鰯の臭いに誘われて家へ来るが、柊で目を突かれて逃げるとも、鰯の頭を焼いた悪臭を嫌って逃げるとも伝えられる。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    1395,
+    1266,
+    1393,
+    1394
+  ],
+  "folktale_story_type": [
+    651,
+    590
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-1010",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-1395",
+    "folktale_theme-1266",
+    "folktale_theme-1393",
+    "folktale_theme-1394",
+    "folktale_story_type-651",
+    "folktale_story_type-590"
+  ],
+  "slug_decoded": "焼いた鰯と柊を恐れて逃げる鬼",
+  "link_decoded": "https://hatakiti.com/minwa/焼いた鰯と柊を恐れて逃げる鬼/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>焼いた鰯と柊を恐れて逃げる鬼</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>奈良県 奈良市</dd>\n                                                                                    <dt>分類</dt><dd>俗信 / 年中行事</dd>\n                                                        </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%9f%8a/\">#柊</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%af%80%e5%88%86/\">#節分</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%ac%bc%e9%99%a4%e3%81%91/\">#鬼除け</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e9%b0%af/\">#鰯</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>節分に焼いた鰯と柊を用いて鬼を遠ざけるという習俗。</p>\n<p><strong>【民話の内容】</strong></p><p>『奈良県史12 民俗（上）』の年中行事の記録では、節分の夜に鬼が焼いた鰯の臭いに誘われてやって来るが、柊で目を突かれて逃げるという説明と、鰯の頭を焼いた悪臭を嫌って逃げるという説明が併記されている。鬼の侵入を防ぐために、臭いと棘のある植物を組み合わせる習俗として記録する。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C2910020-000\" target=\"_blank\" rel=\"noopener nofollow\">第五章 暮しのリズム：第二節 春の行事</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    名著出版（『奈良県史12 民俗（上）』）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

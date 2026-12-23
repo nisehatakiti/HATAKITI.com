@@ -1,0 +1,47 @@
+{
+  "id": 966,
+  "date": "2026-12-23T13:58:02",
+  "date_gmt": "2026-12-23T04:58:02",
+  "modified": "2026-12-23T13:58:02",
+  "modified_gmt": "2026-12-23T04:58:02",
+  "slug": "%e8%b6%b3%e3%81%aa%e3%81%97%e5%a4%a9%e7%8b%97%e3%81%ae%e8%b6%b3%e4%bc%91%e3%82%81%e3%81%ae%e5%b2%a9",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e8%b6%b3%e3%81%aa%e3%81%97%e5%a4%a9%e7%8b%97%e3%81%ae%e8%b6%b3%e4%bc%91%e3%82%81%e3%81%ae%e5%b2%a9/",
+  "title": {
+    "rendered": "足なし天狗の足休めの岩"
+  },
+  "content": {
+    "rendered": "<p>愛媛県大洲市旧河辺村の伝承では、山の神の祠の左にある大石を「足なし天狗の足休めの岩」と呼ぶ。山で木を切っていた杣が、何度も頭を踏まれるように感じて斧を振ると、天狗の足を切ってしまった。それ以来、足なし天狗として祀られたという。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    740,
+    1196,
+    1194,
+    1195
+  ],
+  "folktale_story_type": [
+    523,
+    154
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-966",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-740",
+    "folktale_theme-1196",
+    "folktale_theme-1194",
+    "folktale_theme-1195",
+    "folktale_story_type-523",
+    "folktale_story_type-154"
+  ],
+  "slug_decoded": "足なし天狗の足休めの岩",
+  "link_decoded": "https://hatakiti.com/minwa/足なし天狗の足休めの岩/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>足なし天狗の足休めの岩</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>愛媛県 大洲市 旧喜多郡河辺村</dd>\n                                                                                    <dt>分類</dt><dd>妖怪譚 / 由来譚</dd>\n                                                        </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e5%b1%b1%e3%81%ae%e7%a5%9e/\">#山の神</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%a8%b9%e6%9c%a8%e4%bc%90%e6%8e%a1/\">#樹木伐採</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e7%a5%a0%e3%81%a8%e5%b2%a9/\">#祠と岩</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%ba%ab%e4%bd%93%e3%81%ae%e4%b8%80%e9%83%a8%e3%82%92%e5%a4%b1%e3%81%86%e6%80%aa%e7%95%b0/\">#身体の一部を失う怪異</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>山仕事中に天狗の足を切った杣の話と、足なし天狗の岩の由来。</p>\n<p><strong>【民話の内容】</strong></p><p>国学院大学民俗学研究会「愛媛県喜多郡河辺村」に収録された伝承では、山の神の祠の左に大きな石があり、「足なし天狗の足休めの岩」と呼ばれている。杣が山で木を切っていると、何かが頭を何度も踏んだため払いのけたが、それでも続いた。杣があつかましいと思って斧を頭上で振ると、天狗の足を切ってしまったという。杣は無心で行ったため、天狗にも心を読めなかったのだと説明され、その後は足なし天狗として祀られた。天狗は風の神とも伝えられている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2366255\" target=\"_blank\" rel=\"noopener nofollow\">愛媛県喜多郡河辺村</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    国学院大学民俗学研究会（『民俗採訪』通巻昭和60年度号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}

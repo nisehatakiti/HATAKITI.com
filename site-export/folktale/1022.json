@@ -1,0 +1,45 @@
+{
+  "id": 1022,
+  "date": "2026-12-23T13:57:58",
+  "date_gmt": "2026-12-23T04:57:58",
+  "modified": "2026-12-23T13:57:58",
+  "modified_gmt": "2026-12-23T04:57:58",
+  "slug": "%e6%b2%b3%e7%ab%a5%e3%81%8c%e6%89%8b%e3%82%92%e8%bf%94%e3%81%97%e3%81%a6%e3%82%82%e3%82%89%e3%81%84%e5%a6%99%e8%96%ac%e3%82%92%e6%95%99%e3%81%88%e3%82%8b",
+  "status": "publish",
+  "type": "folktale",
+  "link": "https://hatakiti.com/minwa/%e6%b2%b3%e7%ab%a5%e3%81%8c%e6%89%8b%e3%82%92%e8%bf%94%e3%81%97%e3%81%a6%e3%82%82%e3%82%89%e3%81%84%e5%a6%99%e8%96%ac%e3%82%92%e6%95%99%e3%81%88%e3%82%8b/",
+  "title": {
+    "rendered": "河童が手を返してもらい妙薬を教える"
+  },
+  "content": {
+    "rendered": "<p>埼玉県熊谷市の伝承では、便所に入った女性が何度も毛むくじゃらの怪しい手に尻を撫でられ、その手を懐刀で切り落とした。翌日、老人が手を返してほしいと訪れ、手を返してもらうと傷薬の処方を伝えたという。</p>\n",
+    "protected": false
+  },
+  "featured_media": 0,
+  "template": "",
+  "folktale_theme": [
+    207,
+    719,
+    1444
+  ],
+  "folktale_story_type": [
+    721,
+    523
+  ],
+  "folktale_being": [],
+  "class_list": [
+    "post-1022",
+    "folktale",
+    "type-folktale",
+    "status-publish",
+    "hentry",
+    "folktale_theme-207",
+    "folktale_theme-719",
+    "folktale_theme-1444",
+    "folktale_story_type-721",
+    "folktale_story_type-523"
+  ],
+  "slug_decoded": "河童が手を返してもらい妙薬を教える",
+  "link_decoded": "https://hatakiti.com/minwa/河童が手を返してもらい妙薬を教える/",
+  "rendered_main": "<article class=\"hk-article\">\n            <header class=\"hk-article-header\">\n                <div class=\"hk-card-type\">日本民話</div>\n                <h1>河童が手を返してもらい妙薬を教える</h1>\n            </header>\n\n            \n            <div class=\"hk-record-box\">\n                <dl>\n                                            <dt>地域</dt><dd>埼玉県 熊谷市</dd>\n                                                                                    <dt>分類</dt><dd>報恩譚 / 妖怪譚</dd>\n                                                        </dl>\n            </div>\n\n                            <ul class=\"hk-tag-list\">\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e6%81%a9%e8%bf%94%e3%81%97/\">#恩返し</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%96%ac/\">#薬</a></li>\n                                            <li><a href=\"https://hatakiti.com/minwa-theme/%e8%ba%ab%e4%bd%93%e3%81%ae%e4%b8%80%e9%83%a8%e3%82%92%e8%bf%94%e3%81%99/\">#身体の一部を返す</a></li>\n                                    </ul>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">民話の内容</h2>\n            <div class=\"hk-article-body\">\n                <p><strong>【あらすじ】</strong></p><p>女性に手を切り落とされた河童が、手を返してもらった礼に傷薬の処方を教える話。</p>\n<p><strong>【民話の内容】</strong></p><p>中田千畝「河童の妙藥」に収録された埼玉県熊谷市の話では、女性が便所に入るたびに、毛むくじゃらの怪しい手に尻を撫でられることが続いた。女性は懐刀でその手を切り落とした。翌日、老人が訪ねてきて手を返してほしいと頼み、女性が返すと、礼として傷薬の処方を教えたという。資料では怪しい手の主を河童とする文脈で紹介されている。</p>\n            </div>\n            \n                        <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">関連する民話</h2>\n                            <p class=\"hk-card-excerpt\">関連する民話はまだ登録されていません。</p>\n            \n            <hr class=\"hk-divider\">            <h2 class=\"hk-review-heading\">出典・参考資料</h2>\n                            <ul class=\"hk-record-list\">\n                                            <li>\n                            <div class=\"hk-record-info\">\n                                <div class=\"hk-record-title\">\n                                                                            <a href=\"https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1231422\" target=\"_blank\" rel=\"noopener nofollow\">河童の妙藥</a>\n                                                                    </div>\n                                <div class=\"hk-record-sub\">\n                                    三元社（『旅と伝説』2号）                                </div>\n                            </div>\n                        </li>\n                                    </ul>\n            \n                    </article>"
+}
