@@ -31,7 +31,7 @@
   },
   {
     "id": 151,
-    "count": 97,
+    "count": 96,
     "description": "",
     "link": "https://hatakiti.com/minwa-story-type/%e5%9c%b0%e5%9f%9f%e4%bc%9d%e6%89%bf/",
     "name": "地域伝承",
@@ -441,7 +441,7 @@
   },
   {
     "id": 485,
-    "count": 55,
+    "count": 54,
     "description": "",
     "link": "https://hatakiti.com/minwa-story-type/%e6%80%aa%e7%95%b0%e4%bc%9d%e6%89%bf/",
     "name": "怪異伝承",
@@ -901,7 +901,7 @@
   },
   {
     "id": 687,
-    "count": 5,
+    "count": 6,
     "description": "",
     "link": "https://hatakiti.com/minwa-story-type/%e6%b5%b7%e3%81%ae%e6%80%aa%e7%95%b0/",
     "name": "海の怪異",
@@ -1586,6 +1586,886 @@
     "link": "https://hatakiti.com/minwa-story-type/%e8%b1%8a%e6%bc%81%e7%a5%88%e9%a1%98%e4%bc%9d%e6%89%bf/",
     "name": "豊漁祈願伝承",
     "slug": "%e8%b1%8a%e6%bc%81%e7%a5%88%e9%a1%98%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1015,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%b7%a8%e4%ba%ba%e4%bc%9d%e6%89%bf/",
+    "name": "巨人伝承",
+    "slug": "%e5%b7%a8%e4%ba%ba%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1021,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e4%be%9b%e9%a4%8a%e4%bc%9d%e6%89%bf/",
+    "name": "供養伝承",
+    "slug": "%e4%be%9b%e9%a4%8a%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1030,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%9c%9f%e5%9c%b0%e4%bc%9d%e6%89%bf/",
+    "name": "土地伝承",
+    "slug": "%e5%9c%9f%e5%9c%b0%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1041,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%81%bd%e7%95%b0%e4%bc%9d%e6%89%bf/",
+    "name": "災異伝承",
+    "slug": "%e7%81%bd%e7%95%b0%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1042,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%bc%81%e6%9d%91%e4%b8%96%e9%96%93%e8%a9%b1/",
+    "name": "漁村世間話",
+    "slug": "%e6%bc%81%e6%9d%91%e4%b8%96%e9%96%93%e8%a9%b1",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1046,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%bc%81%e6%9d%91%e4%bc%9d%e6%89%bf/",
+    "name": "漁村伝承",
+    "slug": "%e6%bc%81%e6%9d%91%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1050,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e8%aa%95%e7%94%9f%e8%ad%9a/",
+    "name": "誕生譚",
+    "slug": "%e8%aa%95%e7%94%9f%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1053,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%ad%bb%e8%80%85%e4%bc%9d%e6%89%bf/",
+    "name": "死者伝承",
+    "slug": "%e6%ad%bb%e8%80%85%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1057,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%8b%95%e7%89%a9%e5%a0%b1%e6%81%a9%e8%ad%9a/",
+    "name": "動物報恩譚",
+    "slug": "%e5%8b%95%e7%89%a9%e5%a0%b1%e6%81%a9%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1066,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%9b%86%e8%a1%8c%e4%ba%8b%e4%bc%9d%e6%89%bf/",
+    "name": "盆行事伝承",
+    "slug": "%e7%9b%86%e8%a1%8c%e4%ba%8b%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1074,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e4%bd%93%e9%a8%93%e8%ab%87/",
+    "name": "体験談",
+    "slug": "%e4%bd%93%e9%a8%93%e8%ab%87",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1083,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%ad%b4%e5%8f%b2%e4%bc%9d%e6%89%bf/",
+    "name": "歴史伝承",
+    "slug": "%e6%ad%b4%e5%8f%b2%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1087,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%9c%b0%e5%9f%9f%e5%8f%b2/",
+    "name": "地域史",
+    "slug": "%e5%9c%b0%e5%9f%9f%e5%8f%b2",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1088,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%af%ba%e7%a4%be%e3%83%bb%e7%9f%b3%e9%80%a0%e7%89%a9%e4%bc%9d%e6%89%bf/",
+    "name": "寺社・石造物伝承",
+    "slug": "%e5%af%ba%e7%a4%be%e3%83%bb%e7%9f%b3%e9%80%a0%e7%89%a9%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1099,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e4%b8%8d%e6%80%9d%e8%ad%b0%e3%81%aa%e4%bd%93%e9%a8%93/",
+    "name": "不思議な体験",
+    "slug": "%e4%b8%8d%e6%80%9d%e8%ad%b0%e3%81%aa%e4%bd%93%e9%a8%93",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1105,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%98%9f%e8%be%b0%e4%bc%9d%e6%89%bf/",
+    "name": "星辰伝承",
+    "slug": "%e6%98%9f%e8%be%b0%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1106,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%a4%a9%e5%80%99%e4%bc%9d%e6%89%bf/",
+    "name": "天候伝承",
+    "slug": "%e5%a4%a9%e5%80%99%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1126,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%8c%96%e3%81%91%e7%8c%ab%e4%bc%9d%e6%89%bf/",
+    "name": "化け猫伝承",
+    "slug": "%e5%8c%96%e3%81%91%e7%8c%ab%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1132,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e4%ba%88%e5%85%86%e4%bc%9d%e6%89%bf/",
+    "name": "予兆伝承",
+    "slug": "%e4%ba%88%e5%85%86%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1133,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%ae%88%e8%ad%b7%e7%a5%9e%e4%bc%9d%e6%89%bf/",
+    "name": "守護神伝承",
+    "slug": "%e5%ae%88%e8%ad%b7%e7%a5%9e%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1141,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%94%a3%e6%a5%ad%e4%bc%9d%e6%89%bf/",
+    "name": "産業伝承",
+    "slug": "%e7%94%a3%e6%a5%ad%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1147,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%9c%b0%e5%9f%9f%e5%8f%b2%e4%bc%9d%e6%89%bf/",
+    "name": "地域史伝承",
+    "slug": "%e5%9c%b0%e5%9f%9f%e5%8f%b2%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1150,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e4%ba%ba%e7%89%a9%e7%ac%91%e8%a9%b1/",
+    "name": "人物笑話",
+    "slug": "%e4%ba%ba%e7%89%a9%e7%ac%91%e8%a9%b1",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1171,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e8%a8%80%e8%91%89%e3%81%ae%e7%94%b1%e6%9d%a5%e8%ad%9a/",
+    "name": "言葉の由来譚",
+    "slug": "%e8%a8%80%e8%91%89%e3%81%ae%e7%94%b1%e6%9d%a5%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1180,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%b5%b5%e7%94%bb%e4%bc%9d%e6%89%bf/",
+    "name": "絵画伝承",
+    "slug": "%e7%b5%b5%e7%94%bb%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1183,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%af%ba%e7%a4%be%e7%b8%81%e8%b5%b7%e3%83%bb%e4%b8%96%e9%96%93%e8%a9%b1/",
+    "name": "寺社縁起・世間話",
+    "slug": "%e5%af%ba%e7%a4%be%e7%b8%81%e8%b5%b7%e3%83%bb%e4%b8%96%e9%96%93%e8%a9%b1",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1187,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%b5%b7%e9%9b%a3%e4%bc%9d%e6%89%bf/",
+    "name": "海難伝承",
+    "slug": "%e6%b5%b7%e9%9b%a3%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1201,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%b1%b1%e3%81%ae%e7%a6%81%e5%bf%8c/",
+    "name": "山の禁忌",
+    "slug": "%e5%b1%b1%e3%81%ae%e7%a6%81%e5%bf%8c",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1202,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%80%aa%e9%9f%b3%e4%bc%9d%e6%89%bf/",
+    "name": "怪音伝承",
+    "slug": "%e6%80%aa%e9%9f%b3%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1208,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a6%81%e5%bf%8c%e4%bc%9d%e6%89%bf/",
+    "name": "禁忌伝承",
+    "slug": "%e7%a6%81%e5%bf%8c%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1212,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%8e%88%e4%b8%8e%e8%ad%9a/",
+    "name": "授与譚",
+    "slug": "%e6%8e%88%e4%b8%8e%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1216,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%9f%a5%e8%ad%98%e6%8e%88%e4%b8%8e%e8%ad%9a/",
+    "name": "知識授与譚",
+    "slug": "%e7%9f%a5%e8%ad%98%e6%8e%88%e4%b8%8e%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1217,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%95%b0%e9%a1%9e%e3%81%a8%e3%81%ae%e4%ba%a4%e6%b8%89/",
+    "name": "異類との交渉",
+    "slug": "%e7%95%b0%e9%a1%9e%e3%81%a8%e3%81%ae%e4%ba%a4%e6%b8%89",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1220,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e8%a6%8b%e9%96%93%e9%81%95%e3%81%84%e8%ad%9a/",
+    "name": "見間違い譚",
+    "slug": "%e8%a6%8b%e9%96%93%e9%81%95%e3%81%84%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1229,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%a6%96%e6%80%aa%e8%b5%b7%e6%ba%90%e8%ad%9a/",
+    "name": "妖怪起源譚",
+    "slug": "%e5%a6%96%e6%80%aa%e8%b5%b7%e6%ba%90%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1236,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%b0%b4%e8%be%ba%e3%81%ae%e4%bc%9d%e6%89%bf/",
+    "name": "水辺の伝承",
+    "slug": "%e6%b0%b4%e8%be%ba%e3%81%ae%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1237,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%95%b0%e7%95%8c%e3%81%b8%e3%81%ae%e5%85%a5%e5%8f%a3/",
+    "name": "異界への入口",
+    "slug": "%e7%95%b0%e7%95%8c%e3%81%b8%e3%81%ae%e5%85%a5%e5%8f%a3",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1250,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%96%ab%e7%97%85%e7%94%b1%e6%9d%a5%e3%83%bb%e8%ad%a6%e6%88%92%e8%ad%9a/",
+    "name": "疫病由来・警戒譚",
+    "slug": "%e7%96%ab%e7%97%85%e7%94%b1%e6%9d%a5%e3%83%bb%e8%ad%a6%e6%88%92%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1254,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e9%9f%b3%e3%81%ae%e6%80%aa%e7%95%b0/",
+    "name": "音の怪異",
+    "slug": "%e9%9f%b3%e3%81%ae%e6%80%aa%e7%95%b0",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1264,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a5%9e%e9%9a%a0%e3%81%97%e8%ad%9a/",
+    "name": "神隠し譚",
+    "slug": "%e7%a5%9e%e9%9a%a0%e3%81%97%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1265,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%94%b1%e6%9d%a5%e3%83%bb%e6%8a%80%e6%b3%95%e4%bc%9d%e6%89%bf/",
+    "name": "由来・技法伝承",
+    "slug": "%e7%94%b1%e6%9d%a5%e3%83%bb%e6%8a%80%e6%b3%95%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1269,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%ae%b6%e4%bc%9d/",
+    "name": "家伝",
+    "slug": "%e5%ae%b6%e4%bc%9d",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1272,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a5%9f%e3%82%8a%e8%ad%9a/",
+    "name": "祟り譚",
+    "slug": "%e7%a5%9f%e3%82%8a%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1275,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%a4%89%e8%ba%ab%e8%ad%9a/",
+    "name": "変身譚",
+    "slug": "%e5%a4%89%e8%ba%ab%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1280,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%80%aa%e7%95%b0%e7%9b%ae%e6%92%83%e8%ad%9a/",
+    "name": "怪異目撃譚",
+    "slug": "%e6%80%aa%e7%95%b0%e7%9b%ae%e6%92%83%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1281,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e8%87%aa%e7%84%b6%e7%8f%be%e8%b1%a1%e3%81%ae%e4%bc%9d%e6%89%bf%e7%9a%84%e8%a7%a3%e9%87%88/",
+    "name": "自然現象の伝承的解釈",
+    "slug": "%e8%87%aa%e7%84%b6%e7%8f%be%e8%b1%a1%e3%81%ae%e4%bc%9d%e6%89%bf%e7%9a%84%e8%a7%a3%e9%87%88",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1286,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e4%b8%8d%e6%80%9d%e8%ad%b0%e3%81%aa%e5%ae%9d%e7%89%a9%e8%ad%9a/",
+    "name": "不思議な宝物譚",
+    "slug": "%e4%b8%8d%e6%80%9d%e8%ad%b0%e3%81%aa%e5%ae%9d%e7%89%a9%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1287,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a6%81%e5%bf%8c%e7%a0%b4%e3%82%8a%e8%ad%9a/",
+    "name": "禁忌破り譚",
+    "slug": "%e7%a6%81%e5%bf%8c%e7%a0%b4%e3%82%8a%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1292,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%b1%b1%e5%a7%a5%e6%98%94%e8%a9%b1/",
+    "name": "山姥昔話",
+    "slug": "%e5%b1%b1%e5%a7%a5%e6%98%94%e8%a9%b1",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1293,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e9%80%83%e8%b5%b0%e8%ad%9a/",
+    "name": "逃走譚",
+    "slug": "%e9%80%83%e8%b5%b0%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1297,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%91%bc%e7%a7%b0%e4%bc%9d%e6%89%bf/",
+    "name": "呼称伝承",
+    "slug": "%e5%91%bc%e7%a7%b0%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1298,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%9b%ae%e6%92%83%e4%bc%9d%e6%89%bf/",
+    "name": "目撃伝承",
+    "slug": "%e7%9b%ae%e6%92%83%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1319,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%80%aa%e7%95%b0%e9%81%ad%e9%81%87%e8%ad%9a/",
+    "name": "怪異遭遇譚",
+    "slug": "%e6%80%aa%e7%95%b0%e9%81%ad%e9%81%87%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1320,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a6%81%e5%bf%8c%e3%83%bb%e5%af%be%e5%87%a6%e4%bc%9d%e6%89%bf/",
+    "name": "禁忌・対処伝承",
+    "slug": "%e7%a6%81%e5%bf%8c%e3%83%bb%e5%af%be%e5%87%a6%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1326,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a5%ad%e7%a5%80%e4%bc%9d%e6%89%bf/",
+    "name": "祭祀伝承",
+    "slug": "%e7%a5%ad%e7%a5%80%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1327,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e4%bf%97%e4%bf%a1%e3%83%bb%e8%a8%80%e8%aa%9e%e4%bc%9d%e6%89%bf/",
+    "name": "俗信・言語伝承",
+    "slug": "%e4%bf%97%e4%bf%a1%e3%83%bb%e8%a8%80%e8%aa%9e%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1333,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%94%9f%e6%b4%bb%e7%9f%a5%e3%83%bb%e7%a6%81%e5%bf%8c/",
+    "name": "生活知・禁忌",
+    "slug": "%e7%94%9f%e6%b4%bb%e7%9f%a5%e3%83%bb%e7%a6%81%e5%bf%8c",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1334,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%b0%b4%e9%9b%a3%e4%bc%9d%e6%89%bf/",
+    "name": "水難伝承",
+    "slug": "%e6%b0%b4%e9%9b%a3%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1339,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%ad%a3%e7%af%80%e4%bc%9d%e6%89%bf/",
+    "name": "季節伝承",
+    "slug": "%e5%ad%a3%e7%af%80%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1340,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%b1%b1%e5%b7%9d%e5%a2%83%e7%95%8c%e4%bc%9d%e6%89%bf/",
+    "name": "山川境界伝承",
+    "slug": "%e5%b1%b1%e5%b7%9d%e5%a2%83%e7%95%8c%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1347,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e8%be%b2%e8%80%95%e3%83%bb%e5%b9%b4%e4%b8%ad%e8%a1%8c%e4%ba%8b%e4%bc%9d%e6%89%bf/",
+    "name": "農耕・年中行事伝承",
+    "slug": "%e8%be%b2%e8%80%95%e3%83%bb%e5%b9%b4%e4%b8%ad%e8%a1%8c%e4%ba%8b%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1353,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e8%bf%91%e7%8f%be%e4%bb%a3%e3%81%ae%e4%bc%9d%e6%89%bf%e8%a8%98%e9%8c%b2/",
+    "name": "近現代の伝承記録",
+    "slug": "%e8%bf%91%e7%8f%be%e4%bb%a3%e3%81%ae%e4%bc%9d%e6%89%bf%e8%a8%98%e9%8c%b2",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1355,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a6%81%e5%bf%8c%e3%83%bb%e6%88%92%e3%82%81/",
+    "name": "禁忌・戒め",
+    "slug": "%e7%a6%81%e5%bf%8c%e3%83%bb%e6%88%92%e3%82%81",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1360,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e8%a8%80%e3%81%84%e7%bf%92%e3%82%8f%e3%81%97/",
+    "name": "言い習わし",
+    "slug": "%e8%a8%80%e3%81%84%e7%bf%92%e3%82%8f%e3%81%97",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1361,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%a6%96%e6%80%aa%e5%9b%9e%e9%81%bf%e3%81%ae%e7%bf%92%e4%bf%97/",
+    "name": "妖怪回避の習俗",
+    "slug": "%e5%a6%96%e6%80%aa%e5%9b%9e%e9%81%bf%e3%81%ae%e7%bf%92%e4%bf%97",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1364,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e8%a1%8c%e6%96%b9%e4%b8%8d%e6%98%8e%e8%ad%9a/",
+    "name": "行方不明譚",
+    "slug": "%e8%a1%8c%e6%96%b9%e4%b8%8d%e6%98%8e%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1367,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%ad%a3%e4%bd%93%e9%9c%b2%e8%a6%8b%e8%ad%9a/",
+    "name": "正体露見譚",
+    "slug": "%e6%ad%a3%e4%bd%93%e9%9c%b2%e8%a6%8b%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1378,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%ae%9d%e7%89%a9%e8%ad%9a/",
+    "name": "宝物譚",
+    "slug": "%e5%ae%9d%e7%89%a9%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1386,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%a9%9a%e5%a7%bb%e8%ad%9a/",
+    "name": "婚姻譚",
+    "slug": "%e5%a9%9a%e5%a7%bb%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1387,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%a9%9f%e7%9f%a5%e8%ad%9a/",
+    "name": "機知譚",
+    "slug": "%e6%a9%9f%e7%9f%a5%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1403,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%a5%91%e7%b4%84%e8%ad%9a/",
+    "name": "契約譚",
+    "slug": "%e5%a5%91%e7%b4%84%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1417,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a5%9e%e4%bb%8f%e8%ad%9a/",
+    "name": "神仏譚",
+    "slug": "%e7%a5%9e%e4%bb%8f%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1437,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%a4%a9%e7%8b%97%e8%ad%9a/",
+    "name": "天狗譚",
+    "slug": "%e5%a4%a9%e7%8b%97%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1443,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%bc%81%e6%b0%91%e4%bc%9d%e6%89%bf/",
+    "name": "漁民伝承",
+    "slug": "%e6%bc%81%e6%b0%91%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1455,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a8%b2%e8%8d%b7%e4%bf%a1%e4%bb%b0%e4%bc%9d%e6%89%bf/",
+    "name": "稲荷信仰伝承",
+    "slug": "%e7%a8%b2%e8%8d%b7%e4%bf%a1%e4%bb%b0%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1456,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a5%ad%e7%a5%80%e3%81%ae%e5%a4%89%e5%8c%96%e3%81%ab%e3%81%be%e3%81%a4%e3%82%8f%e3%82%8b%e4%bc%9d%e6%89%bf/",
+    "name": "祭祀の変化にまつわる伝承",
+    "slug": "%e7%a5%ad%e7%a5%80%e3%81%ae%e5%a4%89%e5%8c%96%e3%81%ab%e3%81%be%e3%81%a4%e3%82%8f%e3%82%8b%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1460,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%bf%92%e4%bf%97%e7%94%b1%e6%9d%a5%e8%ad%9a/",
+    "name": "習俗由来譚",
+    "slug": "%e7%bf%92%e4%bf%97%e7%94%b1%e6%9d%a5%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1463,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%9f%84%e6%9d%93%e5%9e%8b%e4%bc%9d%e6%89%bf/",
+    "name": "柄杓型伝承",
+    "slug": "%e6%9f%84%e6%9d%93%e5%9e%8b%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1468,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%a6%81%e5%bf%8c%e3%83%bb%e4%bf%97%e4%bf%a1/",
+    "name": "禁忌・俗信",
+    "slug": "%e7%a6%81%e5%bf%8c%e3%83%bb%e4%bf%97%e4%bf%a1",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1469,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%8c%96%e3%81%8b%e3%81%97%e4%bc%9d%e6%89%bf/",
+    "name": "化かし伝承",
+    "slug": "%e5%8c%96%e3%81%8b%e3%81%97%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1479,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%b0%b4%e7%95%8c%e3%81%ae%e6%9d%a5%e8%a8%aa%e8%ad%9a/",
+    "name": "水界の来訪譚",
+    "slug": "%e6%b0%b4%e7%95%8c%e3%81%ae%e6%9d%a5%e8%a8%aa%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1480,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%b9%81%e6%a0%84%e3%81%a8%e8%a1%b0%e9%80%80%e3%81%ae%e7%94%b1%e6%9d%a5%e8%ad%9a/",
+    "name": "繁栄と衰退の由来譚",
+    "slug": "%e7%b9%81%e6%a0%84%e3%81%a8%e8%a1%b0%e9%80%80%e3%81%ae%e7%94%b1%e6%9d%a5%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1487,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e7%95%b0%e9%a1%9e%e4%ba%a4%e6%b5%81%e8%ad%9a/",
+    "name": "異類交流譚",
+    "slug": "%e7%95%b0%e9%a1%9e%e4%ba%a4%e6%b5%81%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1488,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e8%bf%94%e7%a4%bc%e8%ad%9a/",
+    "name": "返礼譚",
+    "slug": "%e8%bf%94%e7%a4%bc%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1496,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%b1%b1%e5%b2%b3%e4%bf%a1%e4%bb%b0/",
+    "name": "山岳信仰",
+    "slug": "%e5%b1%b1%e5%b2%b3%e4%bf%a1%e4%bb%b0",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1499,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e9%ac%bc%e9%80%80%e6%b2%bb%e8%ad%9a/",
+    "name": "鬼退治譚",
+    "slug": "%e9%ac%bc%e9%80%80%e6%b2%bb%e8%ad%9a",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1506,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e5%a0%b4%e6%89%80%e3%81%ae%e4%bc%9d%e6%89%bf/",
+    "name": "場所の伝承",
+    "slug": "%e5%a0%b4%e6%89%80%e3%81%ae%e4%bc%9d%e6%89%bf",
+    "taxonomy": "folktale_story_type",
+    "meta": []
+  },
+  {
+    "id": 1510,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-story-type/%e6%b2%b3%e7%ab%a5%e9%80%80%e6%b2%bb%e8%ad%9a/",
+    "name": "河童退治譚",
+    "slug": "%e6%b2%b3%e7%ab%a5%e9%80%80%e6%b2%bb%e8%ad%9a",
     "taxonomy": "folktale_story_type",
     "meta": []
   }

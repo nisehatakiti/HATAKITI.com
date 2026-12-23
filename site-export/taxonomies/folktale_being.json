@@ -481,7 +481,7 @@
   },
   {
     "id": 915,
-    "count": 1,
+    "count": 0,
     "description": "",
     "link": "https://hatakiti.com/minwa-being/hub-motif-sea-bozu-traditions/",
     "name": "hub-motif-sea-bozu-traditions",
@@ -576,6 +576,406 @@
     "link": "https://hatakiti.com/minwa-being/%e7%99%bd%e9%bc%a0/",
     "name": "白鼠",
     "slug": "%e7%99%bd%e9%bc%a0",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1010,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e5%b1%b1%e9%96%93%e3%81%ae%e8%b7%af%e5%82%8d%e3%81%ae%e7%a4%be/",
+    "name": "山間の路傍の社",
+    "slug": "%e5%b1%b1%e9%96%93%e3%81%ae%e8%b7%af%e5%82%8d%e3%81%ae%e7%a4%be",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1016,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%81%a7%e3%81%88%e3%81%a0%e3%82%89%e3%81%bc%e3%81%86/",
+    "name": "でえだらぼう",
+    "slug": "%e3%81%a7%e3%81%88%e3%81%a0%e3%82%89%e3%81%bc%e3%81%86",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1022,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e5%9c%b0%e8%94%b5%e8%8f%a9%e8%96%a9/",
+    "name": "地蔵菩薩",
+    "slug": "%e5%9c%b0%e8%94%b5%e8%8f%a9%e8%96%a9",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1031,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e9%bb%92%e3%81%84%e5%a4%a7%e8%9b%87/",
+    "name": "黒い大蛇",
+    "slug": "%e9%bb%92%e3%81%84%e5%a4%a7%e8%9b%87",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1043,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e7%a9%b4%e5%ae%88%e3%81%95%e3%81%be/",
+    "name": "穴守さま",
+    "slug": "%e7%a9%b4%e5%ae%88%e3%81%95%e3%81%be",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1054,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e4%ba%94%e9%83%8e%e3%81%95%e3%82%93%e3%81%ae%e9%9c%8a/",
+    "name": "五郎さんの霊",
+    "slug": "%e4%ba%94%e9%83%8e%e3%81%95%e3%82%93%e3%81%ae%e9%9c%8a",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1058,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e8%9b%87%ef%bc%88%e5%bc%81%e5%a4%a9%e6%a7%98%e3%81%ae%e5%8c%96%e8%ba%ab%ef%bc%89/",
+    "name": "蛇（弁天様の化身）",
+    "slug": "%e8%9b%87%ef%bc%88%e5%bc%81%e5%a4%a9%e6%a7%98%e3%81%ae%e5%8c%96%e8%ba%ab%ef%bc%89",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1067,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e6%b5%b7%e3%81%a7%e4%ba%a1%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%9f%e4%ba%ba%e3%80%85%e3%81%ae%e9%9c%8a/",
+    "name": "海で亡くなった人々の霊",
+    "slug": "%e6%b5%b7%e3%81%a7%e4%ba%a1%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%9f%e4%ba%ba%e3%80%85%e3%81%ae%e9%9c%8a",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1070,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e4%ba%80%e4%b9%97%e8%96%ac%e5%b8%ab%e5%a6%82%e6%9d%a5/",
+    "name": "亀乗薬師如来",
+    "slug": "%e4%ba%80%e4%b9%97%e8%96%ac%e5%b8%ab%e5%a6%82%e6%9d%a5",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1089,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e9%9d%92%e9%9d%a2%e9%87%91%e5%89%9b%e8%8f%a9%e8%96%a9/",
+    "name": "青面金剛菩薩",
+    "slug": "%e9%9d%92%e9%9d%a2%e9%87%91%e5%89%9b%e8%8f%a9%e8%96%a9",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1090,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e4%b8%89%e7%8c%bf/",
+    "name": "三猿",
+    "slug": "%e4%b8%89%e7%8c%bf",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1100,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e7%a8%b2%e8%8d%b7%e7%a5%9e/",
+    "name": "稲荷神",
+    "slug": "%e7%a8%b2%e8%8d%b7%e7%a5%9e",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1107,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%83%ad%e3%82%af%e3%83%96%e3%83%8e%e3%83%9b%e3%82%b7%ef%bc%88%e5%85%ad%e9%83%a8%e3%81%ae%e6%98%9f%ef%bc%89/",
+    "name": "ロクブノホシ（六部の星）",
+    "slug": "%e3%83%ad%e3%82%af%e3%83%96%e3%83%8e%e3%83%9b%e3%82%b7%ef%bc%88%e5%85%ad%e9%83%a8%e3%81%ae%e6%98%9f%ef%bc%89",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1112,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%83%9f%e3%83%8e%e3%82%ac%e3%83%a1/",
+    "name": "ミノガメ",
+    "slug": "%e3%83%9f%e3%83%8e%e3%82%ac%e3%83%a1",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1118,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%81%8a%e7%8a%ac%e6%a7%98%ef%bc%88%e4%b8%89%e5%b3%b0%e3%81%ae%e7%8b%bc%e7%a5%9e%ef%bc%89/",
+    "name": "お犬様（三峰の狼神）",
+    "slug": "%e3%81%8a%e7%8a%ac%e6%a7%98%ef%bc%88%e4%b8%89%e5%b3%b0%e3%81%ae%e7%8b%bc%e7%a5%9e%ef%bc%89",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1119,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e7%8b%90%ef%bc%88%e7%8b%90%e3%81%a4%e3%81%8d%ef%bc%89/",
+    "name": "狐（狐つき）",
+    "slug": "%e7%8b%90%ef%bc%88%e7%8b%90%e3%81%a4%e3%81%8d%ef%bc%89",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1122,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%82%bf%e3%83%8c%e3%82%ad/",
+    "name": "タヌキ",
+    "slug": "%e3%82%bf%e3%83%8c%e3%82%ad",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1127,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e5%8c%96%e3%81%91%e7%8c%ab/",
+    "name": "化け猫",
+    "slug": "%e5%8c%96%e3%81%91%e7%8c%ab",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1134,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e7%8c%ab%e5%ae%9f%e3%81%ae%e5%bc%81%e5%a4%a9%e6%a7%98/",
+    "name": "猫実の弁天様",
+    "slug": "%e7%8c%ab%e5%ae%9f%e3%81%ae%e5%bc%81%e5%a4%a9%e6%a7%98",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1137,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%81%ad%e3%82%93%e3%81%ad%e3%82%8d%e3%82%88%e3%82%a9%e3%81%ae%e5%a5%b3/",
+    "name": "ねんねろよォの女",
+    "slug": "%e3%81%ad%e3%82%93%e3%81%ad%e3%82%8d%e3%82%88%e3%82%a9%e3%81%ae%e5%a5%b3",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1154,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e4%b8%89%e9%80%94%e3%81%ae%e5%b7%9d%e3%81%ae%e8%88%b9%e9%a0%ad/",
+    "name": "三途の川の船頭",
+    "slug": "%e4%b8%89%e9%80%94%e3%81%ae%e5%b7%9d%e3%81%ae%e8%88%b9%e9%a0%ad",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1159,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e6%ad%bb%e8%80%85%e3%81%ae%e9%9c%8a/",
+    "name": "死者の霊",
+    "slug": "%e6%ad%bb%e8%80%85%e3%81%ae%e9%9c%8a",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1164,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e9%8e%ae%e5%ae%88%e3%81%95%e3%81%be/",
+    "name": "鎮守さま",
+    "slug": "%e9%8e%ae%e5%ae%88%e3%81%95%e3%81%be",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1168,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e7%8c%ab/",
+    "name": "猫",
+    "slug": "%e7%8c%ab",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1174,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e6%b5%b7%e3%81%bc%e3%81%86%e3%81%9a/",
+    "name": "海ぼうず",
+    "slug": "%e6%b5%b7%e3%81%bc%e3%81%86%e3%81%9a",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1188,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e9%9b%a3%e8%88%b9%e3%81%97%e3%81%9f%e4%ba%a1%e9%9c%8a/",
+    "name": "難船した亡霊",
+    "slug": "%e9%9b%a3%e8%88%b9%e3%81%97%e3%81%9f%e4%ba%a1%e9%9c%8a",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1238,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e7%ab%9c%e5%ae%ae/",
+    "name": "竜宮",
+    "slug": "%e7%ab%9c%e5%ae%ae",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1321,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e5%b9%bd%e9%9c%8a%e8%88%b9/",
+    "name": "幽霊船",
+    "slug": "%e5%b9%bd%e9%9c%8a%e8%88%b9",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1328,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%82%b7%e3%83%96%e3%83%a4%e3%82%b5%e3%83%b3/",
+    "name": "シブヤサン",
+    "slug": "%e3%82%b7%e3%83%96%e3%83%a4%e3%82%b5%e3%83%b3",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1329,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e5%b1%b1%e7%ab%a5/",
+    "name": "山童",
+    "slug": "%e5%b1%b1%e7%ab%a5",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1341,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%82%bb%e3%82%b3/",
+    "name": "セコ",
+    "slug": "%e3%82%bb%e3%82%b3",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1348,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%82%ac%e3%82%b3%ef%bc%8f%e3%82%ac%e3%83%af%e3%83%83%e3%83%91/",
+    "name": "ガコ／ガワッパ",
+    "slug": "%e3%82%ac%e3%82%b3%ef%bc%8f%e3%82%ac%e3%83%af%e3%83%83%e3%83%91",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1411,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e9%95%b7%e5%9b%9b%e9%83%8e%e7%8b%90/",
+    "name": "長四郎狐",
+    "slug": "%e9%95%b7%e5%9b%9b%e9%83%8e%e7%8b%90",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1412,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%81%8a%e3%81%95%e3%82%93%e7%8b%90/",
+    "name": "おさん狐",
+    "slug": "%e3%81%8a%e3%81%95%e3%82%93%e7%8b%90",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1413,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e9%95%b7%e5%8d%81%e9%83%8e%e7%8b%90/",
+    "name": "長十郎狐",
+    "slug": "%e9%95%b7%e5%8d%81%e9%83%8e%e7%8b%90",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1457,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e7%a8%b2%e8%8d%b7/",
+    "name": "稲荷",
+    "slug": "%e7%a8%b2%e8%8d%b7",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1464,
+    "count": 1,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e3%81%ae%e3%82%8d%e3%81%86%e3%81%be%ef%bc%88%e6%b5%b7%e5%9d%8a%e4%b8%bb%ef%bc%89/",
+    "name": "のろうま（海坊主）",
+    "slug": "%e3%81%ae%e3%82%8d%e3%81%86%e3%81%be%ef%bc%88%e6%b5%b7%e5%9d%8a%e4%b8%bb%ef%bc%89",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1470,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e7%8b%b8/",
+    "name": "狸",
+    "slug": "%e7%8b%b8",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1481,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e7%ab%9c%e5%ae%ae%e3%81%8b%e3%82%89%e3%81%ae%e4%bd%bf%e8%80%85/",
+    "name": "竜宮からの使者",
+    "slug": "%e7%ab%9c%e5%ae%ae%e3%81%8b%e3%82%89%e3%81%ae%e4%bd%bf%e8%80%85",
+    "taxonomy": "folktale_being",
+    "meta": []
+  },
+  {
+    "id": 1497,
+    "count": 0,
+    "description": "",
+    "link": "https://hatakiti.com/minwa-being/%e7%ab%8b%e5%b1%b1%e7%b8%9b%e4%b9%97%e5%9d%8a/",
+    "name": "立山縛乗坊",
+    "slug": "%e7%ab%8b%e5%b1%b1%e7%b8%9b%e4%b9%97%e5%9d%8a",
     "taxonomy": "folktale_being",
     "meta": []
   }
