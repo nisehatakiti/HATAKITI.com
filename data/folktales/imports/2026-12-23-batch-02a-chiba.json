@@ -1,0 +1,5663 @@
+{
+  "records": [
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-fox-ohamajoro",
+      "status": "draft",
+      "title": "千葉・おはま女郎狐",
+      "title_normalized": "千葉・おはま女郎狐",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "千葉県では、山間の路傍の社に棲む狐が美人に化けて通行人の食べ物などを奪い、狐のために食べ物を社へ供える習わしが生まれたという伝承が記録されている。",
+        "based_on_source_ids": [
+          "chiba-fox-ohamajoro-src"
+        ]
+      },
+      "story_summary": "千葉県では、山間の路傍の社に棲む狐が美人に化けて通行人の食べ物などを奪い、狐のために食べ物を社へ供える習わしが生まれたという伝承が記録されている。",
+      "story_content": "千葉県では、山間の路傍の社に棲む狐が美人に化けて通行人の食べ物などを奪い、狐のために食べ物を社へ供える習わしが生まれたという伝承が記録されている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": null,
+        "municipality": null,
+        "area_name": "千葉県内"
+      },
+      "locations": [
+        {
+          "name": "千葉県内",
+          "type": "伝承地・地域",
+          "description": "出典に記録された地域または伝承地。",
+          "source_ids": [
+            "chiba-fox-ohamajoro-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "山間の路傍の社",
+          "type": "伝承存在",
+          "description": "山間の路傍の社に関する地域伝承。",
+          "source_ids": [
+            "chiba-fox-ohamajoro-src"
+          ]
+        }
+      ],
+      "themes": [
+        "山間の路傍の社"
+      ],
+      "story_type": [
+        "地域伝承",
+        "怪異伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "狐",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "chiba-fox-ohamajoro-src",
+          "title": "国際日本文化研究センター 怪異・妖怪伝承データベース",
+          "publisher": "国際日本文化研究センター",
+          "publication_date": "web",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/YoukaiDB/",
+          "relevant_section": "千葉・おはま女郎狐",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "全国展開フェーズの代表的個別伝承として登録。後段で原資料、具体的地点、現在の現地情報を深掘りする。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-inzai-daedarabocchi-ryukakuji",
+      "status": "draft",
+      "title": "安食・龍角寺のデエダラボッチ",
+      "title_normalized": "安食・龍角寺のデエダラボッチ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "安食周辺では、デエダラボッチの足跡や背負っていたものが地形になったとする伝承が記録され、印旛沼も巨人の行動と結び付けられている。",
+        "based_on_source_ids": [
+          "turn0search2"
+        ]
+      },
+      "story_summary": "デエダラボッチの足跡だとされる場所が各地にあり、安食町の龍角寺付近の足跡や、印旛沼、大鷲神社の山が巨人の行動によってできたと伝えられている。",
+      "story_content": "デエダラボッチの足跡だとされる場所が各地にあり、安食町の龍角寺付近の足跡や、印旛沼、大鷲神社の山が巨人の行動によってできたと伝えられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": null,
+        "municipality": "印旛郡栄町・印西周辺",
+        "area_name": "安食・龍角寺周辺"
+      },
+      "locations": [
+        {
+          "name": "龍角寺・大鷲神社・印旛沼",
+          "type": "伝承地・地形",
+          "description": "資料に記録された伝承地。",
+          "source_ids": [
+            "turn0search2"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [],
+      "themes": [
+        "ダイダラボッチ",
+        "巨人",
+        "印旛沼",
+        "龍角寺",
+        "地形由来"
+      ],
+      "story_type": [
+        "地域伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-daidarabocchi",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "turn0search2",
+          "title": "国際日本文化研究センター 怪異・妖怪伝承データベース",
+          "publisher": "国際日本文化研究センター",
+          "publication_date": "web",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=2210031",
+          "relevant_section": "安食・龍角寺のデエダラボッチ",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "全国展開フェーズで、日文研の地域別伝承記録から代表例を登録。後段で現地訪問情報・本文・関連史料を深掘りする。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-kujukuri-funayuurei-bottomless-hishaku",
+      "status": "draft",
+      "title": "上総・九十九里浜の船幽霊と底抜け柄杓",
+      "title_normalized": "上総・九十九里浜の船幽霊と底抜け柄杓",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "上総の九十九里浜沖では船幽霊が現れ、握り飯を投げると災いを避けられるが、応じないと「柄杓を貸せ」と迫られ、底のある柄杓を渡すと海水を注がれて船を沈められると伝えられた。",
+        "based_on_source_ids": [
+          "chiba-kujukuri-funayuurei-src"
+        ]
+      },
+      "story_summary": "九十九里浜沖で船幽霊に出会ったとき、握り飯を投げると災いを避けられる。柄杓を求められた場合は底を抜いたものを渡さないと、船に水を注がれて沈められるという。",
+      "story_content": "小寺融吉「船幽霊」に記録された上総の伝承。九十九里浜を沖へ出ると船幽霊がたびたび現れ、握り飯を投げれば禍を逃れられるとされた。そうしないと「柄杓貸せ」と迫る船が現れ、普通の柄杓を貸すと柄杓で海水を注がれて船を沈められるため、底を抜いた柄杓を貸すという。船幽霊への対処法を含む海の伝承として登録する。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "上総",
+        "municipality": "九十九里浜沖（沿岸各地）",
+        "area_name": "九十九里浜"
+      },
+      "locations": [
+        {
+          "name": "九十九里浜沖",
+          "type": "海域・伝承地域",
+          "description": "船幽霊の伝承が記録された沖合。特定の出現地点を示すものではない。",
+          "source_ids": [
+            "chiba-kujukuri-funayuurei-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "船幽霊",
+          "type": "伝承存在",
+          "description": "握り飯や柄杓を求め、船を沈めるとされた海の怪異。",
+          "source_ids": [
+            "chiba-kujukuri-funayuurei-src"
+          ]
+        }
+      ],
+      "themes": [
+        "船幽霊",
+        "底抜け柄杓",
+        "握り飯",
+        "海難"
+      ],
+      "story_type": [
+        "海の怪異",
+        "船幽霊伝承",
+        "対処法の伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "chiba-kujukuri-funayuurei-src",
+          "title": "船幽霊",
+          "publisher": "三元社（『旅と伝説』5巻6号・通巻54号）",
+          "publication_date": "1932-06-01",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230149",
+          "relevant_section": "掲載頁10",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。九十九里浜沖という広域表現を保ち、特定の海上地点を推定しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-deedarabo",
+      "status": "draft",
+      "title": "でえだらぼう",
+      "title_normalized": "でえだらぼう",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "市川・柏井周辺にも伝わる巨人「でえだらぼう」の話。富士山に腰かけ、霞ヶ浦で足を洗うほどの巨人が、村人の頼みで山を動かしたと伝える。",
+        "based_on_source_ids": [
+          "SRC-ICHIKAWA-LIB-DEEDARA",
+          "SRC-ICHIKAWA-UBAYAMA"
+        ]
+      },
+      "story_summary": "巨大なでえだらぼうは、富士山に腰かけ、霞ヶ浦で足を洗い、山野の動物を捕らえて食べたという。日が当たらず困る村人に頼まれ、南の山を持ち上げて北へ移したと伝えられる。",
+      "story_content": "むかしむかし、市川周辺には「でえだらぼう」または「だいだらぼっち」と呼ばれる大男が住んでいた。腰から上は雲の上に出るほど大きく、富士山に腰かけ、霞ヶ浦で足を洗ったという。猪や鹿、兎を追う時には高宕山から鹿野山までひとまたぎし、その足音は大地を揺らした。ある村では南の山のため日が当たらず、人々が困っていた。村人に頼まれたでえだらぼうは、南の山を持ち上げ、北の方へ移してしまったという。市川市では柏井の姥山貝塚周辺に残る巨人の足跡伝承とも結び付けられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "municipality": "市川市",
+        "area_name": "柏井周辺",
+        "source_description": "市川市立図書館の昔話と姥山貝塚の公式解説で市川地域との関係を確認。"
+      },
+      "locations": [
+        {
+          "name": "姥山貝塚",
+          "type": "史跡",
+          "description": "柏井周辺に残る巨人の足跡伝承と関連付けて市川市が紹介する。"
+        }
+      ],
+      "characters": [
+        {
+          "name": "でえだらぼう",
+          "role": "巨人",
+          "attributes": [
+            "だいだらぼっちとも呼ばれる"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "でえだらぼう",
+          "type": "巨人",
+          "role": "物語の中心となる巨人"
+        }
+      ],
+      "themes": [
+        "巨人",
+        "山",
+        "地形由来",
+        "足跡",
+        "貝塚"
+      ],
+      "story_type": [
+        "巨人伝承",
+        "地形由来伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-daidarabotchi",
+          "relation_type": "motif_hub",
+          "label": "ダイダラボッチ・巨人による地形形成類型"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-ICHIKAWA-LIB-DEEDARA",
+          "title": "でえだらぼう",
+          "publisher": "市川市立図書館",
+          "publication_date": "web",
+          "source_type": "municipal_library_web",
+          "url": "https://www.city.ichikawa.lg.jp/site/library/2576.html",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "巨人の姿と山を移す話",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-UBAYAMA",
+          "title": "文化財（国指定）姥山貝塚",
+          "publisher": "市川市",
+          "publication_date": "web",
+          "source_type": "municipal_web",
+          "url": "https://www.city.ichikawa.lg.jp/page/6562.html",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "でえだらぼうと姥山貝塚、柏井周辺の巨人の足跡伝承",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "市川市立図書館公開本文と市川市文化財課の地域解説を統合。全国的巨人伝承の一般論は市川地域との関連が確認できる範囲に限定。",
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false
+      },
+      "cross_tags": [
+        "ダイダラボッチ類型"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-homen-no-tokiwa-i-hime",
+      "status": "draft",
+      "title": "奉免の常盤井姫",
+      "title_normalized": "奉免の常盤井姫",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "都を離れて市川に流れ着いた常盤井姫が、日蓮上人の教えに触れて出家し、奉免に安楽寺を開いたと伝える人物伝承。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "SRC-ICHIKAWA-LIBRARY-TOKIWAI",
+          "SRC-ICHIKAWA-MINWA"
+        ]
+      },
+      "story_summary": "後深草天皇の皇女と伝えられる常盤井姫は、病を患ったため都を離れ、小舟で各地をさすらった末に市川へ流れ着いた。日蓮上人の言葉に感銘を受け、出家して日国と名乗り、奉免に安楽寺を建てたと伝えられている。",
+      "story_content": "後深草天皇の皇女と伝えられる常盤井姫は、十代半ばで伝染病を患い、人目を避けて小舟で都を離れたという。やがて市川の地に流れ着き、そこで日蓮上人の言葉を聞いて感銘を受けた。常盤井姫は出家して日国と名乗り、奉免の地に安楽寺を建て、優しく気高く生きたと伝えられている。現在の市川市奉免町に結びつく、姫の流転と出家をめぐる人物伝承である。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "市川市",
+        "area_name": "奉免町・宮久保",
+        "source_description": "千葉県立図書館の市川市民話索引と市川市立図書館、市川民話の会による紹介で奉免町の伝承として確認。"
+      },
+      "locations": [
+        {
+          "name": "奉免町",
+          "type": "伝承地",
+          "description": "常盤井姫が安楽寺を建てたと伝えられる地域。",
+          "source_ids": [
+            "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+            "SRC-ICHIKAWA-LIBRARY-TOKIWAI"
+          ]
+        },
+        {
+          "name": "安楽寺",
+          "type": "寺院",
+          "description": "常盤井姫が出家後に建てたと伝えられる寺。",
+          "source_ids": [
+            "SRC-ICHIKAWA-LIBRARY-TOKIWAI"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "常盤井姫",
+          "role": "主人公",
+          "attributes": [
+            "後深草天皇の皇女と伝えられる",
+            "病を患って都を離れた",
+            "出家して日国と名乗った"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-LIBRARY-TOKIWAI",
+            "SRC-ICHIKAWA-MINWA"
+          ]
+        },
+        {
+          "name": "日蓮上人",
+          "role": "人物",
+          "attributes": [
+            "常盤井姫が言葉を聞いて感銘を受けたと伝えられる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-LIBRARY-TOKIWAI"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "常盤井姫",
+        "奉免",
+        "出家",
+        "日蓮",
+        "安楽寺",
+        "皇女",
+        "流転"
+      ],
+      "story_type": [
+        "人物伝承",
+        "寺社縁起",
+        "流離譚"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa_ichikawa.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "奉免の常盤井姫／奉免の常盤井姫／すがの会／2009年／宮久保",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-LIBRARY-TOKIWAI",
+          "title": "こどもとしょかん 読み聞かせ動画『奉免の常盤井姫』",
+          "publisher": "市川市立図書館",
+          "author": "中津攸子／唐沢静",
+          "publication_date": "2022-03-01",
+          "source_type": "municipal_library_web",
+          "url": "https://www.city.ichikawa.lg.jp/site/library/1459.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "郷土の絵本『奉免の常盤井姫』",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-MINWA",
+          "title": "第11回市川の昔ばなし『市川の北地域の話』",
+          "publisher": "市川民話の会",
+          "author": null,
+          "publication_date": "2025-04-10",
+          "source_type": "local_storytelling_event",
+          "url": "https://ichikawa.genki365.jp/G0000286/event/6363.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "流れついたお姫さま・常盤井姫（奉免町）",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "市川市立図書館が公開する郷土絵本の紹介文を中心に筋を構成し、伝承上の人物であることを踏まえて『伝えられる』表現を維持した。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館の索引、2022年公開の市川市立図書館による絵本紹介、市川民話の会の2025年の語りの会案内を照合。常盤井姫の出自・病・来訪・出家・安楽寺建立の筋を確認した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-kanegafuchi",
+      "status": "draft",
+      "title": "鐘ヶ淵",
+      "title_normalized": "鐘ヶ淵",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "国府台合戦の際に里見軍の陣鐘が江戸川へ沈み、その場所を鐘ヶ淵と呼ぶようになったという地名・伝承。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "SRC-ICHIKAWA-REF-KANEKAKE-MATSU",
+          "SRC-JAPANMYSTERY-KANEGAFUCHI"
+        ]
+      },
+      "story_summary": "国府台の崖上に掛けられていた里見軍の陣鐘が川へ沈み、その場所が鐘ヶ淵と呼ばれるようになったという伝承。北条軍が鐘を撞いても鳴らず、里見ゆかりの女性が撞くと鳴ったという異伝も伝わる。",
+      "story_content": "国府台の里見軍が陣鐘を松の木に掛けていたところ、戦の後にその鐘が江戸川へ落ちたと伝えられている。鐘が沈んだ場所は「鐘ヶ淵」と呼ばれるようになり、鐘を掛けていた松は「鐘懸けの松」と呼ばれた。伝承の一つでは、北条方が鐘を撞いても鳴らなかったのに対し、捕らえられた里見ゆかりの女性が撞くと美しい音が鳴り、その直後に松の枝が折れて鐘が川へ沈んだという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "市川市",
+        "area_name": "国府台",
+        "source_description": "市川市国府台・里見公園西側の江戸川沿いに伝わる鐘ヶ淵の伝承。"
+      },
+      "locations": [
+        {
+          "name": "鐘ヶ淵",
+          "type": "淵・伝承地",
+          "description": "国府台の崖下の江戸川にあったとされる場所で、里見軍の陣鐘が沈んだことから名付けられたと伝わる。",
+          "source_ids": [
+            "SRC-ICHIKAWA-REF-KANEKAKE-MATSU",
+            "SRC-JAPANMYSTERY-KANEGAFUCHI"
+          ]
+        },
+        {
+          "name": "鐘懸けの松",
+          "type": "伝承地",
+          "description": "里見軍の陣鐘を掛けたと伝えられる松。鐘が沈んだ伝承と結びつく。",
+          "source_ids": [
+            "SRC-ICHIKAWA-REF-KANEKAKE-MATSU"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "里見軍",
+          "role": "伝承上の主体",
+          "attributes": [
+            "国府台合戦で陣鐘を使用したと伝えられる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-REF-KANEKAKE-MATSU"
+          ]
+        },
+        {
+          "name": "里見ゆかりの女性",
+          "role": "伝承上の人物",
+          "attributes": [
+            "鐘を撞くと音が鳴ったとされる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-REF-KANEKAKE-MATSU"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "地名由来",
+        "鐘",
+        "沈鐘伝説",
+        "国府台合戦",
+        "里見氏",
+        "江戸川",
+        "伝承地"
+      ],
+      "story_type": [
+        "地名伝承",
+        "合戦伝承",
+        "沈鐘伝説"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/ichikawa.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "鐘が渕／鐘ヶ淵／鐘ヶ淵と夜泣石 かたり伝え",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-REF-KANEKAKE-MATSU",
+          "title": "市川市の里見公園にある『鐘懸の松』について詳しく書いてある本はないか？",
+          "publisher": "レファレンス協同データベース",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "reference_database",
+          "url": "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&dtltbs=1&fi=4_%E9%83%B7%E5%9C%9F+5_%E7%A4%BE%E4%BC%9A%E4%BA%BA+6_0+8_23&id=1000052486&ldtl=1&mcmd=25&ndc1=2&ndc_lk=1&page=ref_view&pg=74&st=update",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "鐘懸けの松・鐘ヶ淵",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JAPANMYSTERY-KANEGAFUCHI",
+          "title": "鐘ヶ淵（千葉県市川市）",
+          "publisher": "全国現存伝承地ファイル",
+          "author": null,
+          "publication_date": "2025-04-23",
+          "source_type": "folklore_database",
+          "url": "https://data.japanmystery.com/category/toukatu/",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "鐘ヶ淵",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "千葉県立図書館の複数収録題名を同一の鐘ヶ淵伝承として統合。レファレンス資料で、鐘懸けの松・沈鐘・女性が撞いて鳴ったという異伝を確認した。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "『鐘が渕』『鐘ヶ淵』『鐘ヶ淵と夜泣石 かたり伝え』のうち、鐘そのものと地名由来を扱う部分を本レコードの正本とし、夜泣石は別伝承として分離する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-kataha-no-ashi",
+      "status": "draft",
+      "title": "方葉の芦",
+      "title_normalized": "方葉の芦",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "真間の井を通った手児奈にちなみ、片側だけに葉をつける芦の由来を伝える伝承。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "SRC-FUKAGAWA-EDO-SHIRYOKAN-2013"
+        ]
+      },
+      "story_summary": "市川市真間に伝わる片葉の芦の由来譚。真間の井へ水を汲みに通った手児奈に芦の葉が触れ、そのため芦が片側だけに葉をつけるようになったと伝えられる。",
+      "story_content": "真間の井には、手児奈が水を汲みに通ったという伝承がある。その井戸のあたりに生える芦は、手児奈が通るときに袖が葉に触れたため、その葉が十分に育たず、片側だけに葉をつけるようになったと伝えられている。こうして真間の井の周辺の芦は「方葉の芦」と呼ばれ、手児奈に結びつく土地の伝承として語り継がれてきた。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "市川市",
+        "area_name": "真間",
+        "source_description": "千葉県立図書館の市川市民話索引では市川市真間（地名）に結びつく『房総の伝説』収録伝承として掲載。"
+      },
+      "locations": [
+        {
+          "name": "真間の井戸",
+          "type": "井戸・伝承地",
+          "description": "手児奈が水を汲みに通ったと伝えられ、片葉の芦の由来と結びつく場所。",
+          "source_ids": [
+            "SRC-FUKAGAWA-EDO-SHIRYOKAN-2013"
+          ]
+        },
+        {
+          "name": "真間",
+          "type": "地域",
+          "description": "手児奈伝承と片葉の芦が結びつく市川市の地域。",
+          "source_ids": [
+            "SRC-CHIBA-LIB-ICHIKAWA-INDEX"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "手児奈",
+          "role": "伝承上の人物",
+          "attributes": [
+            "真間に住んでいた女性",
+            "真間の井へ水を汲みに通ったとされる"
+          ],
+          "source_ids": [
+            "SRC-FUKAGAWA-EDO-SHIRYOKAN-2013"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "植物伝承",
+        "片葉の芦",
+        "手児奈",
+        "真間の井",
+        "由来譚",
+        "市川市"
+      ],
+      "story_type": [
+        "植物伝承",
+        "由来譚",
+        "人物伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-ichikawa-mama-no-tecona",
+          "relation": "same_tradition_area",
+          "note": "真間の手児奈に関する伝承群の一つ"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/ichikawa.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "方葉の芦／房総の伝説／1976年／市川市真間",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-FUKAGAWA-EDO-SHIRYOKAN-2013",
+          "title": "資料館ノート 第96号 七不思議の謎にせまる⑥ 片葉の葦",
+          "publisher": "江東区深川江戸資料館",
+          "author": null,
+          "publication_date": "2013-03-16",
+          "source_type": "museum_bulletin",
+          "url": "https://www.kcf.or.jp/cms/files/pdf/original/7901_%E8%B3%87%E6%96%99%E9%A4%A8%E3%83%8E%E3%83%BC%E3%83%8896.pdf",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "各地の片葉の葦／市川市真間",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "市川市真間の片葉の芦について、千葉県立図書館の索引で収録実績と地域を確認し、江東区深川江戸資料館の資料で手児奈・真間の井との由来関係を確認して整理。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "『房総の伝説』1976年の原典本文そのものはオンラインで直接確認できていないが、千葉県立図書館の索引と江東区深川江戸資料館の解説資料で、真間・手児奈・片葉の芦の伝承関係を確認した。全国各地の片葉の芦伝承とは混同しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-kounodai-yonakiishi",
+      "status": "draft",
+      "title": "国府台と夜泣石",
+      "title_normalized": "国府台と夜泣石",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "国府台合戦で戦死した里見弘次を訪ねてきた娘が石にもたれて泣き、亡くなった後、その石から夜ごと泣き声が聞こえたという伝承。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "SRC-ICHIKAWA-YONAKIISHI-EXPLANATION"
+        ]
+      },
+      "story_summary": "第二次国府台合戦で戦死した里見弘次の娘が、父を弔うため安房から国府台へ来たものの、戦場の惨状を目にして石にもたれて泣き続け、そのまま亡くなった。その後、石から夜ごと悲しい泣き声が聞こえるようになり、夜泣石と呼ばれたという。",
+      "story_content": "永禄7年（1564）の国府台合戦で里見弘次が戦死したと伝えられている。弘次の幼い娘は父の霊を弔うため安房から国府台の戦場を訪れたが、凄惨な戦場跡を目にして悲しみ、傍らの石にもたれて泣き続け、ついには息絶えたという。その後、夜になると石から娘の悲しい泣き声が聞こえるようになったため、里人はその石を「夜泣石」と呼んだ。別の伝えでは、通りかかった武士が娘を供養した後、泣き声が聞こえなくなったともいう。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "市川市",
+        "area_name": "国府台",
+        "source_description": "市川市国府台・里見公園周辺および総寧寺に結びつく夜泣石伝承。"
+      },
+      "locations": [
+        {
+          "name": "夜泣石",
+          "type": "石・伝承地",
+          "description": "国府台合戦で亡くなった娘の悲しみが伝わり、夜に泣き声を発するとされた石。",
+          "source_ids": [
+            "SRC-ICHIKAWA-YONAKIISHI-EXPLANATION"
+          ]
+        },
+        {
+          "name": "国府台",
+          "type": "地域・合戦地",
+          "description": "第二次国府台合戦の舞台で、夜泣石伝承が結びつく地域。",
+          "source_ids": [
+            "SRC-CHIBA-LIB-ICHIKAWA-INDEX"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "里見弘次",
+          "role": "伝承上の武将",
+          "attributes": [
+            "国府台合戦で戦死したとされる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-YONAKIISHI-EXPLANATION"
+          ]
+        },
+        {
+          "name": "里見弘次の娘",
+          "role": "伝承上の人物",
+          "attributes": [
+            "父を弔うため安房から国府台を訪れた少女",
+            "石にもたれて泣き続けたとされる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-YONAKIISHI-EXPLANATION"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "夜泣石",
+        "合戦伝承",
+        "里見氏",
+        "国府台",
+        "怪異",
+        "供養",
+        "石の伝承"
+      ],
+      "story_type": [
+        "怪異譚",
+        "合戦伝承",
+        "地名・伝承地伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/ichikawa.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "国府台と夜泣石／房総の伝説／1975年",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-YONAKIISHI-EXPLANATION",
+          "title": "国府台・堀之内界隈／夜泣石伝承に関する市川市周辺資料",
+          "publisher": "市川市・市川地域資料",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "local_history_reference",
+          "url": "https://www.city.ichikawa.lg.jp/page/4175.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "国府台・里見公園周辺の夜泣石伝承",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "千葉県立図書館の収録実績と、市川市周辺の地域資料で夜泣石の筋を確認。史実上の里見弘次に関する記録と伝承上の娘の物語は区別して扱う。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "夜泣石には里見弘次・娘に関する伝承がある一方、歴史資料上の人物像と伝承内容には差異があるため、物語として記録し史実とは断定しない。『鐘ヶ淵』とは同じ国府台伝承圏だが別話として管理する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-kubikiri-jizo",
+      "status": "draft",
+      "title": "首切り地蔵",
+      "title_normalized": "首切り地蔵",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "市川市新井の延命寺に伝わる地蔵。久三郎とイネという男女が江戸川を渡ろうとして捕らえられ処刑されたという伝承を背景に、村人が二人を弔うため石地蔵を建てたと伝える。後に地蔵の首が何度直しても落ちるため『首切り地蔵』と呼ばれたという別の由来も伝わる。",
+        "based_on_source_ids": [
+          "SRC-ICHIKAWA-ENMEI-BOARD",
+          "SRC-ICHIKAWA-MUKASHIBANASHI",
+          "SRC-ICHIKAWA-NANKATU"
+        ]
+      },
+      "story_summary": "もとは江戸川堤防の新井水門付近にあり、ねね塚と呼ばれていたとされる。久三郎とイネが江戸川を渡ろうとして捕らえられ、二人が処刑されたことを哀れんだ村人が石地蔵を建てて弔ったという。その後、この地蔵は何度修復しても首が落ちるため、村人から『首切り地蔵』と呼ばれるようになったと伝えられている。地蔵は後に延命寺境内へ移され、現在の像は再建されたものとされる。",
+      "story_content": "市川市新井の延命寺には『首切り地蔵』と呼ばれる地蔵が祀られている。延命寺境内の案内板によれば、この地蔵はもと江戸川堤防の新井水門付近にあり、ねね塚と呼ばれていた。久三郎とイネという男女が駆け落ちし、女人禁制とされた江戸川を渡ろうとして幕吏に捕らえられ、船頭らとともに処刑されたという伝承があり、船頭たちは菩提寺へ引き取られた一方、久三郎とイネは当地に埋められたとされる。後に村人が二人を哀れみ、後世を弔うため石地蔵を建立したという。さらに、村人が通ると地蔵の首が落ち、何度セメントでつけても再び落ちたため、『首切り地蔵』と呼ばれるようになったと案内板は伝えている。地蔵はその後延命寺境内へ移され、現在の像は老朽化に伴って再建されたものとされる。\n\nこの伝承には年代について資料間の相違がある。延命寺境内の案内板を紹介する資料では、処刑年を天明2年（1782）とする記述がある一方、『市川のむかし話』を紹介する資料や別の案内板では正保元年（1644）とする記述が確認できる。また、石地蔵の再建立については寛政7年（1795）とする資料がある。これらの年代は一本化せず、伝承・案内板ごとの記述として扱う。",
+      "region": {
+        "prefecture": "千葉県",
+        "municipality": "市川市",
+        "area_name": "新井",
+        "source_description": "延命寺境内の案内板と市川の昔話として伝えられている。"
+      },
+      "locations": [
+        {
+          "name": "延命寺",
+          "type": "寺院",
+          "description": "市川市新井1-9-2。現在の首切り地蔵が祀られている。"
+        },
+        {
+          "name": "新井水門付近",
+          "type": "旧所在地",
+          "description": "首切り地蔵がもとは祀られていたと伝えられる江戸川堤防付近。ねね塚と呼ばれていたとされる。"
+        },
+        {
+          "name": "今井の渡し",
+          "type": "渡船場・歴史地名",
+          "description": "久三郎とイネが江戸川を渡ろうとした場所として伝えられる。"
+        }
+      ],
+      "characters": [
+        {
+          "name": "久三郎",
+          "role": "伝承上の人物",
+          "attributes": [
+            "駆け落ちした男性",
+            "江戸川を渡ろうとして捕らえられたと伝わる"
+          ]
+        },
+        {
+          "name": "イネ",
+          "role": "伝承上の人物",
+          "attributes": [
+            "久三郎と駆け落ちした女性",
+            "江戸川を渡ろうとして捕らえられたと伝わる"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "地蔵菩薩",
+          "role": "地蔵",
+          "attributes": [
+            "久三郎とイネを弔うため建立されたと伝わる",
+            "首が落ちることから首切り地蔵と呼ばれたと伝わる"
+          ]
+        }
+      ],
+      "themes": [
+        "地蔵信仰",
+        "供養",
+        "処刑伝承",
+        "江戸川",
+        "ねね塚",
+        "怪異伝承"
+      ],
+      "story_type": [
+        "寺院伝承",
+        "供養伝承",
+        "怪異伝承",
+        "地域伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-ICHIKAWA-ENMEI-BOARD",
+          "title": "延命寺首切り地蔵前案内板",
+          "publisher": "延命寺",
+          "publication_date": "web掲載資料による現地案内板転記",
+          "source_type": "temple_sign_transcription",
+          "url": "https://www.travel.smileandhappiness.net/enmeiji-gyotoku.html",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "首切り地蔵 由来",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-MUKASHIBANASHI",
+          "title": "市川のむかし話",
+          "publisher": "市川民話の会",
+          "publication_date": "不明",
+          "source_type": "local_folklore_book_referenced",
+          "url": "https://www.sanjin.jp/hibi/%E6%B1%9F%E6%88%B2%E5%B7%9D%E6%83%85%E8%A9%B1.php",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "久三郎とイネ、首切り地蔵の伝承を紹介する箇所",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-NANKATU",
+          "title": "市川市新井・延命寺（南葛八十八ヶ所霊場）",
+          "publisher": "南葛札所・寺社紹介資料",
+          "publication_date": "2021",
+          "source_type": "local_history_web",
+          "url": "https://nankatu.hatenablog.com/entry/2021/08/07/210016",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "首切り地蔵とねね塚に関する境内解説板の整理",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "延命寺境内の案内板に基づく伝承本文を複数の現地記録で照合。処刑年は案内板・伝承資料間で正保元年（1644）と天明2年（1782）の相違があるため断定しない。現在の地蔵は再建像であることも資料間で一致する。歴史的事実として断定せず、地域に伝わる由来・信仰として記録する。",
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-mama-no-namidaishi",
+      "status": "draft",
+      "title": "真間のなみだ石",
+      "title_normalized": "真間のなみだ石",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "真間山弘法寺の石段に、いつも濡れている一石があり、江戸時代の鈴木長頼の無念の涙が染み込んだものだと伝える伝承。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "SRC-ICHIKAWA-CITY-MAMA",
+          "SRC-ICHIKAWA-MINWA-NAMIDA"
+        ]
+      },
+      "story_summary": "日光東照宮の造営用石材を運んでいた鈴木長頼が、市川の根本付近で船が動かなくなったため、その石を弘法寺の石段に使った。後に責任を問われた長頼が石段で切腹し、その無念の涙が一つの石を濡らし続けていると伝えられている。",
+      "story_content": "江戸時代、作事奉行の鈴木長頼は、日光東照宮の造営に使う石材を伊豆から船で運んでいた。ところが市川の根本付近まで来ると船が動かなくなり、長頼は積んでいた石を近くの弘法寺の石段に使ったという。その後、石材を勝手に使った責任を問われた長頼は、弘法寺の石段で切腹したと伝えられている。それ以来、石段の一つだけが雨でもないのに濡れているようになり、長頼の無念の涙が染み込んでいるためだと語られ、「涙石」と呼ばれるようになったという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "市川市",
+        "area_name": "真間・根本",
+        "source_description": "千葉県立図書館の民話索引、市川市公式の真間案内、市川民話の会の語りの紹介で伝承を確認。"
+      },
+      "locations": [
+        {
+          "name": "真間山弘法寺",
+          "type": "寺院",
+          "description": "涙石があると伝えられる寺院。",
+          "source_ids": [
+            "SRC-ICHIKAWA-CITY-MAMA",
+            "SRC-ICHIKAWA-MINWA-NAMIDA"
+          ]
+        },
+        {
+          "name": "涙石",
+          "type": "石・伝承地",
+          "description": "弘法寺正面石段にある、いつも濡れていると伝えられる一石。",
+          "source_ids": [
+            "SRC-ICHIKAWA-CITY-MAMA",
+            "SRC-ICHIKAWA-MINWA-NAMIDA"
+          ]
+        },
+        {
+          "name": "根本",
+          "type": "地名",
+          "description": "鈴木長頼の船が動かなくなったと伝えられる市川側の場所。",
+          "source_ids": [
+            "SRC-ICHIKAWA-MINWA-NAMIDA"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "鈴木長頼",
+          "role": "伝承上の人物",
+          "attributes": [
+            "江戸時代の作事奉行",
+            "日光東照宮造営用石材を運んだと伝えられる",
+            "弘法寺の石段で切腹したと伝えられる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-MINWA-NAMIDA"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "涙石",
+        "弘法寺",
+        "鈴木長頼",
+        "石段",
+        "無念",
+        "怪異",
+        "真間"
+      ],
+      "story_type": [
+        "寺社伝承",
+        "怪異伝承",
+        "由来伝説"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-ichikawa-mama-no-tecona",
+          "relation": "same_tradition_area",
+          "note": "いずれも真間を代表する地域伝承"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/ichikawa.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "真間のなみだ石／千葉県の民話／1980年／市川市 真間・根本・弘法寺",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-CITY-MAMA",
+          "title": "市川・真間界隈",
+          "publisher": "市川市",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "municipal_web",
+          "url": "https://www.city.ichikawa.lg.jp/page/4614.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "弘法寺・真間の涙石伝説",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-MINWA-NAMIDA",
+          "title": "市川の昔ばなし「行徳地域の話を中心に」",
+          "publisher": "市川民話の会",
+          "author": null,
+          "publication_date": "2025-06-12",
+          "source_type": "local_storytelling",
+          "url": "https://ichikawa.genki365.jp/G0000286/system/event/6488.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "プログラム7 涙石（真間）",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "市川市公式ページで涙石伝説の存在を確認し、複数の地域資料で語られている鈴木長頼の具体的な由来を採用。史実との相違可能性を踏まえ、本文では一貫して『伝えられている』として記述した。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館索引は1980年『千葉県の民話』の題名・伝承地を確認。市川市公式は弘法寺の石段築造に関わる涙石伝説を明記。市川民話の会は2025年の語りの演目として涙石を掲載。具体的な鈴木長頼の筋は地域資料・複数サイトで一致するが、伝承として扱う。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-mama-no-tecona",
+      "status": "draft",
+      "title": "真間の手児奈",
+      "title_normalized": "真間の手児奈",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "多くの男性から求婚された美しい娘・手児奈が、争いを避けるため真間の入江に身を投げたと伝える、市川を代表する古い伝説。",
+        "based_on_source_ids": [
+          "SRC-ICHIKAWA-CITY-TEKONA",
+          "SRC-CHIBA-LIB-ICHIKAWA-INDEX"
+        ]
+      },
+      "story_summary": "真間に住む美しい娘・手児奈は多くの男性から求婚され、男たちの間に争いが起こることを苦しんだ。誰か一人を選べば他の人を悲しませると考え、手児奈は真間の入江に身を投げたと伝えられている。",
+      "story_content": "むかしの真間には、手児奈という美しく心のやさしい娘がいた。手児奈は真間の井戸へ水をくみに通っていたが、その美しさを聞いた若者や国府の役人、都から来た旅人たちまでが妻にしたいと求婚するようになった。求婚する男たちの間には争いも起こり、手児奈は、自分が誰か一人の申し出を受ければ多くの人を悲しませると悩んだ。やがて手児奈は真間の入江へ行き、海に身を沈めたという。里人はその死を悲しんで墓をつくり、後に手児奈霊堂が建てられたと伝えられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "市川市",
+        "area_name": "真間",
+        "source_description": "市川市公式の昔話・文化紹介および千葉県立図書館の市川市民話索引で確認。"
+      },
+      "locations": [
+        {
+          "name": "真間の井",
+          "type": "井戸",
+          "description": "手児奈が水をくみに通ったと伝えられる井戸。現在は亀井院の庭に伝承地が残る。",
+          "source_ids": [
+            "SRC-ICHIKAWA-CITY-TEKONA"
+          ]
+        },
+        {
+          "name": "真間の入江",
+          "type": "伝承地",
+          "description": "手児奈が身を投げたと伝えられる場所。",
+          "source_ids": [
+            "SRC-ICHIKAWA-CITY-TEKONA"
+          ]
+        },
+        {
+          "name": "手児奈霊堂",
+          "type": "寺社・霊堂",
+          "description": "手児奈をまつる霊堂。",
+          "source_ids": [
+            "SRC-ICHIKAWA-CITY-TEKONA"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "手児奈",
+          "role": "主人公",
+          "attributes": [
+            "真間の美しい娘",
+            "多くの男性から求婚された",
+            "真間の入江に身を投げたと伝えられる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-CITY-TEKONA"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "真間",
+        "手児奈",
+        "求婚",
+        "入水",
+        "悲話",
+        "万葉集",
+        "手児奈霊堂"
+      ],
+      "story_type": [
+        "人物伝説",
+        "悲話",
+        "地域伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-ichikawa-kataha-no-ashi",
+          "relation": "same_tradition_area",
+          "note": "手児奈が通った道の片葉の葦に関する伝承"
+        },
+        {
+          "record_id": "chiba-ichikawa-asajigayado",
+          "relation": "literary_reuse",
+          "note": "『雨月物語』浅茅が宿の終盤で真間の手児奈伝承が語られる"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-ICHIKAWA-CITY-TEKONA",
+          "title": "市川のむかし話『真間の手児奈』",
+          "publisher": "市川市",
+          "author": "市川民話の会 編",
+          "publication_date": "web",
+          "source_type": "municipal_web",
+          "url": "https://www.city.ichikawa.lg.jp/page/4573.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "市川のむかし話『真間の手児奈』",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/ichikawa.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "真間の手古奈／真間の手児奈のはなし等",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "市川市公式の民話本文を基礎に登録。万葉集に詠まれた古い伝説であることと、後世の民話として語られる筋を区別して扱う。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "市川市公式本文では、真間の井戸、水くみに通う手児奈、多数の求婚、男たちの争い、手児奈の苦悩、真間の入江への入水、里人による埋葬、手児奈霊堂が一連の昔話として確認できる。市川市公式の別ページでは万葉集に詠まれた伝説のヒロインとして紹介されている。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-miyo-no-in",
+      "status": "draft",
+      "title": "御代の院",
+      "title_normalized": "御代の院",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "平将門討伐のため関東に下った菅野氏と、将門の内室となって内情を探った御代の前、その後に建立された御代院をめぐる菅野の伝承。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "SRC-ICHIKAWA-MINWA",
+          "SRC-ICHIKAWA-MIYO-IN"
+        ]
+      },
+      "story_summary": "天慶の乱のころ、京都から関東へ下った菅野氏の妻が御代の前と称して平将門の内室となり、大野城の内情を夫に知らせたため将門の勢力を討つ助けになったと伝えられている。夫妻は後に出家し、将門や戦死者を弔い、その墓標が御代の院になったという。",
+      "story_content": "天慶の乱のころ、京都の菅野氏は平将門を討つため妻とともに関東へ下り、現在の市川市菅野に居を構えたという。美しい妻は御代の前と称して将門の内室となり、将門の出城と伝えられる大野城に入って内情を探り、夫に知らせたことで大野の落城を早めたと伝えられている。戦いの後、菅野夫妻はともに出家してこの地に留まり、将門や戦で亡くなった将兵の後生を弔ったという。夫妻の死後、里人がその志をしのんで墓標を建てて祀ったのが御代の院の始まりとされる。また、風邪をひいたときに御代院から借りた茶碗で薬湯を飲み、治ると新しい茶碗を添えて返すという信仰も伝えられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "市川市",
+        "area_name": "菅野・大野",
+        "source_description": "千葉県立図書館の市川市民話索引、市川市公式系資料、市川民話の会などで菅野の御代院に結びつく将門伝承として確認。"
+      },
+      "locations": [
+        {
+          "name": "御代院",
+          "type": "祠・墓所",
+          "description": "菅野夫妻を祀ったと伝えられる場所で、御代の前と将門をめぐる伝承の中心。",
+          "source_ids": [
+            "SRC-ICHIKAWA-MIYO-IN"
+          ]
+        },
+        {
+          "name": "大野城",
+          "type": "城跡・伝承地",
+          "description": "御代の前が将門の内室として内情を探ったと伝えられる将門伝説上の城。",
+          "source_ids": [
+            "SRC-ICHIKAWA-MIYO-IN",
+            "SRC-ICHIKAWA-MINWA"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "御代の前",
+          "role": "主人公",
+          "attributes": [
+            "菅野氏の妻と伝えられる",
+            "将門の内室となり内情を探ったとされる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-MIYO-IN"
+          ]
+        },
+        {
+          "name": "菅野氏",
+          "role": "御代の前の夫",
+          "attributes": [
+            "京都から関東へ下ったと伝えられる",
+            "将門討伐を志したとされる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-MIYO-IN"
+          ]
+        },
+        {
+          "name": "平将門",
+          "role": "伝承上の武将",
+          "attributes": [
+            "御代の前の内室となったと伝えられる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-MIYO-IN"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "平将門",
+        "御代の前",
+        "菅野氏",
+        "女スパイ",
+        "大野城",
+        "御代院",
+        "供養",
+        "信仰"
+      ],
+      "story_type": [
+        "人物伝承",
+        "将門伝説",
+        "寺社・信仰伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa_ichikawa.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "御代の院／房総の伝説／第一法規／1976年／市川市菅野・大野",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-MINWA",
+          "title": "第11回市川の昔ばなし『市川の北地域の話』",
+          "publisher": "市川民話の会",
+          "author": null,
+          "publication_date": "2025-04-10",
+          "source_type": "local_storytelling_event",
+          "url": "https://ichikawa.genki365.jp/G0000286/event/6363.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "平将門と御代の前（大野町・菅野）",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-MIYO-IN",
+          "title": "御代院（市川市菅野）伝承紹介",
+          "publisher": "市川市内地域資料・御代院案内伝承",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "local_history_web",
+          "url": "https://www.pasonisan.com/rvw_trip/15-05-sugano.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "御代の前のスパイ活動・御代院の由緒",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "御代院の案内・地域資料に伝わる筋を整理。大野城を将門の出城とする点は伝承として扱い、史実として断定していない。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館の索引、市川民話の会の語りの案内、御代院の由緒紹介を照合。菅野夫妻、御代の前の潜入、夫妻の出家と供養、御代院の成立、茶碗を借りる信仰まで確認。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-nashi-zukuri-no-zenrokusan",
+      "status": "draft",
+      "title": "なし作りのぜんろくさん",
+      "title_normalized": "なし作りのぜんろくさん",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "江戸時代、八幡の川上善六が美濃で梨作りを学び、接ぎ穂を持ち帰って市川で梨作りを始めたと伝える地域人物伝承。",
+        "based_on_source_ids": [
+          "SRC-ICHIKAWA-LIBRARY-ZENROKU",
+          "SRC-CHIBA-LIB-ICHIKAWA-INDEX"
+        ]
+      },
+      "story_summary": "江戸時代、八幡に住んでいた川上善六は、貧しい家を救うため梨作りに目をつけた。梨作りが盛んな美濃へ出向いて栽培法を学び、接ぎ穂を持ち帰って八幡で梨作りを始めたと伝えられている。",
+      "story_content": "江戸時代、八幡に住んでいた川上善六は、貧しい家を救うために梨作りに興味を持ったという。そこで梨作りが盛んな美濃へ出向き、梨の作り方を教わった善六は、接ぎ穂をもらって八幡へ帰った。そして、その接ぎ穂をもとに梨作りを市川で始めたと伝えられている。地域の産業につながる梨作りの始まりを、一人の人物の行動を通して語る郷土伝承である。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "市川市",
+        "area_name": "八幡",
+        "source_description": "市川市立図書館の郷土絵本紹介および千葉県立図書館の市川民話索引で確認。"
+      },
+      "locations": [
+        {
+          "name": "八幡",
+          "type": "伝承地",
+          "description": "川上善六が住み、持ち帰った接ぎ穂から梨作りを始めたと伝えられる地域。",
+          "source_ids": [
+            "SRC-ICHIKAWA-LIBRARY-ZENROKU"
+          ]
+        },
+        {
+          "name": "美濃",
+          "type": "伝承地",
+          "description": "善六が梨作りを学びに訪れたと伝えられる地域。現在の岐阜県周辺。",
+          "source_ids": [
+            "SRC-ICHIKAWA-LIBRARY-ZENROKU"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "川上善六",
+          "role": "主人公",
+          "attributes": [
+            "江戸時代に八幡に住んでいたと伝えられる",
+            "美濃で梨作りを学んだ",
+            "接ぎ穂を持ち帰った"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-LIBRARY-ZENROKU"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "川上善六",
+        "梨",
+        "梨作り",
+        "八幡",
+        "美濃",
+        "地域産業",
+        "江戸時代"
+      ],
+      "story_type": [
+        "人物伝承",
+        "産業起源伝承",
+        "郷土伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa_ichikawa.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "なし作りのぜんろくさん／すがの会／2019年",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-LIBRARY-ZENROKU",
+          "title": "こどもとしょかん 読み聞かせ動画『なし作りのぜんろくさん』",
+          "publisher": "市川市立図書館",
+          "author": "すがの会／唐沢静",
+          "publication_date": "2019-01",
+          "source_type": "municipal_library_web",
+          "url": "https://www.city.ichikawa.lg.jp/site/library/1459.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "郷土の絵本『なし作りのぜんろくさん』",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "市川市立図書館による郷土絵本の公式紹介文をそのまま事実関係の基礎とし、梨栽培の歴史的細部を推測で補っていない。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館の索引で2019年の郷土絵本を確認し、市川市立図書館の公式紹介文から、八幡の川上善六が美濃で梨作りを学び、接ぎ穂を持ち帰って市川で梨作りを始めたという筋を確認。2026年にも市川中央図書館で原画展示が行われており、現在も郷土伝承として紹介されている。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-okyo-zuka",
+      "status": "draft",
+      "title": "お経塚",
+      "title_normalized": "お経塚",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "1680年の暴風雨と津波で苦しむ村人を救うため、新井寺の慈たん和尚がハマグリの貝殻一つ一つに法華経文を書いて埋め、塚を築いて祈祷したと伝える話。",
+        "based_on_source_ids": [
+          "SRC-ICHIKAWA-LIB-OKYOZUKA"
+        ]
+      },
+      "story_summary": "延宝8年の暴風雨と津波に見舞われた新井・相之川・欠真間の村々で、新井寺の慈たん和尚が村人を救おうと、海辺で拾ったハマグリの貝殻に法華経文を書き、土に埋めて塚を築き祈祷したという。",
+      "story_content": "今から約300年前、現在の新井、相之川、欠真間の前面は海で、村人たちは塩を焼き、魚や貝を採り、田畑を耕して暮らしていた。延宝8年（1680年）8月6日、前夜からの大雨と暴風が続き、大津波が堤防を壊して塩田や田畑を越え、民家へ押し寄せた。被害を目の当たりにした新井村・新井寺の慈たん和尚は村人を救うことを決意し、海辺からハマグリの貝殻を集めた。一つ一つの貝殻に法華経文を書き、それを土に埋めて塚を築き、その上で祈祷したと伝えられる。",
+      "region": {
+        "prefecture": "千葉県",
+        "municipality": "市川市",
+        "area_name": "新井・相之川・欠真間",
+        "source_description": "市川市立図書館の昔話として公開。"
+      },
+      "locations": [
+        {
+          "name": "新井寺",
+          "type": "寺院",
+          "description": "慈たん和尚がいたと伝えられる寺。"
+        }
+      ],
+      "characters": [
+        {
+          "name": "慈たん和尚",
+          "role": "僧侶",
+          "attributes": [
+            "新井寺の和尚"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "津波",
+        "暴風雨",
+        "法華経",
+        "祈祷",
+        "塚",
+        "海辺"
+      ],
+      "story_type": [
+        "災害伝承",
+        "寺院伝承",
+        "信仰伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-ICHIKAWA-LIB-OKYOZUKA",
+          "title": "お経塚",
+          "publisher": "市川市立図書館",
+          "publication_date": "web",
+          "source_type": "municipal_library_web",
+          "url": "https://www.city.ichikawa.lg.jp/site/library/2359.html",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "延宝八年の津波と慈たん和尚の祈祷",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "市川市立図書館公開本文の確認可能部分に基づく。省略後の結末は補完しない。",
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": false,
+        "translation_used": false
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-onigoe",
+      "status": "draft",
+      "title": "鬼越え",
+      "title_normalized": "鬼越え",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "市川市鬼越の地名の由来をめぐる伝承。小栗判官の愛馬・鬼鹿毛が沼地を越えた話など、複数の由来譚が伝えられている。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "SRC-ICHIKAWA-KANKOU-ONIGOE",
+          "SRC-ICHIKAWA-LIBRARY-ONIGOE-FUDO"
+        ]
+      },
+      "story_summary": "市川市鬼越の地名について伝わる由来譚。小栗判官が愛馬・鬼鹿毛に乗って当地を通った際、沼にはまった馬が不動明王の加護によって沼を越えたことから鬼越と呼ばれるようになったという話のほか、鬼国の人がこの地を越えたこと、鬼が住んでいたため鬼子居と呼ばれたことなど、複数の説が伝えられている。",
+      "story_content": "小栗判官が愛馬・鬼鹿毛に乗ってこの地を通ったとき、馬が沼にはまり込んで動けなくなった。しかし、不動明王のご利益によって鬼鹿毛は沼地を乗り越え、その先へ進むことができた。そのため、鬼鹿毛が通り越えた場所から「鬼越」と呼ばれるようになったという。市川市ではこのほか、鬼国の人がこの地を越えて行ったことから鬼越と呼んだという説や、鬼が住んでいたため「鬼子居」と呼ばれたものが後に鬼越となったという説も伝えられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "市川市",
+        "area_name": "鬼越",
+        "source_description": "千葉県立図書館の市川市民話索引では、市川市鬼越を伝承地とする「鬼越え」として掲載されている。"
+      },
+      "locations": [
+        {
+          "name": "鬼越",
+          "type": "地名",
+          "description": "市川市鬼越。地名の由来をめぐる複数の伝承が残る。"
+        },
+        {
+          "name": "神明寺",
+          "type": "寺院",
+          "description": "鬼越にある寺院。小栗判官と愛馬・鬼鹿毛、不動明王にまつわる伝承が結びついている。"
+        }
+      ],
+      "characters": [
+        {
+          "name": "小栗判官",
+          "role": "伝承上の人物",
+          "attributes": [
+            "愛馬・鬼鹿毛に乗って当地を通ったとされる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-KANKOU-ONIGOE",
+            "SRC-ICHIKAWA-LIBRARY-ONIGOE-FUDO"
+          ]
+        },
+        {
+          "name": "鬼鹿毛",
+          "role": "小栗判官の愛馬",
+          "attributes": [
+            "沼地を越えたとされる馬"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-KANKOU-ONIGOE"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "不動明王",
+          "type": "神仏",
+          "description": "小栗判官・鬼鹿毛が難を逃れる加護を与えたと伝えられる。",
+          "source_ids": [
+            "SRC-ICHIKAWA-LIBRARY-ONIGOE-FUDO"
+          ]
+        }
+      ],
+      "themes": [
+        "地名由来",
+        "鬼越",
+        "小栗判官",
+        "鬼鹿毛",
+        "不動明王",
+        "伝承地名"
+      ],
+      "story_type": [
+        "地名由来譚",
+        "人物伝承",
+        "伝承説話"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/ichikawa.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "鬼越え／房総の伝説／第一法規／1976年／市川市鬼越（地名）",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-KANKOU-ONIGOE",
+          "title": "パワースポット神社仏閣紹介「鬼越」の地名の由来",
+          "publisher": "市川市観光協会",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "municipal_tourism",
+          "url": "https://www.ichikawa-kankou.jp/type-b/%E3%83%91%E3%83%AF%E3%83%BC%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E7%A5%9E%E7%A4%BE%E4%BB%8F%E9%96%A3%E7%B4%B9%E4%BB%8B/",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "7.「鬼越」の地名の由来",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-LIBRARY-ONIGOE-FUDO",
+          "title": "鬼越のお不動さま",
+          "publisher": "市川市立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "municipal_library",
+          "url": "https://www.city.ichikawa.lg.jp/site/library/8056.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "小栗判官・鬼鹿毛・不動明王にまつわる鬼越の伝承",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "千葉県立図書館の索引で原典『房総の伝説』所収「鬼越え」を確認し、市川市観光協会および市川市立図書館が公開する鬼越の地名由来・小栗判官伝承と照合した。複数の由来説を一つの出来事として混同せず、確認できた伝承として併記した。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "1976年『房総の伝説』の本文そのものはオンラインで全文確認できていないが、千葉県立図書館の索引で題名・収録資料・伝承地を確認し、市川市観光協会と市川市立図書館の公開資料で鬼越の地名由来伝承および小栗判官・鬼鹿毛・不動明王の内容を確認した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-ryugu-sama-to-orochi",
+      "status": "draft",
+      "title": "龍宮さまと大蛇",
+      "title_normalized": "龍宮さまと大蛇",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "南行徳の「龍宮」と呼ばれた森に住む黒い大蛇と、見事な松をめぐる伝承。人に害を与えなかった大蛇と、松を持ち去った金作どんの物語として伝えられる。",
+        "based_on_source_ids": [
+          "SRC-ICHIKAWA-LIB-RYUGU"
+        ]
+      },
+      "story_summary": "南行徳駅付近にはかつて「龍宮」と呼ばれる森があり、海の神を祀る龍宮さまと、土地の主とされる黒い大蛇がいた。大蛇は恐ろしい姿ながら人に悪さをしなかった。植木好きの金作どんは、龍宮さまの立派な松に惚れ込み、ある日、大蛇の姿が見えない隙に松を掘り起こして自宅へ持ち帰った。その夜から金作どんの身に異変が起こる。",
+      "story_content": "むかし、現在の南行徳駅付近には「龍宮」と呼ばれる森があった。そこには塩田や田畑を津波などから守る海の神が祀られ、立派な松と、このあたりの主とされる黒い大蛇が住んでいた。大蛇は真っ赤な舌を見せることがあり、初めて見た者は恐れて逃げたが、人に悪さをすることはなかった。植木好きの金作どんは毎日のように龍宮さまへ通い、松を眺め続けた末、どうしても自宅の庭に欲しくなった。ある日、大蛇がいないのを見て、金作どんは龍宮さまに許しを乞いながら松を掘り起こし、家へ持ち帰って庭に植えた。ところがその晩から、金作どんの身には思いがけないことが起こったと伝えられる。",
+      "region": {
+        "prefecture": "千葉県",
+        "municipality": "市川市",
+        "area_name": "南行徳",
+        "source_description": "市川市立図書館の『市川のむかし話』に南行徳の龍宮伝承として掲載。"
+      },
+      "locations": [
+        {
+          "name": "龍宮さま",
+          "type": "伝承地",
+          "description": "現在は南行徳4丁目の東海面公園に移されたと市川市立図書館が案内する。"
+        }
+      ],
+      "characters": [
+        {
+          "name": "金作どん",
+          "role": "松を持ち帰る人物",
+          "attributes": [
+            "植木好き"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "黒い大蛇",
+          "type": "大蛇・土地の主",
+          "role": "龍宮さま周辺に住む主"
+        }
+      ],
+      "themes": [
+        "龍宮",
+        "大蛇",
+        "松",
+        "海の神",
+        "津波",
+        "禁忌"
+      ],
+      "story_type": [
+        "神社伝承",
+        "大蛇伝承",
+        "土地伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-ICHIKAWA-LIB-RYUGU",
+          "title": "龍宮さまと大蛇",
+          "publisher": "市川市立図書館",
+          "publication_date": "web",
+          "source_type": "municipal_library_web",
+          "url": "https://www.city.ichikawa.lg.jp/site/library/8061.html",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "南行徳の龍宮さま、黒い大蛇、金作どんと松",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "市川市立図書館が公開する本文の確認可能部分に基づき整理。省略後の結末は推測で補わない。",
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": false,
+        "translation_used": false
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-soya-no-yurihime",
+      "status": "draft",
+      "title": "曽谷の百合姫",
+      "title_normalized": "曽谷の百合姫",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "曽谷城の落城に際し、曽谷氏の娘・百合姫が池に身を投げたと伝える、市川市曽谷の落城悲話。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "SRC-ICHIKAWA-CITY-YURIHIME",
+          "SRC-ICHIKAWA-MINWA-2025"
+        ]
+      },
+      "story_summary": "室町時代、曽谷の地を治めていた曽谷一族が一族内の争いに巻き込まれ、曽谷城が落城した。その際、城主の娘とされる百合姫が悲しみのあまり池に身を投げたと伝えられている。",
+      "story_content": "曽谷に館を構えていた曽谷氏は、千葉氏の一族が二つに分かれて戦った争いに巻き込まれた。曽谷城が落城する中、曽谷左衛門丞直繁の娘とされる百合姫は、父から館を逃れて生きのびるよう命じられたとも、敵方についた婚約者を知って悲しみ、池に身を投げたとも伝えられている。池は現在の弁天池で、かつてはじゅんさい池と呼ばれていた。百合姫の入水を伝える落城悲話として、曽谷の地に語り継がれている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "市川市",
+        "area_name": "曽谷",
+        "source_description": "千葉県立図書館の市川市民話索引、市川市公式文化案内、市川民話の会による伝承紹介で曽谷の伝承として確認。"
+      },
+      "locations": [
+        {
+          "name": "曽谷城跡",
+          "type": "伝承地",
+          "description": "曽谷一族の館・城があったとされ、百合姫伝説の舞台となる場所。",
+          "source_ids": [
+            "SRC-ICHIKAWA-CITY-YURIHIME"
+          ]
+        },
+        {
+          "name": "弁天池",
+          "type": "池",
+          "description": "曽谷城落城の際、百合姫が身を投げたと伝えられる池。かつてはじゅんさい池と呼ばれた。",
+          "source_ids": [
+            "SRC-ICHIKAWA-CITY-YURIHIME",
+            "SRC-ICHIKAWA-MINWA-2025"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "百合姫",
+          "role": "主人公",
+          "attributes": [
+            "曽谷氏の娘と伝えられる",
+            "落城の際に池へ身を投げたと伝えられる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-CITY-YURIHIME",
+            "SRC-ICHIKAWA-MINWA-2025"
+          ]
+        },
+        {
+          "name": "曽谷左衛門丞直繁",
+          "role": "百合姫の父と伝えられる人物",
+          "attributes": [
+            "曽谷氏の武将",
+            "市川合戦で討死したとされる"
+          ],
+          "source_ids": [
+            "SRC-ICHIKAWA-CITY-HISTORY-2020"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "曽谷城",
+        "落城",
+        "百合姫",
+        "入水",
+        "悲話",
+        "千葉氏",
+        "曽谷"
+      ],
+      "story_type": [
+        "落城伝説",
+        "人物伝承",
+        "悲話"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-INDEX",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/ichikawa.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "曽谷の百合姫／曽谷の百合姫／すがの会／2007年／市川市曽谷",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-CITY-YURIHIME",
+          "title": "曽谷・宮久保界隈",
+          "publisher": "市川市",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "municipal_web",
+          "url": "https://www.city.ichikawa.lg.jp/page/6739.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "（4）弁天池／曽谷城落城と百合姫の入水伝承",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-CITY-HISTORY-2020",
+          "title": "令和元年度 広報いちかわ 2月1日号 連載",
+          "publisher": "市川市",
+          "author": "市川市歴史博物館 山岸未来",
+          "publication_date": "2020-02-01",
+          "source_type": "municipal_web",
+          "url": "https://www.city.ichikawa.lg.jp/site/kohoichikawa/5897.html",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "康正2年の市川合戦と曽谷氏／百合姫の父",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-MINWA-2025",
+          "title": "じゅん菜池周辺の池や水神にまつわる伝承",
+          "publisher": "ichikawa-hakkenden",
+          "author": "根岸英之",
+          "publication_date": "2025-07-05",
+          "source_type": "local_history_web",
+          "url": "https://ichikawahakkenden.jimdofree.com/20250705/",
+          "accessed_date": "2026-09-04",
+          "relevant_section": "曽谷の「池端弁財天」と百合姫／『市川の伝承民話』1992 百合台（2）－百合姫",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "市川市公式案内で確認できる曽谷城落城・弁天池入水伝承を中心に記録。市川民話の会系資料には、百合姫が父から逃げるよう命じられたことや、敵方についた婚約者を知って入水したという筋があるため、断定せず『とも伝えられる』として併記した。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "市川市公式ページは、室町時代の千葉一族の争いで曽谷城が落城し、百合姫が弁天池に身を投げたと伝える。市川市公式広報は、百合姫の父を曽谷直繁とする昔話の内容を紹介。2025年の地域資料では、敵方についた婚約者を知って入水したという口承と、『市川の伝承民話』1992の出典が確認できる。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-unashi-nio",
+      "status": "draft",
+      "title": "乳なし仁王",
+      "title_normalized": "乳なし仁王",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "市川・御門の浄光寺に伝わる仁王像の由来譚。仏師運慶が亡き母を供養するため仁王を彫る途中、母の面影に動揺して乳の部分を削ぎ落としたことから「乳なし仁王」と呼ばれるようになったと伝える。",
+        "based_on_source_ids": [
+          "SRC-ICHIKAWA-LIB-UNASHI",
+          "SRC-ICHIKAWA-GREEN-CORRIDOR"
+        ]
+      },
+      "story_summary": "鎌倉時代の仏師運慶は、亡き母を供養するため市川の浄光寺で仁王像を彫った。完成間近、母の姿を見たような気がして動揺し、手を滑らせて仁王像の乳を削ぎ落としてしまったという。",
+      "story_content": "鎌倉時代、仏師運慶は二つの大きな依頼を前にしていたが、その頃、母が病に伏して亡くなった。運慶は母の供養の思いを抱きながら旅に出て、下総国市川の御門という村に入り、浄光寺で休息した。古く傷んだ山門を見た運慶は、母の供養のため仁王像を彫らせてほしいと申し出て、寺に留まって制作を始めた。何日も彫り続け、完成まであと少しという時、亡き母が目の前に現れたように感じて思わず動揺し、手を滑らせて仁王像の乳を削ぎ落としてしまった。こうして乳のない仁王像が残ったと伝えられる。",
+      "region": {
+        "prefecture": "千葉県",
+        "municipality": "市川市",
+        "area_name": "御門・浄光寺",
+        "source_description": "市川市立図書館と市川市公式の浄光寺紹介で確認。"
+      },
+      "locations": [
+        {
+          "name": "浄光寺",
+          "type": "寺院",
+          "description": "乳なし仁王像が伝わる寺。"
+        }
+      ],
+      "characters": [
+        {
+          "name": "運慶",
+          "role": "仏師",
+          "attributes": [
+            "仁王像を彫ったと伝えられる"
+          ]
+        },
+        {
+          "name": "運慶の母",
+          "role": "物語上の母",
+          "attributes": [
+            "亡き後に運慶の心に現れる"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "親孝行",
+        "供養",
+        "仏師",
+        "仁王像",
+        "母",
+        "信仰"
+      ],
+      "story_type": [
+        "寺院伝承",
+        "由来譚",
+        "人物伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-ICHIKAWA-LIB-UNASHI",
+          "title": "乳なし仁王",
+          "publisher": "市川市立図書館",
+          "publication_date": "web",
+          "source_type": "municipal_library_web",
+          "url": "https://www.city.ichikawa.lg.jp/site/library/3171.html",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "運慶、浄光寺、乳を削ぎ落とした仁王像",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-GREEN-CORRIDOR",
+          "title": "北東部水と緑の回廊",
+          "publisher": "市川市",
+          "publication_date": "web",
+          "source_type": "municipal_web",
+          "url": "https://www.city.ichikawa.lg.jp/page/4047.html",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "浄光寺の乳なし仁王像と乳の信仰",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "物語内容は市川市立図書館公開本文に基づく。実際の像の制作帰属は伝承として扱い、『伝えられる』表現を維持。",
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-akai-torii",
+      "status": "draft",
+      "title": "赤い鳥居",
+      "title_normalized": "赤い鳥居",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "『浦安の世間話』に収録される「赤い鳥居」は、羽田の穴守さまの赤い鳥居にまつわる災いの伝承として、浦安の漁師の海上交通・信仰の記憶の中で語られている。工事を始めると人身事故が起こるという語りが紹介されている。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-URAYASU-AKAITORII",
+          "SRC-ALLREVIEWS-URAYASU-AKAITORII"
+        ]
+      },
+      "story_summary": "浦安の漁師の語りを紹介した書評では、羽田の穴守さまの赤い鳥居について、工事を始めると人身事故が起きるという伝承が語られている。浦安の漁村から見た海上交通と、海辺の信仰対象に対する畏れを示す話として記録されている。",
+      "story_content": "『浦安の世間話』の書評で紹介されている「赤い鳥居」の語りでは、羽田の穴守さまの赤い鳥居について、「あれを工事しかかってくんと人身事故が起きる」という話が伝えられている。これは浦安の海上交通によって結ばれた地域の信仰・怪異観念の一端として紹介されたものである。ここでは書評で確認できた部分だけを記録し、事故の具体例や鳥居の由来など、本文で確認できていない内容は補わない。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安・江戸前の海上交通圏",
+        "source_description": "浦安民話索引と『浦安の世間話』の書評による。話中の信仰対象は羽田の穴守さま。"
+      },
+      "locations": [
+        {
+          "name": "羽田の穴守さま",
+          "location_type": "shrine_tradition_site",
+          "description": "赤い鳥居にまつわる災いの伝承の対象として語られる。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-ALLREVIEWS-URAYASU-AKAITORII"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "穴守さま",
+          "type": "神・信仰対象",
+          "role": "赤い鳥居にまつわる信仰対象"
+        }
+      ],
+      "themes": [
+        "鳥居",
+        "海上交通",
+        "信仰",
+        "災い",
+        "人身事故",
+        "江戸前漁村"
+      ],
+      "story_type": [
+        "信仰伝承",
+        "災異伝承",
+        "漁村世間話"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-AKAITORII",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "赤い鳥居／浦安の世間話／1992",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ALLREVIEWS-URAYASU-AKAITORII",
+          "title": "『浦安の世間話―前田治郎助の語り』書評",
+          "publisher": "ALL REVIEWS",
+          "source_type": "book_review",
+          "url": "https://allreviews.jp/review/1819/",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "羽田の穴守さまの赤い鳥居に関する引用",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館で正式収録題を確認し、ALL REVIEWSの書評から浦安の語りとして赤い鳥居と人身事故の具体的内容を確認した。『浦安の世間話』本文そのものは未直接閲覧のため、書評で確認できた範囲に限定した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-edouri-kaeri-mujina",
+      "status": "draft",
+      "title": "江戸売り帰りの声をまねるムジナ",
+      "title_normalized": "江戸売り帰りの声をまねるムジナ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "江戸への行商『江戸売り』から船で戻る亭主が着岸時に呼ぶ決まり文句を、ムジナが真似て祖母を呼び出したという化かし話。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-EDOURI"
+        ]
+      },
+      "story_summary": "浦安の漁師の家では、亭主が『江戸売り』と呼ばれる江戸への行商から船で戻ると、着岸と同時に下駄を持ってくるよう呼ぶのが習わしだった。ある日、土間で藁仕事をしていた祖母がこの呼び声を聞いて下駄を持って出てみると誰もおらず、同じ声がもう一度聞こえたため、祖母はムジナのしわざだと気づいたという。",
+      "story_content": "浦安の漁師の家では、亭主が『江戸売り』と呼ばれる江戸への行商から船で戻ると、着岸と同時に『サンコえー、下駄持ってこい』と呼ぶのが習わしだった。\n\nある日、土間で藁仕事をしていた祖母がこの声を聞いて下駄を持って出てみると、そこには誰もいなかった。同じ呼び声がもう一度聞こえたため、祖母はこれはムジナのしわざだと気づいたという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安",
+        "source_description": "『現代民話考11 狸・むじな』に浦安の漁師の家のムジナ怪異譚として収録。"
+      },
+      "locations": [],
+      "characters": [
+        {
+          "name": "祖母",
+          "role": "ムジナにだまされた体験者",
+          "attributes": [
+            "土間で藁仕事をしていた"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-EDOURI"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "ムジナ",
+          "type": "animal",
+          "attributes": [
+            "『江戸売り』帰りの亭主の呼び声を真似る"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-EDOURI"
+          ]
+        }
+      ],
+      "themes": [
+        "ムジナ",
+        "化かし",
+        "漁師の習わし",
+        "江戸売り"
+      ],
+      "story_type": [
+        "怪談",
+        "動物怪異譚",
+        "漁村伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-sanko-anii",
+          "relationship": "motif_echo",
+          "note": "呼び声『サンコえー』は、別記録『サンコ兄い』の人名と同じ響きを持つが、同一人物・同一話とは断定しない。"
+        },
+        {
+          "record_id": "chiba-urayasu-shichiro-no-yama-mujina",
+          "relationship": "same_tradition_cluster",
+          "note": "同じ『現代民話考11 狸・むじな』に収録される浦安のムジナ怪異譚群。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-JFOLKLORE-EDOURI",
+          "title": "江戸売り帰りの声をまねるムジナ（日本伝承マップ：現代民話考11〈狸・むじな〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考11 狸・むじな』(1995)",
+          "author": null,
+          "publication_date": "1995",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_472_ep_124.html",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": false,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考11 狸・むじな』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。呼び声『サンコえー』と『サンコ兄い』の人名の類似は指摘のみとし、同一性の断定は行っていない。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "新規発見。千葉県立図書館の浦安市民話索引には本題そのものは未確認だが、日本伝承マップ経由で『現代民話考11』所収の引用本文を確認した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-fushigi-na-tanjo",
+      "status": "draft",
+      "title": "不思議な誕生",
+      "title_normalized": "不思議な誕生",
+      "title_origin": "book_table_of_contents",
+      "summary": {
+        "text": "二度の難産を経験した女性について、祖母が巣鴨の地蔵に願をかけ、三度目の出産が無事だったという浦安の世間話。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-LIB-MINWA",
+          "SRC-URAYASU-SEKENBANASHI",
+          "SRC-URAYASU-REVIEW"
+        ]
+      },
+      "story_summary": "嫁が二度の難産で胎児の頭を崩して取り出すほどの出産を経験したため、婆さまが巣鴨のお地蔵さまに願をかけ、護符を授かって飲ませた。三度目は無事に生まれ、その護符が赤ん坊に付いていたという。",
+      "story_content": "『浦安の世間話―前田治郎助の語り』に収録される話。書評で紹介された内容では、嫁が二度の難産を経験し、胎児の頭を崩して引っ張り出すほどだったため、婆さまが巣鴨のお地蔵さまに願をかけて護符を授かり、それを飲ませた。三度目の出産は無事で、護符が赤ん坊にぴらぴらとくっついていたという。千葉県立図書館の索引では浦安市堀江と首きり地蔵が関連事項として示されている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "堀江"
+      },
+      "locations": [
+        {
+          "name": "首きり地蔵",
+          "location_type": "related_tradition_site",
+          "description": "千葉県立図書館の浦安市民話索引で本話の根拠として挙げられている地蔵。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "unknown",
+          "source_ids": [
+            "SRC-URAYASU-LIB-MINWA"
+          ]
+        },
+        {
+          "name": "巣鴨の地蔵",
+          "location_type": "pilgrimage_site",
+          "description": "難産を避ける願掛けの対象として語られる地蔵。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "unknown",
+          "source_ids": [
+            "SRC-URAYASU-REVIEW"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "嫁",
+          "role": "出産する女性",
+          "description": "二度の難産を経験し、三度目の出産で無事に子を産んだとされる。",
+          "source_ids": [
+            "SRC-URAYASU-REVIEW"
+          ]
+        },
+        {
+          "name": "婆さま",
+          "role": "祈願する祖母",
+          "description": "巣鴨のお地蔵さまに願をかけ、護符を授かったとされる。",
+          "source_ids": [
+            "SRC-URAYASU-REVIEW"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "地蔵菩薩",
+          "type": "仏・信仰対象",
+          "description": "難産からの救いを願われる地蔵として登場する。",
+          "source_ids": [
+            "SRC-URAYASU-REVIEW"
+          ]
+        }
+      ],
+      "themes": [
+        "出産",
+        "難産",
+        "地蔵信仰",
+        "護符",
+        "願掛け"
+      ],
+      "story_type": [
+        "怪異伝承",
+        "信仰伝承",
+        "誕生譚"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-LIB-MINWA",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "不思議な誕生",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-SEKENBANASHI",
+          "title": "浦安の世間話―前田治郎助の語り",
+          "publisher": "青弓社",
+          "publication_date": "1992-07",
+          "source_type": "book",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002197466",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "1 ムラ話・不思議な体験／不思議な誕生",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-REVIEW",
+          "title": "『浦安の世間話―前田治郎助の語り』書評",
+          "publisher": "ALL REVIEWS",
+          "publication_date": "2017-12-18",
+          "source_type": "book_review",
+          "url": "https://allreviews.jp/review/1819/",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "不思議な誕生",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "2026-10-08再確認。千葉県立図書館の収録情報、国立国会図書館の書誌・目次、森まゆみの書評による具体的な筋を照合した。書評は本文を読んだうえで、二度の難産、巣鴨地蔵への祈願と護符、三度目の無事な出産、護符が赤ん坊に付いていたことを紹介している。本文全体は公開資料で確認できていないため、詳細を補っていない。\n[2026-12-23 公開テキストから移動] story_content: 本文全体を公開資料で確認できていないため、確認できた筋のみを記録する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-goro-san-kuyo",
+      "status": "draft",
+      "title": "五郎さんの供養",
+      "title_normalized": "五郎さんの供養",
+      "title_origin": "book_table_of_contents",
+      "summary": {
+        "text": "浦安の世間話として、海で遭難して遺体が上がらなかった五郎さんの霊が巫女の口を借りて現れ、供養を求めたと伝える話。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-LIB-MINWA",
+          "SRC-URAYASU-SEKENBANASHI",
+          "SRC-URAYASU-REVIEW"
+        ]
+      },
+      "story_summary": "海で遭難して死骸が上がらなかった大根屋の五郎さんが、イチッコ（巫女）の口を借りて現れ、自分の死について語り、供養を求めたという。",
+      "story_content": "『浦安の世間話―前田治郎助の語り』に収録される話。書評で紹介された内容では、海で遭難して死骸が上がらなかった大根屋（屋号）の五郎さんが、イチッコ（巫女）の口を借りて現れる。五郎さんは自分の死について語り、供養を求める話として紹介されている。本文全体を公開資料で確認できていないため、死の日付など書評で確認できない細部は補っていない。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [
+        {
+          "name": "五郎さん",
+          "type": "死者",
+          "description": "海で遭難して遺体が上がらず、巫女の口を借りて現れたと伝えられる人物。",
+          "source_ids": [
+            "SRC-URAYASU-REVIEW"
+          ]
+        },
+        {
+          "name": "イチッコ（巫女）",
+          "type": "巫女",
+          "description": "五郎さんの言葉を伝える媒介者。",
+          "source_ids": [
+            "SRC-URAYASU-REVIEW"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "五郎さんの霊",
+          "type": "霊・死者",
+          "description": "巫女の口を借りて現れ、供養を求める死者として語られる。",
+          "source_ids": [
+            "SRC-URAYASU-SEKENBANASHI",
+            "SRC-URAYASU-REVIEW"
+          ]
+        }
+      ],
+      "themes": [
+        "死者",
+        "供養",
+        "海難",
+        "巫女",
+        "死者の語り"
+      ],
+      "story_type": [
+        "死者伝承",
+        "供養伝承",
+        "怪異伝承",
+        "世間話"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-LIB-MINWA",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "五郎さんの供養",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-SEKENBANASHI",
+          "title": "浦安の世間話―前田治郎助の語り",
+          "publisher": "青弓社",
+          "publication_date": "1992-07",
+          "source_type": "book",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002197466",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "1 ムラ話・不思議な体験／五郎さん供養",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-REVIEW",
+          "title": "『浦安の世間話―前田治郎助の語り』書評",
+          "publisher": "ALL REVIEWS",
+          "publication_date": "2018頃",
+          "source_type": "book_review",
+          "url": "https://allreviews.jp/review/1819/",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "海難で亡くなった五郎さんとイチッコ",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館の収録情報、国立国会図書館の書誌・目次、書評による具体的な筋を照合した。本文全体は公開範囲で確認できていないため、確認できた内容だけを登録した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-hebi-no-ongaeshi",
+      "status": "draft",
+      "title": "蛇の恩返し",
+      "title_normalized": "蛇の恩返し",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "百間の入沖で投網をしていた船のとだてに蛇がとぐろを巻いて居座り、しばらくそこにいた後に陸へ帰っていくと、その船は大漁となり、弁天様の恩返しだろうと言われたという伝承。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-HEBI-NO-ONGAESHI"
+        ]
+      },
+      "story_summary": "浦安・百間の入沖で投網をしていた船に、上総の方から蛇が泳いできて船のとだてにとぐろを巻いて居座った。追い払おうとしても何度も戻ってくるため、漁師はそのままにしておき、陸に近づくと蛇は自分で降りていった。その後、船は大漁となり、あれは弁天様の恩返しだったのだろうと語られている。",
+      "story_content": "百間の入の沖で投網をしていたところ、上総の方から一匹の蛇が泳いで渡ってきた。浦安の漁師は、蛇や猿を口にすることは絶対にしない。それをすれば必ず漁がなくなり、時には遭難することもあるとされ、蛇は『ながもん』、猿は『えて』と呼び名を変えて呼ぶほど忌むべき存在だった。\n\n芝えびぶちで波が立っているあたりに、一尺五寸ほどの蛇が姿を現し、船の『とだて』の側へ入り込んで、そこにとぐろを巻いた。漁師は船を洗うたわしの柄で遠くへ放ったが、しばらくするとまた同じところへ戻ってくる。二、三度それを繰り返した後はそのままにしておいたところ、蛇は何時間もの間、おとなしくそこに留まっていた。\n\nやがて船が陸へ近づき、百間の入の近くまで来ると、蛇は自分から陸へ降りていった。その後、この船は大漁に恵まれた。漁師たちは、あれは弁天様が姿を変えて恩返しをしてくれたのだろうと語り伝えている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "百間の入",
+        "source_description": "千葉県立図書館の浦安市民話索引では『浦安の世間話』収録として掲載されている。"
+      },
+      "locations": [
+        {
+          "name": "百間の入",
+          "location_type": "sea_area",
+          "description": "蛇が船に居座り、やがて大漁をもたらしたとされる漁場。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-HEBI-NO-ONGAESHI"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "投網の漁師",
+          "role": "船に居座った蛇を見守り、大漁を得た人物",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-HEBI-NO-ONGAESHI"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "蛇（弁天様の化身）",
+          "type": "animal",
+          "attributes": [
+            "船にとぐろを巻いて居座る",
+            "大漁をもたらす",
+            "弁天様の化身とされる"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-HEBI-NO-ONGAESHI"
+          ]
+        }
+      ],
+      "themes": [
+        "蛇",
+        "弁財天",
+        "大漁",
+        "恩返し",
+        "漁師の禁忌"
+      ],
+      "story_type": [
+        "動物報恩譚",
+        "漁村伝承",
+        "信仰伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-hebi-no-awatori",
+          "relationship": "related_tradition_group",
+          "note": "同じ百間の入を舞台とする別の蛇怪異譚。本文照合前のため同一話とはしない。"
+        },
+        {
+          "record_id": "chiba-urayasu-hakushebi-no-ongaeshi",
+          "relationship": "title_distinction",
+          "note": "『白蛇の恩返し』（1984年版・当代島）とは別タイトルの伝承として区別する。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-ONGAESHI",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "蛇の恩返し",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-HEBI-NO-ONGAESHI",
+          "title": "船にとぐろを巻いた蛇と大漁（日本伝承マップ：現代民話考9〈木霊・蛇〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考9 木霊・蛇』、話者：前田治郎助、採録：米屋陽一",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_482_ep_544.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考9 木霊・蛇』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存のindex-only record（data/folktales/chiba/urayasu/2026-08-batch-001-water-snake-disaster.json内）のrecord_idを維持し、本ファイルへ正本として格上げした。『白蛇の恩返し』とは別タイトルのため統合していない。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館索引で『浦安の世間話』への収録を確認していたが本文未確認だった。2026-10-08、日本伝承マップ経由で『現代民話考9（木霊・蛇）』所収の引用本文を確認し、本文確認済みへ格上げした。本文の話者・採録者は『浦安の世間話』と同一だが、収録書誌自体は別のため、両書で完全に同一の本文かは未照合。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-jizodo",
+      "status": "draft",
+      "title": "地蔵堂",
+      "title_normalized": "地蔵堂",
+      "title_origin": "local_signboard_name",
+      "summary": {
+        "text": "大水で境川から流されてきた地蔵を人々が拾い上げ、境橋の猫実側に祀っていたところ、堀江の大火で橋が焼失し、橋の再建にあわせて現在の花蔵院地蔵堂へ移されたと伝える話。地蔵は猫実地区への延焼を防いだとして大切にされてきた。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-KEZOIN-JIZODO-SIGN",
+          "SRC-URAYASU-NANKATU-JIZODO",
+          "SRC-URAYASU-SMILE-JIZODO"
+        ]
+      },
+      "story_summary": "大水で境川から流されてきたお地蔵様を人々が拾い上げ、境橋の猫実側のたもとに祀っていた。堀江地区で大火事があり境橋も焼失したため、橋を再建する際に地蔵は現在の場所へ移されたと伝えられている。また、地蔵が猫実地区への延焼を防いでくれたと、昔から大切にされてきたという。",
+      "story_content": "浦安市猫実の花蔵院にある地蔵堂には、境川から流されてきた地蔵にまつわる由来が伝えられている。大水の際に境川から流れてきたお地蔵様を人々が拾い上げ、境橋の猫実側のたもとに祀っていたという。その後、堀江地区で大火事が起こり、境橋も焼失した。橋を再建するにあたり、地蔵は現在の花蔵院の場所へ移されたとされる。さらに、この地蔵が大火による猫実地区への延焼を防いでくれたと考えられ、地域の人々から大切にされてきたという。大水や大火の具体的な発生年は、確認できた資料では特定されていない。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "猫実",
+        "source_description": "花蔵院地蔵堂脇の現地案内板の内容が複数の独立した現地記録で確認できる。"
+      },
+      "locations": [
+        {
+          "name": "海照山花蔵院地蔵堂",
+          "location_type": "tradition_site",
+          "description": "境川から流されてきた地蔵が移されたと伝えられる現在の地蔵堂。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "address",
+          "source_ids": [
+            "SRC-URAYASU-KEZOIN-JIZODO-SIGN",
+            "SRC-URAYASU-NANKATU-JIZODO",
+            "SRC-URAYASU-SMILE-JIZODO"
+          ]
+        },
+        {
+          "name": "境橋・猫実側のたもと",
+          "location_type": "former_tradition_site",
+          "description": "流されてきた地蔵が当初祀られていたと伝えられる場所。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-URAYASU-KEZOIN-JIZODO-SIGN",
+            "SRC-URAYASU-NANKATU-JIZODO"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "地蔵菩薩",
+          "type": "神仏・信仰対象",
+          "description": "境川から流されてきたと伝えられ、火災から猫実地区を守ったとして信仰された地蔵。",
+          "source_ids": [
+            "SRC-URAYASU-KEZOIN-JIZODO-SIGN"
+          ]
+        }
+      ],
+      "themes": [
+        "地蔵信仰",
+        "災害伝承",
+        "洪水",
+        "火災",
+        "地域の守り神",
+        "境川",
+        "猫実"
+      ],
+      "story_type": [
+        "信仰伝承",
+        "災害伝承",
+        "寺社伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-KEZOIN-JIZODO-SIGN",
+          "title": "花蔵院地蔵堂脇案内板",
+          "publisher": "海照山花蔵院",
+          "publication_date": "昭和44年9月奉納の案内板",
+          "source_type": "onsite_signboard",
+          "url": "https://www.travel.smileandhappiness.net/kezoin-urayasu.html",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "海照山花蔵院地蔵堂・地蔵堂 由縁",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-NANKATU-JIZODO",
+          "title": "浦安・花蔵院 地蔵堂の由縁紹介",
+          "publisher": "南葛飾散歩",
+          "publication_date": "2021-08-08",
+          "source_type": "local_research_blog",
+          "url": "https://nankatu.hatenablog.com/entry/2021/08/08/111845",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "地蔵堂の由縁",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-SMILE-JIZODO",
+          "title": "浦安散策・花蔵院地蔵堂",
+          "publisher": "Travel Smile & Happiness",
+          "publication_date": "web",
+          "source_type": "local_research_blog",
+          "url": "https://www.travel.smileandhappiness.net/kezoin-urayasu.html",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "地蔵堂 由縁",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "タイトルは現地案内板に従い『地蔵堂』とした。案内板の内容は複数の独立した現地記録で一致している。大水と堀江の大火の発生年は確認できなかったため記載していない。火災から猫実地区を守ったという部分は地域の伝承・信仰として記録する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "urayasu-kaikouin-zaa-zaa",
+      "status": "draft",
+      "title": "回向院のザアー、ザアー",
+      "title_normalized": "回向院のザアー、ザアー",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "盆の期間中、浦安の海の中から大勢の人のざわめきと念仏を唱えるような声が聞こえ、海で亡くなった人々の霊が浮かばれず彷徨う姿だと語られる怪異譚。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-ZAAZAA"
+        ]
+      },
+      "story_summary": "浦安では、盆の期間中に海の中から人間の声がガヤガヤと大勢ざわめき、念仏を唱えるような恨めしげな声が響くという。地元の老人によれば、これは海で亡くなった人々の霊が浮かばれず彷徨う姿とされ、盆の十六日には肝の小さい者は浜へ近づけないほどだったと伝えられている。",
+      "story_content": "浦安では、盆の期間中、海の中から人間の声がガヤガヤと大勢ざわめくのが聞こえ、念仏を唱えるような恨めしげな声が響くという。地元の老人によれば、これは海で亡くなった人々の霊が浮かばれず彷徨う姿とされ、盆の十六日には、肝の小さい者は浜へ近づけないほどの恐ろしさだったという。\n\nむかしは正月と盆の四日間だけは、どんなに生活が苦しくても仕事を休んで過ごしたと語り伝えられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "当代島・堀江・猫実",
+        "source_description": "千葉県立図書館の浦安市民話索引では当代島・堀江・猫実を関連地として掲載している。"
+      },
+      "locations": [
+        {
+          "name": "浦安の海",
+          "location_type": "sea_area",
+          "description": "盆の十六日に亡者の声が響くとされる海域。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-ZAAZAA"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "海で亡くなった人々の霊",
+          "type": "ghost",
+          "attributes": [
+            "盆の十六日に海からざわめきと念仏の声を響かせる"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-ZAAZAA"
+          ]
+        }
+      ],
+      "themes": [
+        "海の怪異",
+        "盆",
+        "亡霊",
+        "念仏"
+      ],
+      "story_type": [
+        "怪談",
+        "海の怪異",
+        "盆行事伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-umi-bozu",
+          "relationship": "related_tradition_group",
+          "note": "同じ盆の海の怪異伝承群。別の目撃談として区別する。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-ZAAZAA",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-08-26",
+          "relevant_section": "回向院のザアー、ザアー",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-ZAAZAA",
+          "title": "盆の十六日に海から聞こえる念仏の声（日本伝承マップ：現代民話考〈偽汽車〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考 偽汽車』（ちくま文庫・2003年）、話者：前田治郎助、採録：米屋陽一",
+          "author": null,
+          "publication_date": "2003",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_116_ep_082.html",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考 偽汽車』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存のindex-only stub（data/folktales/chiba/urayasu/2026-08-batch-006-unclassified-kaidan-faith-place.json内）のrecord_idを維持し、本ファイルへ正本として格上げした。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "『浦安の世間話』の目次題名として索引確認していたが本文未確認だった。2026-10-09、日本伝承マップ経由で『現代民話考 偽汽車』所収の引用本文を確認し、本文確認済みへ格上げした。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-kame-nori-yakushi-nyorai",
+      "status": "draft",
+      "title": "亀乗薬師如来",
+      "title_normalized": "亀乗薬師如来",
+      "title_origin": "local_tradition_name",
+      "summary": {
+        "text": "元亀年間ごろ、堀江村の与八郎の母が砂浜で拾った薬師如来像が、疫病に苦しむ一家を救い、後に東学寺へ奉納されたと伝える寺院縁起。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-TOGAKUJI-SIGN",
+          "SRC-URAYASU-TOGAKUJI-HISTORY"
+        ]
+      },
+      "story_summary": "元亀年間ごろの堀江村で、与八郎の母が砂浜で人形のようなものを拾い、玩具箱に入れていた。村に疫病が流行し家族が病に倒れたため与八郎が薬師如来に祈願すると、住職から自宅に薬師如来があると告げられた。帰宅して探すと玩具箱の中に亀に乗った薬師如来像があり、これを祀ると家族の病が快復した。後に像は東学寺へ奉納されたという。",
+      "story_content": "浦安市堀江の東学寺に伝わる縁起。元亀年間（一五七〇～一五七三）ごろ、与八郎の母が砂浜で拾った人形のようなものを玩具箱に入れていた。その後、村に疫病が流行し、与八郎を除く家族や使用人が病に倒れた。与八郎が木下川の薬師如来へ祈願すると、住職から自宅に薬師如来があると告げられた。帰宅して探すと玩具箱の中から亀の上に乗った薬師如来像が見つかった。これを仏壇に安置して供養したところ家族が快復し、後に与八郎が東学寺へ奉納したと伝えられる。像は非公開。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "堀江",
+        "source_description": "浦安市教育委員会の現地案内板と複数資料で確認。"
+      },
+      "locations": [
+        {
+          "name": "東学寺",
+          "location_type": "tradition_site",
+          "description": "亀乗薬師如来を本尊として祀る寺院。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "address",
+          "source_ids": [
+            "SRC-URAYASU-TOGAKUJI-SIGN"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "与八郎",
+          "role": "伝承上の人物",
+          "description": "薬師如来を祀り、後に像を東学寺へ奉納した人物。",
+          "source_ids": [
+            "SRC-URAYASU-TOGAKUJI-SIGN"
+          ]
+        },
+        {
+          "name": "与八郎の母",
+          "role": "伝承上の人物",
+          "description": "砂浜で薬師如来像を拾った人物。",
+          "source_ids": [
+            "SRC-URAYASU-TOGAKUJI-SIGN"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "亀乗薬師如来",
+          "type": "神仏・信仰対象",
+          "description": "亀の上に乗った薬師如来像。疫病平癒の霊験が伝えられる。",
+          "source_ids": [
+            "SRC-URAYASU-TOGAKUJI-SIGN"
+          ]
+        }
+      ],
+      "themes": [
+        "薬師信仰",
+        "疫病平癒",
+        "霊験",
+        "寺院縁起",
+        "堀江"
+      ],
+      "story_type": [
+        "寺社縁起",
+        "霊験譚",
+        "信仰伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-TOGAKUJI-SIGN",
+          "title": "東学寺本堂脇案内板・亀乗薬師如来縁起",
+          "publisher": "浦安市教育委員会",
+          "publication_date": "平成20年2月案内板",
+          "source_type": "onsite_signboard",
+          "url": "https://www.travel.smileandhappiness.net/togakuji-urayasu.html",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "亀乗薬師如来",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-TOGAKUJI-HISTORY",
+          "title": "東学寺｜浦安市堀江にある真言宗豊山派寺院",
+          "publisher": "寺院縁起・歴史資料紹介",
+          "publication_date": "web",
+          "source_type": "local_history_reference",
+          "url": "https://tesshow.jp/chiba/urayas/temple_horie_togak.html",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "東学寺の縁起・亀乗薬師如来",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "浦安市教育委員会の現地案内板の内容と複数資料が一致するため登録。疫病平癒の効験は伝承上の内容として記録。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-katami-no-tsue",
+      "status": "draft",
+      "title": "形見の杖を返せと夢に出た祖父",
+      "title_normalized": "形見の杖を返せと夢に出た祖父",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "孫が買ってきた杖を愛用していた爺さんの死後、形見として一人暮らしの婆さんに譲られた杖を、面識のないその爺さんが婆さんの夢に出て返してほしいと頼み、婆さんは驚いて杖を墓場に立てたという伝承。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-KATAMI"
+        ]
+      },
+      "story_summary": "長男の一治がまだ小学生の頃、高尾山への遠足で爺さんに杖を買ってきた。爺さんはその杖を肌身離さず持ち歩いていたが、八十で亡くなった後、兄の娘が新井の方で隣人の一人暮らしの婆さんに形見としてその杖を持って行った。すると二、三日後、面識もないはずの爺さんが婆さんの夢に出て『杖を返してもらいたい』と言い、婆さんは驚いて杖を墓場に立てたという。",
+      "story_content": "長男の一治が、まだ小学校の当時、高尾山へ遠足に行き、『爺につえを買ってきてあげた』と言って杖を買ってきた。語り手の男親はたいそう喜び、孫が買ってきた杖だからと、肌身離さずどこへ行くにも持ち歩いた。\n\nその爺さんが八十で亡くなった後、兄の娘が、新井の方で借りた家の隣に住む一人暮らしの婆さんのために、竹の杖をついて歩いていた様子を見て、爺さんが使っていた杖を持って行ってやった。ところが一日二日して、面識もないはずのその爺さんが婆さんの夢に出て、『悪いけどその杖を返してもらいたい、とられると困るのだ』と言った。婆さんは驚いて杖を返し、杖は墓場に立ててやったという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "新井",
+        "source_description": "『現代民話考4 夢の知らせ・火の玉・ぬけ出した魂』に浦安の体験談として収録。話者：前田治郎助。"
+      },
+      "locations": [
+        {
+          "name": "新井",
+          "location_type": "tradition_site",
+          "description": "杖を譲られた一人暮らしの婆さんが住んでいた地域。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-KATAMI"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "一治",
+          "role": "小学生の頃、高尾山遠足で祖父に杖を買ってきた孫",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-KATAMI"
+          ]
+        },
+        {
+          "name": "一治の祖父",
+          "role": "杖を愛用し、死後に夢に出て杖を取り返した人物",
+          "attributes": [
+            "80歳で死去"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-KATAMI"
+          ]
+        },
+        {
+          "name": "新井の一人暮らしの婆さん",
+          "role": "杖を形見として譲り受け、夢を見て杖を返した人物",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-KATAMI"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "夢の知らせ",
+        "形見",
+        "杖",
+        "死者"
+      ],
+      "story_type": [
+        "体験談",
+        "死者伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-JFOLKLORE-KATAMI",
+          "title": "形見の杖を返せと夢に出た祖父（日本伝承マップ：現代民話考4〈夢の知らせ・火の玉・ぬけ出した魂〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考4 夢の知らせ・火の玉・ぬけ出した魂』、話者：前田治郎助",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_474_ep_173.html",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": false,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考4 夢の知らせ・火の玉・ぬけ出した魂』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "新規発見。千葉県立図書館の浦安市民話索引には本題そのものは未確認だが、日本伝承マップ経由で『現代民話考4』所収の引用本文（話者：前田治郎助、『浦安の世間話』と同一）を確認した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-kawamuko-no-tamashii",
+      "status": "draft",
+      "title": "川向こうを急ぐ老婆の魂",
+      "title_normalized": "川向こうを急ぐ老婆の魂",
+      "title_origin": "generated_for_identification",
+      "summary": {
+        "text": "町にまだ川があった頃、男がいわかけの婆さんが川の向こう岸を杖をついて急ぎ歩くのを見かけたが、ちょうどその時刻に婆さんが亡くなっており、魂が善福寺へ急いでいたのだろうと語り合ったという体験談。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-KAWAMUKO"
+        ]
+      },
+      "story_summary": "浦安でまだ町に川があった頃、話者の父の生家の爺さんが、川を挟んだ向こう岸を、いわかけの婆さんが杖をついて東のほうへ大急ぎで歩いていくのを見かけた。出先でその婆さんがたった今亡くなったと告げられ、二人はそれなら婆さんの魂が抜け出して善福寺へ急いでいたところに出会ったのだろうと話し合ったという。",
+      "story_content": "浦安でのことである。話者の父の生家、あみやの爺さんは、まだ町に川があったころ、川を挟んだ向こう岸を、いわかけの婆さんが杖をついて東のほうへ大急ぎで歩いていくのを見かけた。\n\n爺さんが出先へ行ったところ、そこでちょうどその婆さんが今しがた亡くなったと告げられた。二人は踊り仲間で兄弟のように付き合っていた間柄だった。爺さんは、たった今死んだのだと言われ、それならあの婆さんの魂が抜け出して、急いで善福寺へ向かっていたところに出くわしたのだろうと話し合ったという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安",
+        "source_description": "『浦安の世間話：前田治郎助の語り』第1章「ムラ話・不思議な体験」に連なる死の知らせの体験談として、日本伝承マップで確認。"
+      },
+      "locations": [
+        {
+          "name": "善福寺",
+          "location_type": "temple",
+          "description": "亡くなった老婆の魂が急いで向かっていたとされる寺院。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-KAWAMUKO"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "あみやの爺さん",
+          "role": "川向こうに老婆の魂を見かけた目撃者",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-KAWAMUKO"
+          ]
+        },
+        {
+          "name": "いわかけの婆さん",
+          "role": "亡くなった際、魂が川向こうを急いでいたと語られる人物",
+          "attributes": [
+            "あみやの爺さんと踊り仲間で兄弟のように付き合っていた"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-KAWAMUKO"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "死の知らせ",
+        "魂",
+        "善福寺",
+        "体験談"
+      ],
+      "story_type": [
+        "体験談",
+        "死者伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-JFOLKLORE-KAWAMUKO",
+          "title": "川向こうを急ぐ老婆の魂（日本伝承マップ：現代民話考〈死の知らせ・あの世へ行った話〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考 死の知らせ・あの世へ行った話』、話者：前田治郎助、採録：米屋陽一",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_117_ep_411.html",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": false,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考 死の知らせ・あの世へ行った話』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。千葉県立図書館の浦安市民話索引には対応する独立題名を確認できなかったため、内容を識別する仮タイトルを付した（title_origin: generated_for_identification）。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "浦安市民話索引上の対応題名は未確認だが、同じ話者・採録者（前田治郎助・米屋陽一）による『浦安の世間話』系の死の知らせ体験談群に連なる内容として、日本伝承マップ経由で本文を確認した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-koganehara-shikagari-hata",
+      "status": "draft",
+      "title": "山中家に伝わる小金原鹿狩りの人足の旗",
+      "title_normalized": "山中家に伝わる小金原鹿狩りの人足の旗",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "浦安・当代島の山中家に、江戸期に松戸の小金原で行われた徳川将軍の御鹿狩りの際、当代島村の人足十六人を率いた旗が伝わり、現在は浦安市役所に納められているという伝承。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-SHIKAGARI"
+        ]
+      },
+      "story_summary": "浦安市当代島（現・葛南病院付近）にあった山中家には、徳川将軍の御鹿狩に使われた旗が伝わっていた。語り手の代で十七代目という山中家の先祖が、このあたりの人足を集めて小金原の鹿狩りに出たと伝えられ、旗は現在、浦安の役場に納められている。",
+      "story_content": "葛南病院の前に、木の茂ったわらぶきの農家があった。山中家といい、語り手の代で十七代目、家の周りには堀がめぐっていたという。この家には、徳川将軍の御鹿狩に使った旗が伝わっており、山中のじい様がこのあたりの人足を集めて狩り出しに出たと伝えられている。旗は現在、浦安の役場に納めてある。\n\n御鹿狩は三代にわたって松戸の小金原で行われ、銚子から茨城・栃木、上総まで十六万八千人もの人足が集められたという。「人足十六人当代島村」と記した旗を先頭に立てて獲物を追い、御立場の近くで大筒の合図とともに侍が獲物を射止めたと伝えられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "当代島（葛南病院付近）",
+        "source_description": "市川の伝承民話の会が編んだ『市川の伝承民話 第1集』に収録。"
+      },
+      "locations": [
+        {
+          "name": "山中家（当代島・葛南病院付近）",
+          "location_type": "historical_house",
+          "description": "小金原鹿狩りの人足の旗が伝わった家。十七代続いた農家とされる。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-SHIKAGARI"
+          ]
+        },
+        {
+          "name": "小金原（松戸）",
+          "location_type": "historical_site",
+          "description": "徳川将軍の御鹿狩が三代にわたって行われたとされる場所。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "region",
+          "source_ids": [
+            "SRC-JFOLKLORE-SHIKAGARI"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "山中のじい様",
+          "role": "当代島村の人足十六人を率いて小金原の鹿狩りに出たと伝えられる人物",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-SHIKAGARI"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "御鹿狩",
+        "小金原",
+        "当代島",
+        "山中家",
+        "江戸時代"
+      ],
+      "story_type": [
+        "人物伝承",
+        "歴史伝承",
+        "地域伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-JFOLKLORE-SHIKAGARI",
+          "title": "山中家に伝わる小金原鹿狩りの人足の旗（日本伝承マップ：市川の伝承民話 第1集より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：市川民話の会『市川の伝承民話 第1集』（昭和55年頃刊）",
+          "author": null,
+          "publication_date": "1980年頃",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_456_ep_085.html",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": false,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『市川の伝承民話 第1集』所収のあらすじを直接確認し、HATAKITI.com独自の文章として再構成した。市川民話の会の資料だが、伝承地・旧跡は浦安市当代島のため浦安のrecordとして登録する。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "新規発見。千葉県立図書館の浦安市民話索引には本題そのものは未確認だが、日本伝承マップ経由で『市川の伝承民話 第1集』所収のあらすじを確認した。小金原の御鹿狩自体は江戸時代の記録に残る歴史的行事であり、旗の実在・現所在（浦安市役所）については原本未確認のため、伝承として記録する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-koshin-sama",
+      "status": "draft",
+      "title": "庚申さま",
+      "title_normalized": "庚申さま",
+      "title_origin": "local_tradition_title",
+      "summary": {
+        "text": "猫実村では江戸時代から庚申講が行われ、正徳5年（1715）に庚申塔が建立された。現在も「猫実の庚申様」として地域に信仰が受け継がれている。1985年『浦安の昔ばなし 続』にも「猫実の庚申様」として再録されている。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-LIB-KOSHIN",
+          "SRC-URAYASU-KOSHIN-LOCAL",
+          "SRC-URAYASU-MUKASHIBANASHI-ZOKU-1985"
+        ]
+      },
+      "story_summary": "猫実村の庚申講の信者が正徳5年（1715）1月に庚申塔を建立した。塔には青面金剛菩薩と三猿が刻まれ、大正時代には毎月25日が祭礼日となり、病気の回復などが祈願された。現在も「猫実の庚申様」として地域で大切にされている。",
+      "story_content": "猫実の庚申塔は、正徳5年（1715）1月に猫実村の庚申講によって建立されたとされる。塔の正面には邪鬼を踏みつける青面金剛菩薩と、庚申の「かのえさる」にちなむ見ざる・聞かざる・言わざるの三猿が刻まれている。浦安市教育委員会の説明では、この地域で庚申の夜に夜通し祭礼を行ったという記録は残っていない。一方、大正時代には毎月25日が祭礼日とされ、病気の回復などが祈願され、祭礼日には堂前の道に露店が並び多くの参拝者で賑わったという。現在も塔は「猫実の庚申様」と呼ばれ、地域の信仰対象として受け継がれている。さらに千葉県立図書館の浦安民話索引では、1985年『浦安の昔ばなし 続』に「猫実の庚申様」として再録されていることが確認できる。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "猫実・猫実村"
+      },
+      "locations": [
+        {
+          "name": "猫実の庚申塔",
+          "location_type": "stone_monument",
+          "description": "正徳5年（1715）に猫実村の庚申講によって建立された庚申塔。現在も猫実の庚申様として祀られている。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-URAYASU-LIB-KOSHIN",
+            "SRC-URAYASU-KOSHIN-LOCAL"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "青面金剛菩薩",
+          "type": "仏・信仰対象",
+          "role": "庚申塔に刻まれ、邪鬼を踏みつける姿で表される"
+        },
+        {
+          "name": "三猿",
+          "type": "信仰的図像",
+          "role": "見ざる・聞かざる・言わざるとして庚申塔に刻まれる"
+        }
+      ],
+      "themes": [
+        "庚申信仰",
+        "猫実",
+        "石造物",
+        "地域信仰",
+        "病気平癒",
+        "祭礼"
+      ],
+      "story_type": [
+        "信仰伝承",
+        "地域史",
+        "寺社・石造物伝承"
+      ],
+      "related_records": [
+        "chiba-urayasu-nekozane-benten-sama"
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-LIB-KOSHIN",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "source_type": "public_library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "「庚申さま」および「猫実の庚申様」の収録情報",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-KOSHIN-LOCAL",
+          "title": "浦安・猫実の庚申塔",
+          "publisher": "浦安市教育委員会の案内板を紹介する地域資料",
+          "source_type": "local_history",
+          "url": "https://ameblo.jp/tkyburabura/entry-10648174858.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "正徳5年建立、青面金剛・三猿、祭礼、現在の信仰",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-MUKASHIBANASHI-ZOKU-1985",
+          "title": "浦安の昔ばなし 続",
+          "publisher": "浦安市",
+          "publication_date": "1985",
+          "source_type": "folklore_collection_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "「猫実の庚申様」収録情報",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館の民話索引で『浦安の世間話』第5章「庚申さま」と1985年『浦安の昔ばなし 続』「猫実の庚申様」の双方を確認。浦安市教育委員会の案内板内容を紹介する地域資料で、1715年建立、図像、祭礼、現在の信仰まで具体的に確認した。1985年版本文そのものは未確認のため、その本文内容を既確認資料から推測していない。\n[2026-12-23 公開テキストから移動] story_content: ただし1985年版本文は未確認のため、本文の細部は既確認資料から補完していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-kyusuke-inari-oonyudo",
+      "status": "draft",
+      "title": "きゅうすけ稲荷に出た大入道",
+      "title_normalized": "きゅうすけ稲荷に出た大入道",
+      "title_origin": "generated_for_identification",
+      "summary": {
+        "text": "浦安では、ムジナが姿を変えて人を驚かせると語られ、特にきゅうすけ稲荷のあたりでは、得体の知れない大きな人影がふいに後ろに立つ『大入道』がよく出たと伝えられている。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-OONYUDO"
+        ]
+      },
+      "story_summary": "浦安では、ムジナが自分で姿を変えて人を驚かせるのだと語られており、昔はきゅうすけ稲荷のあたりに、得体の知れない大きな人影がふいに後ろに立つ『大入道』がよく出たと伝えられている。",
+      "story_content": "浦安市では、ムジナが自分で姿を変えて人を驚かせるのだと語られている。昔は大入道がよく出たといい、得体の知れない大きな人影がふいに後ろに立っているように見せかけたという。顔かたちや格好がどうというのではなく、ただぼうっと大きな入道が立ってみせて人を脅かすのがムジナのやり方だといい、きゅうすけ稲荷のあたりでは特にこの大入道がよく出たと伝わっている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "きゅうすけ稲荷周辺",
+        "source_description": "『現代民話考11 狸・むじな』（松谷みよ子・1995年）にきゅうすけ稲荷周辺のムジナ怪異として収録。"
+      },
+      "locations": [
+        {
+          "name": "きゅうすけ稲荷",
+          "location_type": "shrine",
+          "description": "大入道の化け物が特によく出たと伝えられる稲荷社周辺。既存の正式record『久助稲荷』とは別の、ムジナの怪異譚として区別して保持する。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-OONYUDO"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "ムジナ",
+          "type": "animal",
+          "attributes": [
+            "姿を変えて人を驚かせる",
+            "大入道の姿で後ろに立つ"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-OONYUDO"
+          ]
+        }
+      ],
+      "themes": [
+        "ムジナ",
+        "大入道",
+        "化かし",
+        "きゅうすけ稲荷",
+        "久助稲荷"
+      ],
+      "story_type": [
+        "怪異譚",
+        "動物怪異譚",
+        "化かし話"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-kyusuke-inari",
+          "relationship": "same_location_tradition_cluster",
+          "note": "同じ久助稲荷に結び付く伝承群。久助稲荷本体の由来譚とは別の、ムジナの化かし譚として区別する。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-JFOLKLORE-OONYUDO",
+          "title": "きゅうすけ稲荷に立つぼうっとした大入道（日本伝承マップ：現代民話考11〈狸・むじな〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考11 狸・むじな』(1995)、話者：前田治郎助、採録：米屋陽一",
+          "author": null,
+          "publication_date": "1995",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_472_ep_175.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": false,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考11 狸・むじな』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。索引上の正式な題名は未確認のため、内容を識別するための仮タイトルを付した（title_origin: generated_for_identification）。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "既存の正式record『久助稲荷』（chiba-urayasu-kyusuke-inari）は、学誉冏鑑と忠僕・久助の由来譚であり、本recordのムジナによる大入道の化かし話とは別の伝承として区別する。千葉県立図書館の浦安市民話索引には本題そのものは未確認だが、『現代民話考11』で前田治郎助の語りとして確認できた。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-kyusuke-inari",
+      "status": "draft",
+      "title": "久助稲荷",
+      "title_normalized": "久助稲荷",
+      "title_origin": "local_tradition_name",
+      "summary": {
+        "text": "大蓮寺に仕えていた久助が死後に現れ、荒れた稲荷の復興を学誉上人に頼んだと伝える縁起。久助の志を受け、稲荷は久助稲荷と改称された。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-DAIRENJI-OFFICIAL",
+          "SRC-URAYASU-KYUSUKE-HISTORY"
+        ]
+      },
+      "story_summary": "大蓮寺で仕えていた久助が、増上寺の法主となった学誉上人の前に現れ、大蓮寺の稲荷が荒れ果てているので復興してほしいと頼んだ。学誉上人が復興の手配をしたところ、久助はすでに二十数年前に亡くなっていたことが判明した。上人は稲荷の身代わりとして現れた久助の志に感動し、稲荷を久助稲荷と名付けたと伝えられる。",
+      "story_content": "浦安市堀江の大蓮寺境内に伝わる久助稲荷の縁起では、久助はかつて大蓮寺に仕えていた忠僕だった。後に学誉上人が増上寺の法主となったころ、その庭先に久助が現れ、大蓮寺の稲荷が荒れ果てているので復興してほしいと頼んだという。学誉上人が京都伏見稲荷から正一位の神位を受け、建設費を添えて大蓮寺へ送ったところ、久助はすでに二十数年前に亡くなっていたことが分かった。上人は、稲荷の身代わりとなって現れた久助の志に深く感動し、その名を取って稲荷を久助稲荷と名付けたと伝えられる。享保十三年（一七二八）に社殿を新築したとも伝えられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "堀江",
+        "source_description": "大蓮寺公式資料、浄土宗資料、浦安市教育委員会掲示の内容を複数資料で確認。"
+      },
+      "locations": [
+        {
+          "name": "久助稲荷",
+          "location_type": "tradition_site",
+          "description": "大蓮寺境内にある稲荷社。久助の伝承を由来として名付けられたとされる。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "address",
+          "source_ids": [
+            "SRC-URAYASU-DAIRENJI-OFFICIAL",
+            "SRC-URAYASU-KYUSUKE-HISTORY"
+          ]
+        },
+        {
+          "name": "大蓮寺",
+          "location_type": "temple",
+          "description": "久助稲荷を境内に祀る寺院。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "address",
+          "source_ids": [
+            "SRC-URAYASU-DAIRENJI-OFFICIAL"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "久助",
+          "role": "伝承上の人物",
+          "description": "大蓮寺に仕え、死後に稲荷の復興を願って現れたと伝えられる人物。",
+          "source_ids": [
+            "SRC-URAYASU-DAIRENJI-OFFICIAL"
+          ]
+        },
+        {
+          "name": "学誉冏鑑上人",
+          "role": "僧侶",
+          "description": "後に増上寺第39世法主となり、久助の志を受けて稲荷を復興したと伝えられる。",
+          "source_ids": [
+            "SRC-URAYASU-DAIRENJI-OFFICIAL"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "稲荷神",
+          "type": "神仏・信仰対象",
+          "description": "久助の伝承と結び付いて祀られる稲荷神。",
+          "source_ids": [
+            "SRC-URAYASU-DAIRENJI-OFFICIAL"
+          ]
+        }
+      ],
+      "themes": [
+        "稲荷信仰",
+        "死者の出現",
+        "寺社縁起",
+        "奉仕",
+        "志",
+        "堀江"
+      ],
+      "story_type": [
+        "寺社縁起",
+        "信仰伝承",
+        "不思議な体験"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-DAIRENJI-OFFICIAL",
+          "title": "大蓮寺について・久助稲荷",
+          "publisher": "光縁山勢至院 大蓮寺",
+          "publication_date": "web",
+          "source_type": "official_temple_site",
+          "url": "https://dairenji.jp/about/",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "久助稲荷",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-KYUSUKE-HISTORY",
+          "title": "大蓮寺｜浦安市堀江にある浄土宗寺院",
+          "publisher": "寺院縁起・歴史資料紹介",
+          "publication_date": "web",
+          "source_type": "local_history_reference",
+          "url": "https://tesshow.jp/chiba/urayas/temple_horie_dairen.html",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "境内久助稲荷について",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "大蓮寺公式資料と複数の歴史資料で久助の出現、稲荷復興、久助稲荷への改称という縁起が確認できるため登録。死後に現れたという部分は伝承として記録。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-meraboshi",
+      "status": "draft",
+      "title": "メラボシ",
+      "title_normalized": "メラボシ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "浦安の漁師の語りとして記録された星の伝承。海面からいくらも昇らない低い位置に見える『ロクブノホシ（六部の星）』と呼ばれる星があり、房州のメラボシなどと結び付けられてきた。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-URAYASU-MERABOSHI",
+          "SRC-NOJIRI-NIHON-NO-HOSHI"
+        ]
+      },
+      "story_summary": "野尻抱影『日本の星』の紹介記事に引用された記録では、野尻のもとを訪れた浦安の魚売りが、浦安には『ロクブノホシ』という星があり、『海よりいくらも昇らない』と語っている。この星は房州の布良星・カノープスに関する伝承と比較され、浦安側では『六部の星』という呼称として記録された。『メラボシ』自体は千葉県立図書館の浦安民話索引で『浦安の世間話』の収録題として確認される。",
+      "story_content": "浦安の星の伝承として、海面からいくらも昇らないところに見える星を『ロクブノホシ（六部の星）』と呼ぶという漁師の語りが記録されている。野尻抱影はこの話を房州の『メラボシ』と比較し、カノープスとの関係を検討している。房州では、漁師の霊や入定した僧が星になり、荒天の前に現れるという別系統の伝承も記録されているが、浦安の『ロクブノホシ』と房州の伝承を同一内容とは断定しない。本記録では、浦安における星の呼称と海上から低く見える星という伝承部分を中心に保持する。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安・江戸前の海",
+        "source_description": "千葉県立図書館の浦安民話索引および野尻抱影『日本の星』に関する二次資料で確認。"
+      },
+      "locations": [
+        {
+          "name": "浦安の海",
+          "location_type": "sea_area",
+          "description": "海面から低く見える星について漁師が語った伝承の舞台。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-NOJIRI-NIHON-NO-HOSHI"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "ロクブノホシ（六部の星）",
+          "type": "星・天体伝承",
+          "role": "浦安の漁師が呼んだ海上近くに見える星",
+          "description": "野尻抱影の記録に浦安の魚売りの語りとして登場する。"
+        }
+      ],
+      "themes": [
+        "星の伝承",
+        "漁師",
+        "海",
+        "天候",
+        "死者・霊の星化"
+      ],
+      "story_type": [
+        "星辰伝承",
+        "漁村伝承",
+        "天候伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-MERABOSHI",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "メラボシ／『浦安の世間話』1992／浦安",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-NOJIRI-NIHON-NO-HOSHI",
+          "title": "野尻抱影『日本の星 ― 星の方言集』に関する紹介・引用",
+          "publisher": "ひとでなしの猫",
+          "source_type": "secondary_source_quoting_book",
+          "url": "https://leonocusto.blog66.fc2.com/blog-entry-3378.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "浦安の魚売りが語った『ロクブノホシ』と房州メラボシに関する記述",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "浦安の『メラボシ』という採録題は県立図書館索引で確認。具体的な浦安側の内容は、野尻抱影『日本の星』を引用する二次資料に掲載された浦安の魚売りの語りから確認した。原著本文そのものは未直接閲覧のためconfidenceはmediumとした。房州のメラボシ伝承を浦安の話へ混同しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-minogame",
+      "status": "draft",
+      "title": "ミノガメ",
+      "title_normalized": "ミノガメ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "浦安の海に伝わる巨大な亀の怪異伝承。船橋湾の深い場所に棲み、天候の変わり目に水面へ浮かび上がるとされ、全身に海藻が生えて蓑のように見えることからミノガメと呼ばれたという。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-URAYASU",
+          "SRC-MPCHIBA-MINOGAME"
+        ]
+      },
+      "story_summary": "浦安の世間話に収録された海の怪異譚。ミノガメは船橋湾の深い所に棲み、天候の変わり目に水面へ現れるとされる。全長は四丈（約12メートル）とされ、全身に海藻が生えて蓑のように見えるため、この名で呼ばれたと紹介されている。",
+      "story_content": "浦安の世間話に伝わるミノガメは、船橋湾の深い所に棲む巨大な亀の怪異とされる。天候の変わり目に水面へ浮かび上がり、その全長は四丈（約12メートル）にも及ぶという。全身に海藻が生えており、蓑をまとったように見えることから『ミノガメ』と呼ばれたとされる。ここでは公開資料で確認できた範囲のみを記録し、実在の生物や他地域のミノガメ伝承との同一性は断定しない。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安・船橋湾",
+        "source_description": "『浦安の世間話』の浦安民話索引と、同書を紹介する地域資料で確認。"
+      },
+      "locations": [
+        {
+          "name": "船橋湾",
+          "location_type": "sea_area",
+          "description": "ミノガメが棲む深い海域として伝えられる場所。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-CHIBA-LIB-URAYASU",
+            "SRC-MPCHIBA-MINOGAME"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "ミノガメ",
+          "type": "海の怪異・巨大な亀",
+          "role": "伝承の中心となる存在"
+        }
+      ],
+      "themes": [
+        "海の怪異",
+        "巨大生物",
+        "漁村伝承",
+        "天候の変化",
+        "船橋湾"
+      ],
+      "story_type": [
+        "怪異譚",
+        "海の伝承",
+        "動物伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "ミノガメ／浦安の世間話／浦安／船橋",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-MPCHIBA-MINOGAME",
+          "title": "千葉妖怪伝説「その十九 船橋港の妖怪パラダイス」",
+          "publisher": "千葉の過去ぷれ",
+          "source_type": "local_article",
+          "url": "https://www.mpchiba.com/articles/398.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "浦安の世間話をもとにしたミノガメの紹介",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "『浦安の世間話』の書誌・目次上の存在と、同書をもとにした地域記事で具体的な伝承内容を確認した。原典本文全体は未取得のため、公開二次資料で確認できた内容に限定して記録。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-mitsumine-kitsunetsuki",
+      "status": "draft",
+      "title": "三峰のお犬様を借りて落とした狐つき",
+      "title_normalized": "三峰のお犬様を借りて落とした狐つき",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "浦安では、人に取り憑いて早死にさせるとされる狐つきを落とすため、行者が埼玉の三峰山まで狼の神『お犬様』の加護を借りに行く風習があったと伝えられる。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-MITSUMINE"
+        ]
+      },
+      "story_summary": "浦安には昔から狐つきという現象が語られていた。人につく狐は腹の中に入り込んで中のものを食べてしまうため、憑かれた人は早死にするとされた。狐つきを落とすため、行者が埼玉の三峰山まで『お犬様』（狼の神）の加護を借りに行く風習があり、狐は狼を恐れて逃げ出すといわれた。",
+      "story_content": "浦安には、昔から狐つきという現象が語られていた。人に取り憑く狐は小さなもので、腹の中に入り込んで中のものを食べてしまうため、憑かれた人は早死にするとされた。\n\n狐つきになった人のために、行者が埼玉の三峰山まで『お犬様』、すなわち狼の神の加護を借りに行くという風習があったという。狐は狼を恐れて逃げ出すためで、お犬様を借りてくると、狐は離れていったと伝わる。また、狐がついている間は、誰も何も言わないのに何でも分かってしまうともいい、昔は狐がつかないよう三峰様のお札を家に貼っていたという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安",
+        "source_description": "『現代民話考10 狼・山犬、猫』に浦安の狐つきをめぐる風習として収録。浦安・猫実の豊受神社境内には三峰神社が祀られている。"
+      },
+      "locations": [
+        {
+          "name": "三峰神社（埼玉県）",
+          "location_type": "shrine",
+          "description": "狐つきを落とすため行者が加護を借りに行ったとされる神社。浦安市猫実の豊受神社境内にも分祀の三峰神社がある。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "region",
+          "source_ids": [
+            "SRC-JFOLKLORE-MITSUMINE"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "お犬様（三峰の狼神）",
+          "type": "deity",
+          "attributes": [
+            "狐を追い払う加護を持つ"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-MITSUMINE"
+          ]
+        },
+        {
+          "name": "狐（狐つき）",
+          "type": "animal",
+          "attributes": [
+            "人の腹に入り込み取り憑く",
+            "憑かれた人を早死にさせるとされる",
+            "お犬様の加護を恐れて逃げ出す"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-MITSUMINE"
+          ]
+        }
+      ],
+      "themes": [
+        "狐つき",
+        "三峰神社",
+        "お犬様",
+        "憑依信仰",
+        "民間療法"
+      ],
+      "story_type": [
+        "信仰伝承",
+        "民間療法伝承",
+        "動物怪異譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-toyoke-shrine-protective-deities",
+          "relationship": "related_place",
+          "note": "豊受神社境内の三峰神社と信仰的に結びつく。本文照合前のため同一の由来譚とは断定しない。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-JFOLKLORE-MITSUMINE",
+          "title": "三峰のお犬様を借りて落とした狐つき（日本伝承マップ：現代民話考10〈狼・山犬、猫〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考10 狼・山犬、猫』",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_471_ep_268.html",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": false,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考10 狼・山犬、猫』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存の正式record『豊受神社の末社群と生活を守る神々』に登場する三峰神社と信仰的に関連するが、個別の由来譚としては別recordとして保持する。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "新規発見。千葉県立図書館の浦安市民話索引には本題そのものは未確認だが、日本伝承マップ経由で『現代民話考10』所収の引用本文を確認した。三峰山への代参・お札信仰は関東各地に広く見られる習俗であり、浦安固有の独自性については既存資料のみでは判断していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-moon-tanuki",
+      "status": "draft",
+      "title": "月に化けたタヌキ",
+      "title_normalized": "月に化けたタヌキ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "大蓮寺の銀杏の木の上に、本物の月とは別に光のない白い月がもう一つ現れ、『オーレ、エッケ』とはやし立てるとどんどん大きくなって破裂し、その正体はタヌキだったという伝承。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-MOON-TANUKI"
+        ]
+      },
+      "story_summary": "浦安・堀江の大蓮寺で、本物の月が出ているのに、境内の銀杏の木の上にもう一つ光のない白い月が現れた。そこで『オーレ、エッケ（大きい）』とはやし立てると、月はどんどん大きくなり、しまいには破裂してしまった。その正体はタヌキだったという。",
+      "story_content": "浦安で語られた話である。タヌキというのはずいぶん間の抜けたもので、本物の月が出ているのに、大蓮寺の銀杏の木の上にもう一つ月を出すという。その月には光もなく、ただ白いものが大きく浮かんでいるだけだった。\n\nそこで誰かが『オーレ、エッケ（大きい）』とはやし立てると、月はどんどん大きくなり、しまいには破裂してしまった。その正体はタヌキだったのだという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "堀江・大蓮寺",
+        "source_description": "千葉県立図書館の浦安市民話索引では『浦安の昔ばなし』（1984）の堀江・大蓮寺採録として『月に化けたタヌキ』が掲載されている。"
+      },
+      "locations": [
+        {
+          "name": "大蓮寺",
+          "location_type": "temple",
+          "description": "境内の銀杏の木の上にタヌキが化けた白い月が現れたと伝えられる寺院。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-MOON-TANUKI"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "タヌキ",
+          "type": "animal",
+          "attributes": [
+            "銀杏の木の上に偽の月を出す",
+            "はやし立てられると大きくなって破裂する"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-MOON-TANUKI"
+          ]
+        }
+      ],
+      "themes": [
+        "タヌキ",
+        "月",
+        "大蓮寺",
+        "化かし"
+      ],
+      "story_type": [
+        "動物怪異譚",
+        "化かし話"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-moon-mujina",
+          "relationship": "title_distinction",
+          "note": "『月に化けた狢』（1992年版）とは別タイトルとして区別する。"
+        },
+        {
+          "record_id": "chiba-urayasu-moon-mujina-1984",
+          "relationship": "title_distinction",
+          "note": "『月に化けたムジナ』（1984年版・猫実）とは地域（堀江・大蓮寺 vs 猫実）が異なるため別タイトルとして区別する。"
+        },
+        {
+          "record_id": "chiba-ichikawa-otsukisama-ga-bee",
+          "relationship": "related_tradition_group",
+          "note": "行徳の『お月様がべーえ』と同じ化けの月モチーフだが、同一話とは断定しない。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-MOONTANUKI",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "月に化けたタヌキ",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-MOON-TANUKI",
+          "title": "大蓮寺の銀杏に出た白い月（日本伝承マップ：現代民話考11〈狸・むじな〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考11 狸・むじな』(1995)",
+          "author": null,
+          "publication_date": "1995",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_472_ep_214.html",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考11 狸・むじな』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存のindex-only候補（urayasu-1984-1985-mukashibanashi.jsonハブ内、record_id: chiba-urayasu-moon-tanuki、堀江・大蓮寺）と地域が一致するため、同record_idで正式record化した。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "既存ハブで『月に化けたタヌキ』（1984年・堀江・大蓮寺）として索引確認済みだったが本文未確認だった。2026-10-09、日本伝承マップ経由で『現代民話考11』所収の引用本文を確認し、地域（大蓮寺）の一致から同record_idで本文確認済みへ格上げした。『月に化けた狢』（1992・浦安市）『月に化けたムジナ』（1984・猫実）とは地域・資料が異なるため統合していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "urayasu-neko-no-odori",
+      "status": "draft",
+      "title": "猫の踊り",
+      "title_normalized": "猫の踊り",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "おかつばあさんの家で手拭いが毎日なくなるので確かめると、裏の竹やぶで十二、三匹の猫が手拭いを頭にのせて踊っていた。猫に口止めされたが話してしまったため殺され、猫がばあさんになりすまして暮らしていたという化け猫譚。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-NEKO-ODORI"
+        ]
+      },
+      "story_summary": "おかつばあさんの家では毎日手拭いがなくなっていた。確かめると、猫が手拭いをとって裏の竹やぶへ行き、十二、三匹の猫がみな頭に手拭いをのせて『猫じゃ、猫じゃ』と踊っていた。ばあさんは猫から口止めされたが、あまりに怖くて話してしまう。すると猫はばあさんを殺し、なりすまして暮らしていたが、様子がおかしいので縁の下を見ると本物のばあさんの死骸があったという。",
+      "story_content": "おかつばあさんの家では、毎日手拭いがなくなるということが続いていた。不思議に思って見ていると、猫が手拭いをとって裏の竹やぶへ持っていくのが分かった。竹やぶをのぞいてみると、十二、三匹もの猫が集まり、みな頭に手拭いをのせて『猫じゃ、猫じゃ』と踊っていたのだという。\n\nばあさんはその猫から『じいさんに言うな』と口止めされた。しかし、あまりの恐ろしさに、ばあさんはついその出来事を話してしまう。すると猫は『ばばあ言ったな』と言って、ばあさんを殺してしまった。そして、猫はばあさんになりすまして、そのまま家で暮らし続けたという。\n\nやがて様子がおかしいことに気づいた家族が縁の下を見てみると、そこには本物のばあさんの死骸があったという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安",
+        "source_description": "千葉県立図書館の浦安市民話索引では複数資料に『猫の踊り』の収録が確認できる。"
+      },
+      "locations": [
+        {
+          "name": "裏の竹やぶ",
+          "location_type": "tradition_site",
+          "description": "猫たちが手拭いをかぶって踊っていたとされる場所。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-NEKO-ODORI"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "おかつばあさん",
+          "role": "猫に殺され、なりすまされた老女",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-NEKO-ODORI"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "化け猫",
+          "type": "animal",
+          "attributes": [
+            "十二、三匹で手拭いをかぶって踊る",
+            "口止めを破られ人を殺してなりすます"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-NEKO-ODORI"
+          ]
+        }
+      ],
+      "themes": [
+        "化け猫",
+        "猫じゃ踊り",
+        "竹やぶ",
+        "変化"
+      ],
+      "story_type": [
+        "怪談",
+        "動物怪異譚",
+        "化け猫伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-tenugui-neko",
+          "relationship": "same_motif_distinct_title",
+          "note": "『手拭いかぶって踊った猫』とは猫の数（2・3匹／12・13匹）と筋の詳しさが異なるため、現段階では別タイトルの伝承として区別する。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-NEKOODORI",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-08-26",
+          "relevant_section": "猫の踊り",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-NEKO-ODORI",
+          "title": "ばあさんになりすました化け猫（日本伝承マップ：現代民話考10〈狼・山犬、猫〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考10 狼・山犬、猫』",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_471_ep_357.html",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考10 狼・山犬、猫』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存のindex-only stub（data/folktales/chiba/urayasu/2026-08-batch-006-unclassified-kaidan-faith-place.json内）のrecord_idを維持し、本ファイルへ正本として格上げした。『手拭いかぶって踊った猫』とは猫の数・筋の詳しさが異なるため統合していない。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館索引で題名のみ確認していたが本文未確認だった。2026-10-09、日本伝承マップ経由で『現代民話考10』所収の引用本文を確認し、本文確認済みへ格上げした。既存の『手拭いかぶって踊った猫』（chiba-urayasu-tenugui-neko）とは猫の数（2・3匹 vs 12・13匹）が異なり、本記録の方が筋も詳しいため、現段階では別伝承として保持する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-nekozane-benten-sama",
+      "status": "draft",
+      "title": "猫実の弁天様",
+      "title_normalized": "猫実の弁天様",
+      "title_origin": "local_tradition_title",
+      "summary": {
+        "text": "猫実の左右天命弁財天には、地域に災害が起こる前に弁天様が女の姿で現れ、火災を知らせたり大津波を予告したりして人々を救うという伝承が残る。大正6年の高潮災害で堂宇が流失した後、地域の人々が再建した。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-KANKOU-BENTEN",
+          "SRC-URAYASU-BENTEN-BOARD"
+        ]
+      },
+      "story_summary": "明治17年に猫実の川島という人物が建立した左右天命弁財天は「猫実の弁天様」と呼ばれ、災害の前に女の姿で現れて火災や大津波を知らせる守り神として信仰された。大正6年の東京湾岸の高潮災害で堂宇が流失したが、地域住民が浄財を集めて再建したと伝えられる。",
+      "story_content": "猫実の左右天命弁財天は、明治17年（1884）10月に川島という人物が「灰やのくるわ」の一角に建立したとされる。浦安市教育委員会の案内板および浦安観光公式サイトによれば、この弁天様は災害が起こる前に女の姿になって現れ、災害を未然に知らせたり、大津波の襲来を予告したりして地域の人々を救うといわれ、守り神として崇拝されてきた。大正6年（1917）の災害で堂宇が流失した後、くるわの人々が浄財を持ち寄って再建したとされる。堂宇には行徳の後藤仏具師作とされる弁財天が本尊として安置され、地域では1月・5月・9月の3日に祭りが行われる。なお、ここでいう大正6年の「大津波」は地域資料でそう呼ばれているもので、近年の地域史資料では台風による高潮災害として説明されている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "猫実・灰やのくるわ",
+        "source_description": "猫実の左右天命弁財天に残る案内板・浦安観光公式情報に基づく。"
+      },
+      "locations": [
+        {
+          "name": "左右天命弁財天",
+          "location_type": "shrine",
+          "description": "通称「猫実の弁天様」。災害を予知・告知する守り神として伝えられる。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-URAYASU-KANKOU-BENTEN",
+            "SRC-URAYASU-BENTEN-BOARD"
+          ]
+        },
+        {
+          "name": "灰やのくるわ",
+          "location_type": "historical_area",
+          "description": "猫実の弁天様周辺の旧地名。貝灰工場に由来するとする地域資料がある。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-URAYASU-BENTEN-BOARD"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "川島",
+          "role": "明治17年に弁天様を建立した人物と伝えられる"
+        }
+      ],
+      "beings": [
+        {
+          "name": "猫実の弁天様",
+          "type": "神・信仰対象",
+          "role": "災害を予知し人々を救う守り神"
+        }
+      ],
+      "themes": [
+        "弁財天",
+        "災害予知",
+        "守護神",
+        "大津波",
+        "高潮",
+        "猫実",
+        "地域信仰"
+      ],
+      "story_type": [
+        "寺社伝承",
+        "予兆伝承",
+        "守護神伝承",
+        "災害伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-taisho-roku-otsunami",
+          "relationship": "related_event",
+          "note": "大正6年の高潮災害による堂宇流失の経緯を共有する。"
+        },
+        {
+          "record_id": "urayasu-yahai-no-benten-sama",
+          "relationship": "possible_related_record",
+          "note": "浦安市の弁天信仰伝承として関連候補。ただし同一伝承とは断定しない。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-KANKOU-BENTEN",
+          "title": "左右天命弁財天",
+          "publisher": "浦安観光公式サイト",
+          "source_type": "official_local_tourism",
+          "url": "https://www.urayasu-kankou.jp/index/1962/",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "由緒・災害予知伝承・大正6年の堂宇流失",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-BENTEN-BOARD",
+          "title": "猫実の弁天様案内板を紹介する地域資料",
+          "publisher": "浦安市教育委員会・地域資料",
+          "source_type": "local_history",
+          "url": "https://kokontouzai.jp/archives/41682",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "明治17年建立、女の姿で災害を知らせる伝承、灰やのくるわ、大正6年の堂宇流失",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-CITY-HISTORIC-SIGNS",
+          "title": "市内史跡等表示板一覧",
+          "publisher": "浦安市",
+          "source_type": "municipal_official",
+          "url": "https://www.city.urayasu.lg.jp/shisei/profile/rekishi/1001475.html",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "左右天命弁財天",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "浦安市観光公式サイト、浦安市教育委員会の案内板を紹介する地域資料、浦安市公式の市内史跡等表示板一覧の3資料で伝承本文を確認した。大正6年の出来事については、地域の案内では「大津波」とされる一方、浦安の災害史研究では台風による高潮として扱われるため、物理的災害の分類を伝承名称と混同しないよう記述した。『ヤヘイの弁天さま』とは同一話と断定せず、別タイトルとして保持する。2026-10-08、本recordと重複する別ファイル（nekozane-no-benten-sama.json、record_id: chiba-urayasu-nekozane-no-benten-sama）が存在したため、独自の出典（市内史跡等表示板一覧）と関連候補ノートを本recordへ統合し、重複ファイルは削除した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-nennero-yo",
+      "status": "draft",
+      "title": "ねんねろよォ",
+      "title_normalized": "ねんねろよォ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "浦安の漁船が矢向沖に停泊すると、夜中に『ねんねろよォ』と子守唄を歌う女が海から現れて子を抱かせ、油断すると舟に海水を汲み入れるため、底を抜いたヒシャクを渡すのが対処法だと伝えられる海の怪異譚。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-NENNERO"
+        ]
+      },
+      "story_summary": "浦安の漁船が矢向の沖で停泊すると、夜中に『ねんねろよォ』と子守唄のように歌いながら女が海から現れ、子どもを抱いていてくれと頼む。抱いていると次第に重くなり、その間に女はヒシャクで海水を何杯も舟へ汲み入れる。この化け物に出会ったら、底を抜いたヒシャクを渡すものだと語り伝えられている。",
+      "story_content": "浦安の漁船が矢向の沖に停泊していると、夜中に『ねんねろよォ』と、子守唄のように歌う声が聞こえてくる。声の主は海から現れた女で、漁師に子どもを抱いていてくれと頼んでくる。頼まれて抱いてやると、その子どもは次第に重くなっていく。そうしている間に、女はヒシャクで海水を何杯も汲んでは舟の中へ注ぎ込んでいく。うっかり油断していると、舟の中に塩水を汲み入れられてしまう。\n\nこの化け物に出会ったときは、底を抜いたヒシャクを渡すものだと語り伝えられている。底の抜けたヒシャクでは水を汲むことができないため、女はいつまでも水を汲み続け、舟が沈められることはないという。この女が亡くなった人の祟りなのか、ムジナやタヌキの化身なのかは、はっきりしないと伝えられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "矢向沖",
+        "source_description": "『浦安の昔ばなし』（1984）当代島、『浦安の世間話』（1992）に同題が収録され、再録候補として整理されている。"
+      },
+      "locations": [
+        {
+          "name": "矢向の沖",
+          "location_type": "sea_area",
+          "description": "漁船が停泊すると『ねんねろよォ』の女が現れると伝えられる海域。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-NENNERO"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "ねんねろよォの女",
+          "type": "supernatural_entity",
+          "attributes": [
+            "子守唄を歌いながら海から現れる",
+            "子を抱かせて舟に水を汲み入れる",
+            "死者の祟りかムジナ・タヌキの化身か不明"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-NENNERO"
+          ]
+        }
+      ],
+      "themes": [
+        "海の怪異",
+        "船幽霊",
+        "子守唄",
+        "禁忌・対処法"
+      ],
+      "story_type": [
+        "怪談",
+        "海の怪異",
+        "船幽霊伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-NENNERO",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "ねんねろよ",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-NENNERO",
+          "title": "矢向の沖でねんねろよと子を抱かせる女（日本伝承マップ：現代民話考〈偽汽車〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考 偽汽車』（ちくま文庫・2003年）、話者：前田治郎助、採録：米屋陽一",
+          "author": null,
+          "publication_date": "2003",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_116_ep_050.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考 偽汽車』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存のindex-only stub（data/folktales/chiba/urayasu/2026-08-batch-008-index-sweep-faith-place-everyday.json内）を本recordで正式化した。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "『浦安の昔ばなし』『浦安の世間話』双方の目次題名として確認していたが本文未確認だった。2026-10-08、日本伝承マップ経由で『現代民話考 偽汽車』所収の引用本文（話者：前田治郎助、採録：米屋陽一、『浦安の世間話』と同一）を確認し、本文確認済みへ格上げした。船幽霊（底を抜いたヒシャクで対処する）の全国的な類型に連なる伝承である。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-opparami",
+      "status": "draft",
+      "title": "おっぱらみ",
+      "title_normalized": "おっぱらみ",
+      "title_origin": "local_place_name",
+      "summary": {
+        "text": "境川の境橋付近に伝わる地名由来の伝承。江戸時代、行徳の製塩に関係して梅雨時に境川を土砂や板で締め切ったことから、浦安側の人々がそれを追い払ったという説と、締め切りが増水で『はらんだ』ことから名付けられたという説が伝えられている。",
+        "based_on_source_ids": [
+          "SRC-OPPARAMI-BOARD",
+          "SRC-OPPARAMI-LIBRARY",
+          "SRC-OPPARAMI-NDL"
+        ]
+      },
+      "story_summary": "境橋付近は境川の川幅が最も狭い場所で、かつて『おっぱらみ』と呼ばれた。浦安市教育委員会の案内板では、江戸時代に行徳の製塩業者が梅雨時の淡水流入を防ぐため、この付近を土砂や板で締め切ったことが地名の由来として紹介されている。浦安町誌には、その締め切りを浦安側の人々が追い払ったことから『追い払い』が『おっぱらみ』になったという説と、増水で締め切りが『はらむ』ことから名付けられたという説の二つが記されている。",
+      "story_content": "境川の境橋付近は、かつて『おっぱらみ』と呼ばれていた。浦安市教育委員会の現地案内板によれば、この地名は江戸時代、隣接する行徳地域が幕府に保護された製塩地だったころに生まれたとされる。梅雨時に江戸川が増水して淡水が境川を通って海へ流れ込むため、行徳で塩をつくる人々が、川幅の狭いこの付近を土砂や板でふさぐことを恒例としていたという。浦安町誌には二つの言い伝えがあり、一つは浦安側の人々が締め切りを取り払い、追い払ったことから『追い払い』が『おっぱらみ』に変化したという説、もう一つは増水で締め切りがたびたび『はらむ』ため『おっぱらみ』と呼ばれたという説である。ただし、市川市中央図書館のレファレンスでは、この締め切りや争いを裏付ける歴史資料は確認できなかったとされている。したがって、出来事を史実と断定せず、境川と製塩をめぐる地名由来の伝承として記録する。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "猫実・境橋付近",
+        "source_description": "浦安市教育委員会の現地案内板、浦安市立図書館の解説、国立国会図書館レファレンスで確認。"
+      },
+      "locations": [
+        {
+          "name": "境橋付近",
+          "location_type": "tradition_site",
+          "description": "境川の川幅が最も狭い付近で、かつて『おっぱらみ』と呼ばれた場所。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-OPPARAMI-BOARD",
+            "SRC-OPPARAMI-LIBRARY"
+          ]
+        },
+        {
+          "name": "境川",
+          "location_type": "river",
+          "description": "伝承の舞台となる河川。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-OPPARAMI-BOARD"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [],
+      "themes": [
+        "地名由来",
+        "境川",
+        "製塩",
+        "浦安の漁村文化",
+        "伝承と史実の区別"
+      ],
+      "story_type": [
+        "地名伝承",
+        "地域伝承",
+        "産業伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-OPPARAMI-BOARD",
+          "title": "おっぱらみ 現地案内板",
+          "publisher": "浦安市教育委員会",
+          "publication_date": "平成16年1月",
+          "source_type": "onsite_signboard",
+          "url": "https://ja.monumen.to/spots/4116",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "おっぱらみ案内板本文",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-OPPARAMI-LIBRARY",
+          "title": "地域資料で調べよう！さがそう！境川の成り立ちを図書館で調べてみよう（第7回）",
+          "publisher": "浦安市立図書館",
+          "publication_date": "2026",
+          "source_type": "official_library_webpage",
+          "url": "https://library.city.urayasu.chiba.jp/teiten/teiten/local-story/sakaigawa-history7.html",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "『おっぱらみ』の名の由来から推測できること",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-OPPARAMI-NDL",
+          "title": "浦安市の境川近辺に『おっぱらみ』と呼ばれた場所があるが…",
+          "publisher": "国立国会図書館 レファレンス協同データベース／市川市中央図書館",
+          "publication_date": "2004-03-01",
+          "source_type": "library_reference",
+          "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000028258&page=ref_view",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "回答・回答プロセス・『おっぱらみ』について",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "二つの由来説は浦安町誌に記された言い伝えとして確認できる。一方、歴史資料による裏付けは確認されていないため、史実ではなく地名由来の伝承として記録した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-sangi-jin",
+      "status": "draft",
+      "title": "三義人",
+      "title_normalized": "三義人",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "天明年間、堀江・猫実村と船橋村の漁師が三番瀬の漁場をめぐって争った際、猫実村の長三郎・長兵衛・善三郎が村の漁場権益を守るため行動し、三人とも非業の死を遂げたと伝える浦安の人物伝承。村はのちに訴訟に勝ち、明治22年に三人を顕彰・供養する公訴貝猟願成の塔が建てられた。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-LIB-SANGIJIN",
+          "SRC-URAYASU-CITY-CULTURAL-PROPERTY",
+          "SRC-URAYASU-HISTORY-WALK"
+        ]
+      },
+      "story_summary": "堀江・猫実村と船橋村の漁師が三番瀬の漁場境界をめぐって争った。猫実村では長三郎、長兵衛、善三郎らが問題解決に動き、長三郎は代官所へ乗り込んで交渉した末に捕らえられ天明2年に獄死。長兵衛は老中田沼意次への駕籠訴を行い、釈放後の帰途に急死。善三郎は成田不動尊に21日間の願掛けをした後、天明3年3月4日に大雪・吹雪の中で帰途に力尽きたと伝えられる。三人を失った村人は結束を強め、天明8年に訴訟に勝ったとされる。明治22年、三人の冥福と業績を後世に伝えるため公訴貝猟願成の塔が建立された。",
+      "story_content": "天明年間、堀江・猫実村と船橋村の漁師たちは三番瀬の漁場の権利をめぐって争った。猫実村では花蔵院の宥賢和尚を中心に対応し、長三郎、長兵衛、善三郎の三人も村を代表して行動した。長三郎は代官所に乗り込んで交渉したが捕らえられ、天明2年（1782）9月に獄死したと伝えられる。長兵衛は老中田沼意次に駕籠訴を行い、いったん釈放されたものの帰りの船で小名木川付近に至ったころ急死した。善三郎は成田山の不動明王に21日間の願掛けを行ったが、天明3年（1783）3月4日、参拝からの帰途に大雪・吹雪に遭い、原木付近で力尽きたとされる。三人を失った堀江・猫実村の漁師たちは結束を強め、天明8年（1788）に訴訟に勝ったと伝えられる。明治22年（1889）、三人の冥福を祈り、その業績を後世に残すため、村人の浄財によって公訴貝猟願成の塔が建てられた。ここでは現存する塔と市の文化財指定を確認できる部分と、地域の解説板・郷土資料に基づく伝承本文を分けずに混同しないよう、伝承として記録する。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "猫実・堀江・三番瀬",
+        "source_description": "浦安市の指定文化財資料、史跡表示、地域史資料、千葉県立図書館の民話索引で確認。"
+      },
+      "locations": [
+        {
+          "name": "花蔵院",
+          "location_type": "temple",
+          "description": "猫実の三義人伝承の中心となる寺院。公訴貝猟願成の塔が所在する。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "address",
+          "source_ids": [
+            "SRC-URAYASU-CITY-CULTURAL-PROPERTY",
+            "SRC-URAYASU-CITY-HISTORIC-SIGN"
+          ]
+        },
+        {
+          "name": "三番瀬",
+          "location_type": "fishing_ground",
+          "description": "堀江・猫実村と船橋村の漁場権をめぐる争いの舞台。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-URAYASU-HISTORY-WALK"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "長三郎",
+          "role": "猫実村側の人物",
+          "description": "代官所へ乗り込んで交渉したが捕らえられ、天明2年に獄死したと伝えられる。"
+        },
+        {
+          "name": "長兵衛",
+          "role": "猫実村側の人物",
+          "description": "老中田沼意次に駕籠訴を行い、釈放後の帰途に急死したと伝えられる。"
+        },
+        {
+          "name": "善三郎",
+          "role": "猫実村側の人物",
+          "description": "成田不動尊に21日間の願掛けを行い、天明3年の帰途、大雪・吹雪の中で力尽きたと伝えられる。"
+        },
+        {
+          "name": "宥賢",
+          "role": "花蔵院の和尚",
+          "description": "堀江・猫実村側の対応の中心人物として地域資料に登場する。"
+        },
+        {
+          "name": "田沼意次",
+          "role": "老中",
+          "description": "長兵衛が駕籠訴を行った相手として伝承に登場する。"
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "漁場争い",
+        "漁民",
+        "村落共同体",
+        "犠牲",
+        "顕彰",
+        "供養",
+        "三番瀬"
+      ],
+      "story_type": [
+        "人物伝承",
+        "地域史伝承",
+        "漁村伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-sangi-jin",
+          "relationship": "canonical_record",
+          "note": "『浦安の世間話』収録「三義人」に対応。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-LIB-SANGIJIN",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "三義人／『浦安の世間話』1992／猫実村・堀江村",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-CITY-CULTURAL-PROPERTY",
+          "title": "県・市指定文化財",
+          "publisher": "浦安市",
+          "source_type": "municipal_official",
+          "url": "https://www.city.urayasu.lg.jp/shisei/profile/rekishi/1001477.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "市指定有形文化財 公訴貝猟願成の塔／花蔵院",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-CITY-HISTORIC-SIGN",
+          "title": "市内史跡等表示板一覧",
+          "publisher": "浦安市",
+          "source_type": "municipal_official",
+          "url": "https://www.city.urayasu.lg.jp/shisei/profile/rekishi/1001475.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "公訴貝猟願成の塔／花蔵院",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-HISTORY-WALK",
+          "title": "浦安歴史散歩",
+          "publisher": "地域史紹介記事",
+          "source_type": "secondary_local_history",
+          "url": "https://ameblo.jp/mr-nyancyu3/entry-12475611821.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "天明の三義人と公訴貝猟願成の塔",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-HISTORY-WALK-2",
+          "title": "浦安市猫実・花蔵院を参拝致しました",
+          "publisher": "千葉の歴史、名所、旧跡アドバイザー・尼木のブログ",
+          "source_type": "secondary_local_history",
+          "url": "https://ameblo.jp/chiba-rekishi/entry-12825942358.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "天明の三義人と公訴貝猟願成の塔",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館で『浦安の世間話』の正式採録を確認。公訴貝猟願成の塔は浦安市の市指定有形文化財として確認できる。三人の具体的な経緯は現地説明板を紹介する地域史資料で確認した。今後、浦安市郷土博物館等の一次的な解説資料が取得できれば人物経歴・訴訟経過をさらに照合する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-sanko-anii",
+      "status": "draft",
+      "title": "サンコ兄い",
+      "title_normalized": "サンコ兄い",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "明治26年に浦安で生まれた漁師サンコ兄いが、東京湾であさり取りをしていた夜、橋げたに吊った蚊帳を潮が引いたために見失い、以後『かやは橋げたになんぞつるもんでねえ』と語り続けたという笑い話。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-SANKO-ANII"
+        ]
+      },
+      "story_summary": "明治26年に浦安で生まれ、10歳になるかならぬうちから漁師になったサンコ兄いは、ある夏の夕方、相棒と東京湾であさり取りをしていた際、蚊に悩まされて近くの橋げたに蚊帳を吊って眠り込んだ。目覚めると潮が引いて舟が下がり、蚊帳は頭上はるかの橋げたに引っかかっていたという失敗話が、サンコ兄いの決まり文句とともに語り継がれている。",
+      "story_content": "明治二十六年に浦安で生まれたサンコ兄いは、十歳になるかならぬうちから海に出て漁師になった。ある夏の夕方、相棒と東京湾であさり取りをしていたところ、蚊に悩まされてしまう。近くの橋げたに蚊帳を吊って、その中で眠り込んでしまった。\n\n目が覚めると、吊ったはずの蚊帳がどこにも見当たらない。見上げると、潮が引いて舟が下がっていたため、蚊帳ははるか頭上の橋げたに引っかかっていた。サンコ兄いはそれ以来、人に会うたびに「かやは橋げたになんぞつるもんでねえ」と語ったという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安",
+        "source_description": "『浦安の世間話：前田治郎助の語り』第2章「ムラ話・様々な人々」に収録。"
+      },
+      "locations": [
+        {
+          "name": "東京湾の橋げた",
+          "location_type": "tradition_site",
+          "description": "サンコ兄いが蚊帳を吊って眠り込んだ場所。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-SANKO-ANII"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "サンコ兄い",
+          "role": "明治26年浦安生まれの漁師。失敗話の主人公",
+          "attributes": [
+            "十歳前から漁師になった",
+            "あさり取りの最中に蚊帳を潮に流された"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-SANKO-ANII"
+          ]
+        }
+      ],
+      "beings": [],
+      "themes": [
+        "漁師",
+        "笑話",
+        "潮の満ち引き",
+        "浦安の人物"
+      ],
+      "story_type": [
+        "人物笑話",
+        "漁村伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-edouri-kaeri-mujina",
+          "relationship": "motif_echo",
+          "note": "ムジナが真似た呼び声『サンコえー』と同じ響きを持つが、同一人物・同一話とは断定しない。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-NDL-URAYASU-SEKENWA-SANKO",
+          "title": "浦安の世間話 : 前田治郎助の語り",
+          "publisher": "国立国会図書館",
+          "author": null,
+          "publication_date": "1992",
+          "source_type": "bibliographic_index",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002197466",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "第2章 ムラ話・様々な人々／サンコ兄い",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-SANKO-ANII",
+          "title": "橋げたに蚊帳を吊ったさんこ兄い（日本伝承マップ：現代民話考〈偽汽車〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考 偽汽車』（ちくま文庫・2003年）",
+          "author": null,
+          "publication_date": "2003",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_116_ep_257.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考 偽汽車』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存hub（urayasu-mura-people-stories）のindex-only candidate（record_id: null）を本recordで正式化した。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "『浦安の世間話』第2章の目次題名として確認していたが本文未確認だった。2026-10-08、日本伝承マップ経由で『現代民話考 偽汽車』所収の引用本文を確認し、本文確認済みへ格上げした。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-sanzu-fare",
+      "status": "draft",
+      "title": "三途の川の渡し賃",
+      "title_normalized": "三途の川の渡し賃",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "意識を失った浦安の老女が三途の川で位牌の流れる様を見、恐ろしい顔の船頭に『おまえの来るところではない』と怒鳴られて我に返ったという、あの世から戻った体験談。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-SANZU"
+        ]
+      },
+      "story_summary": "浦安のある老女は、あの世へ行って戻ってきたことがあると家族に語っていた。意識を失った際、位牌がいくつも流れる川に出て、恐ろしい顔の船頭に『船を渡してくれ』と頼むと『おまえの来るところではないから帰れ』と怒鳴られ、そこで我に返ったという。老女はそれを三途の川だと信じていた。",
+      "story_content": "浦安のある老女は、あの世へ行って戻ってきたことがあると語っていた。意識を失った際、川のほとりに出ると、位牌がいくつも流れているのが見えたという。そこには恐ろしい顔をした船頭がいて、老女が『船を渡してくれ』と頼むと、『おまえの来るところではないから帰れ』と怒鳴られた。そこで老女は我に返ったという。\n\n老女はこれを三途の川だと信じ、位牌が並んで流れていたことを何度も家族に語って伝えたという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安",
+        "source_description": "『浦安の世間話：前田治郎助の語り』第1章「ムラ話・不思議な体験」に収録。"
+      },
+      "locations": [],
+      "characters": [
+        {
+          "name": "浦安の老女",
+          "role": "あの世へ行って戻ってきたと語った体験者",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-SANZU"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "三途の川の船頭",
+          "type": "supernatural_entity",
+          "attributes": [
+            "恐ろしい顔をしている",
+            "生者を怒鳴って追い返す"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-SANZU"
+          ]
+        }
+      ],
+      "themes": [
+        "三途の川",
+        "臨死体験",
+        "死者",
+        "あの世"
+      ],
+      "story_type": [
+        "体験談",
+        "死者伝承",
+        "信仰伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-NDL-URAYASU-SANZU",
+          "title": "浦安の世間話 : 前田治郎助の語り",
+          "publisher": "国立国会図書館",
+          "author": null,
+          "publication_date": "1992",
+          "source_type": "bibliographic_index",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002197466",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "第1章 ムラ話・不思議な体験／三途の川の渡し賃",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-SANZU",
+          "title": "位牌の流れる川と怒鳴る船頭（日本伝承マップ：現代民話考〈死の知らせ・あの世へ行った話〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考 死の知らせ・あの世へ行った話』、話者：前田治郎助、採録：米屋陽一",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_117_ep_036.html",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考 死の知らせ・あの世へ行った話』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存のindex-only stub（batch-003/batch-008内）のrecord_idを維持し、本ファイルへ正本として格上げした。題名にある『渡し賃』という語そのものは今回確認した本文中には現れず、船頭に拒まれて戻った体験として記録されている。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "『浦安の世間話』の目次題名として索引確認していたが本文未確認だった。2026-10-09、日本伝承マップ経由で『現代民話考 死の知らせ・あの世へ行った話』所収の引用本文を確認したが、『渡し賃』の具体的な描写は確認できなかった。題名と場所（三途の川）・筋の大枠は一致するため同一record_idで格上げしたが、『渡し賃』の細部は未確認として保持する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-shichiro-no-yama-mujina",
+      "status": "draft",
+      "title": "シチロウの山で頬を叩くムジナ",
+      "title_normalized": "シチロウの山で頬を叩くムジナ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "ニイムの婆さんが「シチロウの山」を通りかかった際、ムジナに砂をかけられ、氷のように冷たい手で頬をぴたりと叩かれたという体験談。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-SHICHIRO"
+        ]
+      },
+      "story_summary": "よく実家を訪ねてきていたニイムの婆さんが、話し込んだ帰り道に『シチロウの山』を通ったところ、ムジナに砂をぶっかけられ、さらに氷のように冷たい手で頬をぴたりと叩かれたという。",
+      "story_content": "ニイムの婆さんは、この家が実家だったため、しょっちゅう訪ねてきては話し込んでいったという。ある日、話し込んでから帰ろうとして『シチロウの山』を通ったところ、ムジナに砂をぶっかけられ、さらに冷たい手で頬をぴたりと叩かれたという。婆さんは、そのとき氷のような手で頬を叩かれて驚いたと語ったと伝わっている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "シチロウの山",
+        "source_description": "『現代民話考11 狸・むじな』に浦安のムジナ怪異譚として収録。"
+      },
+      "locations": [
+        {
+          "name": "シチロウの山",
+          "location_type": "tradition_site",
+          "description": "ムジナに砂をかけられ頬を叩かれたと伝えられる場所。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-SHICHIRO"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "ニイムの婆さん",
+          "role": "ムジナに頬を叩かれた体験者",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-SHICHIRO"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "ムジナ",
+          "type": "animal",
+          "attributes": [
+            "砂をかける",
+            "氷のように冷たい手で頬を叩く"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-SHICHIRO"
+          ]
+        }
+      ],
+      "themes": [
+        "ムジナ",
+        "化かし",
+        "体験談"
+      ],
+      "story_type": [
+        "怪談",
+        "動物怪異譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-kyusuke-inari-oonyudo",
+          "relationship": "same_tradition_cluster",
+          "note": "同じ『現代民話考11 狸・むじな』に収録される浦安のムジナ怪異譚群。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-JFOLKLORE-SHICHIRO",
+          "title": "シチロウの山で頬を叩くムジナ（日本伝承マップ：現代民話考11〈狸・むじな〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考11 狸・むじな』(1995)",
+          "author": null,
+          "publication_date": "1995",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_472_ep_100.html",
+          "accessed_date": "2026-10-09",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": false,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考11 狸・むじな』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "新規発見。千葉県立図書館の浦安市民話索引には本題そのものは未確認だが、日本伝承マップ経由で『現代民話考11』所収の引用本文を確認した。『シチロウの山』の具体的な所在地は未確認。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-shirohebi-mita",
+      "status": "draft",
+      "title": "白蛇を見たって",
+      "title_normalized": "白蛇を見たって",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "善福寺裏手の田に水を入れに行った子どもが真っ白な蛇を見つけて逃げ出し、戻ったときには既に消えていたという体験談で、善福寺のイチョウの穴に白蛇が住むという言い伝えに結び付く。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-SHIROHEBI"
+        ]
+      },
+      "story_summary": "浦安・善福寺の裏手には青大将がたくさんいたが、ある日、子どもの頃の話者が友人と田に水を入れに行った際、真っ白な蛇を見つけて驚いて逃げ出した。戻ってみるとその白蛇はもう消えていたが、善福寺のイチョウの木の穴に白蛇が住んでいるという言い伝えがあったと伝えられている。",
+      "story_content": "善福寺の裏あたりには、昔から蛇がたくさんいた。たいていは青大将で、漁師の家にはどこも浅蜊を採る籠をこしらえる八番線の針金が置いてあり、それを切って先を尖らせ、糸を付けて狙い撃ちにすると見事に絡みついたという。\n\nある日、まだ子どもだった話者は、友人と一緒に田に水を入れに出かけた。すると、そこで真っ白な蛇を見つけた。驚いた二人はその場から逃げ出し、しばらくしてから恐る恐る戻ってみたが、白蛇はもうどこにも見当たらなかった。\n\n善福寺には、境内のイチョウの木にある穴に白蛇が住んでいるという言い伝えが残っており、話者が見た白蛇も、この言い伝えと結び付けて語られてきたという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "善福寺",
+        "source_description": "千葉県立図書館の浦安市民話索引では『浦安の世間話』収録として善福寺を関連地に掲載している。"
+      },
+      "locations": [
+        {
+          "name": "善福寺",
+          "location_type": "temple",
+          "description": "境内のイチョウの木の穴に白蛇が住むという言い伝えが残る寺院。浦安市当代島二丁目の市指定文化財・宝篋印塔がある寺院として公式記録がある。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-SHIROHEBI"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "話者（子ども時代）",
+          "role": "善福寺裏手の田で白蛇を目撃した人物",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-SHIROHEBI"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "白蛇",
+          "type": "animal",
+          "attributes": [
+            "善福寺のイチョウの穴に住むと伝えられる"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-SHIROHEBI"
+          ]
+        }
+      ],
+      "themes": [
+        "白蛇",
+        "善福寺",
+        "水辺",
+        "体験談"
+      ],
+      "story_type": [
+        "体験談",
+        "動物怪異譚",
+        "寺社伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-hakushebi-no-ongaeshi",
+          "relationship": "related_tradition_group",
+          "note": "同じ白蛇信仰に連なる別タイトルの伝承。本文照合前のため同一話とはしない。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-SHIROHEBI",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "白蛇を見たって",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-SHIROHEBI",
+          "title": "善福寺の田で出会った真白な蛇（日本伝承マップ：現代民話考9〈木霊・蛇〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考9 木霊・蛇』、話者：関口大治郎・木村邦子",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_482_ep_184.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考9 木霊・蛇』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存のindex-only stub（data/folktales/chiba/urayasu/2026-08-batch-009-index-sweep-b.json内）で予約済みのrecord_id（chiba-urayasu-shirohebi-mita）を維持し、本ファイルへ正本として格上げした。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館索引と善福寺の公式文化財情報で地域根拠を確認していたが本文未確認だった。2026-10-08、日本伝承マップ経由で『現代民話考9（木霊・蛇）』所収の引用本文（話者：関口大治郎・木村邦子、『浦安の世間話』とは異なる話者）を確認し、本文確認済みへ格上げした。『白蛇の恩返し』とは別タイトルのため統合していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-shisha-kara-no-tanomi",
+      "status": "draft",
+      "title": "死者からの頼み",
+      "title_normalized": "死者からの頼み",
+      "title_origin": "book_table_of_contents",
+      "summary": {
+        "text": "浦安の世間話として、亡くなった隣家の老婆が夢に現れ、葬送の際に入れ忘れた六文銭を取りに来たという死者からの頼みの話。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-LIB-MINWA",
+          "SRC-URAYASU-SEKENBANASHI",
+          "SRC-URAYASU-REVIEW"
+        ]
+      },
+      "story_summary": "隣家のシンスケの婆さんが亡くなった際、渡すはずの六文銭を入れ忘れた。すると後になって、その婆さんが夢に現れて六文銭を取りに来たという。",
+      "story_content": "『浦安の世間話―前田治郎助の語り』に収録される話。書評で紹介された具体的な内容では、隣家のシンスケの婆さんが死んだとき、渡す六文銭を入れ忘れたところ、後に夢の中へ婆さんが六文銭を取りに来たという。死者が葬送時に必要とされる六文銭を求めて現れるという、浦安の死者にまつわる世間話として伝えられている。本文全体を公開資料で確認できていないため、人物の詳細やその後の結末などは補っていない。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [
+        {
+          "name": "シンスケの婆さん",
+          "type": "死者",
+          "description": "亡くなった後、夢の中に現れて六文銭を取りに来たとされる老婆。",
+          "source_ids": [
+            "SRC-URAYASU-REVIEW"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "死者の霊",
+          "type": "霊・怪異",
+          "description": "死後に夢へ現れ、忘れられた六文銭を求める存在として語られる。",
+          "source_ids": [
+            "SRC-URAYASU-SEKENBANASHI",
+            "SRC-URAYASU-REVIEW"
+          ]
+        }
+      ],
+      "themes": [
+        "死者",
+        "夢",
+        "六文銭",
+        "葬送",
+        "死者からの頼み"
+      ],
+      "story_type": [
+        "怪異伝承",
+        "死者伝承",
+        "世間話"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-LIB-MINWA",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "死者からの頼み",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-SEKENBANASHI",
+          "title": "浦安の世間話―前田治郎助の語り",
+          "publisher": "青弓社",
+          "publication_date": "1992-07",
+          "source_type": "book",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002197466",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "1 ムラ話・不思議な体験／死者からの頼み",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-REVIEW",
+          "title": "『浦安の世間話―前田治郎助の語り』書評",
+          "publisher": "ALL REVIEWS",
+          "publication_date": "2018頃",
+          "source_type": "book_review",
+          "url": "https://allreviews.jp/review/1819/",
+          "accessed_date": "2026-09-14",
+          "relevant_section": "六文銭を取りに来た死者の話",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館の収録情報、国立国会図書館の書誌・目次、書評による具体的な話の内容を照合した。本文全体は公開範囲で確認できていないため、確認できた筋だけを登録し、詳細を補っていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-taisho-roku-otsunami",
+      "status": "draft",
+      "title": "大正六年の大津波",
+      "title_normalized": "大正六年の大津波",
+      "title_origin": "oral_tradition_title",
+      "summary": {
+        "text": "大正6年（1917）の東京湾沿岸の災害をめぐり、浦安では鎮守の松、神の声、木の上の蛇、鎮守が人命を守った話、災害後に生まれた子どもの命名など、複数の伝承が語り継がれている。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-MINWA-TAISHO6-OTSUNAMI",
+          "SRC-URAYASU-YONEYA-SAIGAI-KOSHO"
+        ]
+      },
+      "story_summary": "大正6年の東京湾沿岸の災害は、浦安で複数の世間話・災害伝承を生んだ。伝承には、倒れた鎮守の松の大木がいつの間にか元通りに立っていたという話、神さまの声を聞いた話、津波から逃れるため木に登り、その木に多数の蛇が集まったという話、鎮守さまが人々の命を守ったという話、さらに災害の最中に産気づいた女性が子を産み、その子に「ツナ」「なみ」などと名づけた話などがある。",
+      "story_content": "浦安では大正6年（1917）の東京湾沿岸の災害について、単一の話ではなく複数の世間話が伝えられている。千葉県立図書館の民話索引には『大正六年の大津波』として、（一）不思議な松の木、（二）神さまの声、（三）木の上の蛇、（四）津波から守った鎮守さまが挙げられている。米屋陽一の災害と口承文芸に関する論考でも、浦安には倒れた鎮守の松の大木がいつの間にか元通りに立っていた話、神さまの声を聞いた話、木の上にたくさんの蛇が登った話、津波から命を守ってくれた鎮守さまの話、妊婦が産気づいて生まれた子どもに「ツナ」「なみ」などと命名した話などが伝承されてきたと紹介されている。なお、論考では当時の災害について実際には津波ではなく高潮だったとの指摘もあるため、本記録では『大津波』という伝承上の題名を保持しつつ、災害の自然現象について断定しない。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "猫実・堀江・当代島など",
+        "source_description": "千葉県立図書館の民話索引および口承文芸研究者・米屋陽一の論考で浦安の災害伝承群として確認。"
+      },
+      "locations": [
+        {
+          "name": "浦安市内",
+          "location_type": "tradition_region",
+          "description": "大正6年の災害をめぐる複数の伝承が分布する地域。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "municipality",
+          "source_ids": [
+            "SRC-URAYASU-MINWA-TAISHO6-OTSUNAMI",
+            "SRC-URAYASU-YONEYA-SAIGAI-KOSHO"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "鎮守さま",
+          "type": "神仏・信仰対象",
+          "description": "災害から人々の命を守ったと伝えられる地域の鎮守。",
+          "source_ids": [
+            "SRC-URAYASU-MINWA-TAISHO6-OTSUNAMI",
+            "SRC-URAYASU-YONEYA-SAIGAI-KOSHO"
+          ]
+        }
+      ],
+      "themes": [
+        "災害伝承",
+        "高潮・津波",
+        "鎮守信仰",
+        "神の声",
+        "蛇",
+        "松",
+        "出産と命名",
+        "浦安"
+      ],
+      "story_type": [
+        "災害伝承",
+        "信仰伝承",
+        "世間話"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-urayasu-sansha-festival",
+          "relationship": "related_tradition",
+          "note": "浦安の鎮守信仰に関する既存記録。大正6年の災害伝承とは別の記録として保持する。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-MINWA-TAISHO6-OTSUNAMI",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "publication_date": "web",
+          "source_type": "prefectural_library_minnwa_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "大正六年の大津波（一）～（四）",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-YONEYA-SAIGAI-KOSHO",
+          "title": "災害と口承文芸",
+          "publisher": "日本口承文芸学会",
+          "publication_date": "2014頃",
+          "source_type": "academic_conference_paper",
+          "url": "https://ko-sho.org/download/K_038/SFNRJ_K_038-06.pdf",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "PDF pp.64-65（大正六年の大津波に関する浦安の災害伝承）",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館の民話索引に加え、米屋陽一『災害と口承文芸』公開PDF本文を直接確認した。PDFでは浦安の大正六年の災害伝承として、①倒れた鎮守の松が元通りに立った話、②神さまの声を聞いた話、③木の上に多数の蛇が登った話、④津波から命を守った鎮守さまの話、さらに妊婦の出産と『ツナ』『なみ』等の命名が紹介されている。したがって伝承群としての本文周辺証拠は確認済み。ただしPDFは各話の全文ではないため、四話それぞれの詳細本文を再現した正式個別レコードにはまだ分割しない。またPDF本文には『大正六年』に対して1921年と記す箇所があるが、大正6年は1917年であるため、本データでは書誌・年次表記としては『大正六年』を優先し、自然現象が津波ではなく高潮だったとの論考上の指摘も保持する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-tenugui-neko",
+      "status": "draft",
+      "title": "手拭いかぶって踊った猫",
+      "title_normalized": "手拭いかぶって踊った猫",
+      "title_origin": "library_index_title",
+      "summary": {
+        "text": "浦安市当代島の伝承として、竹やぶの中で二、三匹の猫が頭に手拭いをのせ、「猫じゃ踊り」を踊っていたという話。1984年『浦安の昔ばなし』に収録され、日文研系研究資料にも千葉県浦安市の事例として具体的な内容が記録されている。",
+        "based_on_source_ids": [
+          "SRC-URAYASU-LIB-MINWA",
+          "SRC-URAYASU-CAT-DANCE"
+        ]
+      },
+      "story_summary": "浦安市当代島に伝わる猫の怪異譚。竹やぶの中で二、三匹の猫が手拭いを頭にのせて『猫じゃ踊り』を踊っていたという。1984年版には別に『猫の踊り』があり、1992年『浦安の世間話』にも『猫の踊り』が収録されているため、同一話かどうかは本文比較待ちである。",
+      "story_content": "浦安市の伝承として、竹やぶの中で二、三匹の猫が頭に手拭いをのせ、「猫じゃ踊り」を踊っていたという具体的な伝承記録がある。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "当代島"
+      },
+      "locations": [
+        {
+          "name": "当代島の竹やぶ",
+          "location_type": "tradition_site",
+          "description": "猫が踊っていた場所として記録される竹やぶ。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-URAYASU-CAT-DANCE"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "猫",
+          "type": "動物・怪異",
+          "description": "二、三匹で手拭いを頭にのせ、『猫じゃ踊り』を踊ったとされる猫。",
+          "source_ids": [
+            "SRC-URAYASU-CAT-DANCE"
+          ]
+        }
+      ],
+      "themes": [
+        "猫",
+        "怪異",
+        "踊り",
+        "手拭い",
+        "竹やぶ"
+      ],
+      "story_type": [
+        "怪異伝承",
+        "動物伝承",
+        "世間話"
+      ],
+      "related_records": [
+        {
+          "record_id": "urayasu-neko-no-odori",
+          "relationship": "same_motif_distinct_title",
+          "note": "『猫の踊り』（12・13匹、おかつばあさんがなりすまされる筋）とは猫の数・筋の詳しさが異なるため、現段階では別タイトルの伝承として区別する。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-URAYASU-LIB-MINWA",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "『手拭いかぶって踊った猫』および同年版『猫の踊り』の収録情報",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-URAYASU-CAT-DANCE",
+          "title": "非文字年報17 掲載資料",
+          "publisher": "神奈川大学",
+          "publication_date": "2011頃",
+          "source_type": "academic_paper",
+          "url": "https://kanagawa-u.repo.nii.ac.jp/record/8147/files/26%20%E9%9D%9E%E6%96%87%E5%B9%B4%E5%A0%B117.pdf",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "千葉県浦安市の猫の踊・類話",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "2026-10-08更新：公開研究資料に浦安市の具体的な伝承内容が確認できた。1984年『浦安の昔ばなし』収録題名との対応を確認。ただし、同年版の「猫の踊り」と同一話か異伝かは本文比較未了のため統合しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-tondemo-fugu",
+      "status": "draft",
+      "title": "飛んでもふぐ",
+      "title_normalized": "飛んでもふぐ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "沖に浮かぶ白く丸いものを見て、ふぐだと言い張った漁師が、それが飛び立ってかもめだと分かった後も『飛んでもふぐだ』と言い続けたという、強情な人物を評する浦安の言い回しの由来譚。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-TONDEMO-FUGU"
+        ]
+      },
+      "story_summary": "浦安の漁師たちが沖合いに白く丸いものを見つけ、一人は腹を膨らませたふぐだと言い、もう一人はかもめだと言い張った。やがてそれが飛び立ってかもめだったと分かったが、なおも「飛んでもふぐだ」と言い張る者がいたことから、強情な人をこの土地では「飛んでもふぐだ」と評するようになったという。",
+      "story_content": "ある日、浦安の漁師たちが沖合いを見ていると、白く丸いものが浮いているのに気づいた。一人は「あれは腹をふくらませたふぐだ」と言い、もう一人は「かもめだろう」と言い張った。やがてその白いものが飛び立ったので、かもめだったことがはっきりした。ところが、それでもなお「飛んでもふぐだ」と言い張る者がいたという。\n\nそれ以来、浦安では、物事がはっきりしてもなお意地を張り続ける強情な人を「飛んでもふぐだ」と評するようになった。語り手は、かつて東京湾には腹を大きく膨らませる巨大なふぐがいたと振り返っている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安",
+        "source_description": "『浦安の世間話：前田治郎助の語り』第2章「ムラ話・様々な人々」に収録。"
+      },
+      "locations": [],
+      "characters": [],
+      "beings": [],
+      "themes": [
+        "漁師",
+        "笑話",
+        "言い回しの由来",
+        "強情"
+      ],
+      "story_type": [
+        "人物笑話",
+        "言葉の由来譚",
+        "漁村伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-NDL-URAYASU-SEKENWA-FUGU",
+          "title": "浦安の世間話 : 前田治郎助の語り",
+          "publisher": "国立国会図書館",
+          "author": null,
+          "publication_date": "1992",
+          "source_type": "bibliographic_index",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002197466",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "第2章 ムラ話・様々な人々／飛んでもふぐ",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-TONDEMO-FUGU",
+          "title": "飛んでもふぐだと言い張る強情っぱり（日本伝承マップ：現代民話考〈偽汽車〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考 偽汽車』（ちくま文庫・2003年）、話者：前田治郎助、採録：米屋陽一",
+          "author": null,
+          "publication_date": "2003",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_116_ep_256.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考 偽汽車』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存hub（urayasu-mura-people-stories）のindex-only candidate（record_id: null）を本recordで正式化した。"
+      },
+      "confidence": "high",
+      "research_status": "deep_researched",
+      "research_notes": "『浦安の世間話』第2章の目次題名として確認していたが本文未確認だった。2026-10-08、日本伝承マップ経由で『現代民話考 偽汽車』所収の引用本文を確認し、本文確認済みへ格上げした。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-umi-bozu",
+      "status": "draft",
+      "title": "海ぼうず",
+      "title_normalized": "海ぼうず",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "浦安の漁師の語りに残る海の怪異。盆の十六日に、三十六反の帆を立てた怪しい巨大船が現れ、その後に海坊主が船のそばへ現れては櫂で打つと消え、別の場所から再び現れるという。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-URAYASU",
+          "SRC-MPCHIBA-UMIBOZU"
+        ]
+      },
+      "story_summary": "浦安の海ぼうずは、盆の十六日に現れる海の怪異として伝えられている。巨大な帆を立てた怪しい船が迫り、船が消えた後に海坊主が船の近くへ現れる。漁師が櫂で打つと消えるが、すぐ別の場所からまた現れ、それが夜明けまで続くため、漁師は漁もできず疲れ果てて帰るという。",
+      "story_content": "『浦安の世間話』に収録された海ぼうずは、浦安の漁師の語りに伝わる海の怪異である。盆の十六日に、三十六反の帆を立てた『怪しい船』が迫ってくるという。その巨大な船が消えると、今度は海坊主が船の近くににゅっと現れる。漁師が櫂で打つと姿を消すが、すぐに別の方向から再び現れる。この繰り返しが続いて朝になり、魚や貝も取れないまま漁師は疲れ果てて帰るとされる。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安・江戸前の海",
+        "source_description": "『浦安の世間話』の浦安民話索引と、同書を紹介する地域資料で確認。"
+      },
+      "locations": [
+        {
+          "name": "浦安の海",
+          "location_type": "sea_area",
+          "description": "漁師の語りに登場する海上の伝承空間。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-CHIBA-LIB-URAYASU",
+            "SRC-MPCHIBA-UMIBOZU"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "海ぼうず",
+          "type": "海の怪異",
+          "role": "船の近くに現れて漁を妨げる存在"
+        }
+      ],
+      "themes": [
+        "海の怪異",
+        "漁師",
+        "盆",
+        "海上伝承",
+        "怪船"
+      ],
+      "story_type": [
+        "怪談",
+        "海の怪異",
+        "漁村伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "urayasu-kaitou-umi-bouzu",
+          "relationship": "same_title_regional_variant_group",
+          "note": "1984年『浦安の昔ばなし』の堀江・当代島採録。本文照合前のため統合しない。"
+        },
+        {
+          "record_id": "urayasu-umi-no-bourei",
+          "relationship": "related_tradition_group",
+          "note": "『海の亡霊二話』とは海の怪異伝承として関連するが、同一話とはしない。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "海ぼうず／『浦安の世間話』1992／浦安／海ぼうず／『浦安の昔ばなし』1984／堀江・当代島",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-MPCHIBA-UMIBOZU",
+          "title": "千葉妖怪伝説「その十九 船橋港の妖怪パラダイス」",
+          "publisher": "千葉の過去ぷれ",
+          "source_type": "local_article",
+          "url": "https://www.mpchiba.com/articles/398.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "『浦安の世間話』をもとにした海坊主の具体的な伝承内容",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "『浦安の世間話』の書誌・目次上の収録と、同書をもとにした地域記事で具体的な筋を確認した。1984年『浦安の昔ばなし』の堀江・当代島の同題採録は本文未照合のため、現時点では同一話として統合しない。\n[2026-12-23 公開テキストから移動] story_content: ここでは『浦安の世間話』を紹介する地域資料で確認できた内容に限定して記録し、1984年『浦安の昔ばなし』にある堀江・当代島の『海ぼうず』とは本文照合前のため別採録として扱う。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-yurei-no-e",
+      "status": "draft",
+      "title": "幽霊の絵",
+      "title_normalized": "幽霊の絵",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "浦安の『浦安の世間話』に収録される「幽霊の絵」は、行徳の徳願寺に伝わる円山応挙の幽霊画に結びつく伝承として記録されている。行徳の旅籠で見た女性の姿が応挙の幽霊画の契機となり、その絵が徳願寺に伝わったという由来が語られる。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-URAYASU-YUREI",
+          "SRC-CHIBA-LIB-ICHIKAWA-YUREI",
+          "SRC-LOCAL-YUREI-EMO"
+        ]
+      },
+      "story_summary": "円山応挙が行徳の旅籠「志がらき」に泊まった夜、病のため起き出した宿の女性を幽霊と見間違え、その体験をもとに足のない幽霊を描いたという伝承がある。その絵は後に徳願寺へ伝わり、浦安の語りにも「幽霊の絵」として収録された。",
+      "story_content": "行徳の徳願寺に伝わる幽霊画について、地域の伝承では、円山応挙が旅の途中で行徳の旅籠「志がらき」に泊まり、夜中に廊下で女性の姿を見て幽霊と驚いたことが絵の契機になったとされる。朝になって宿の者に聞くと、その女性は病気の家人で、客に迷惑をかけないよう夜中に起き出していたのだという。この出来事をもとに応挙が幽霊画を描き、後に徳願寺へ伝わったという筋が紹介されている。徳願寺の幽霊画は現在も寺宝として知られ、地域資料では円山応挙の作として紹介される。一方、浦安側の民話索引ではこの話が「幽霊の絵」として『浦安の世間話』に収録され、徳願寺が関連地として明記されている。ここでは浦安の語りと行徳側の伝承を完全に同一本文とはせず、関連する伝承として記録する。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "浦安・行徳文化圏",
+        "source_description": "浦安の語りに収録されるが、伝承の中心となる実在場所は市川市妙典の徳願寺。"
+      },
+      "locations": [
+        {
+          "name": "徳願寺",
+          "location_type": "temple",
+          "description": "幽霊画が伝わる寺として浦安の民話索引にも関連地として記載される。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-CHIBA-LIB-ICHIKAWA-YUREI",
+            "SRC-LOCAL-YUREI-EMO"
+          ]
+        },
+        {
+          "name": "行徳の旅籠「志がらき」",
+          "location_type": "traditional_story_site",
+          "description": "応挙が幽霊と見間違えた女性に出会った場所として伝えられる。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-LOCAL-YUREI-EMO"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "円山応挙",
+          "role": "幽霊画の作者として伝承に登場"
+        }
+      ],
+      "beings": [
+        {
+          "name": "幽霊",
+          "type": "怪異・見間違い",
+          "role": "夜中に見た女性の姿が幽霊として受け取られる"
+        }
+      ],
+      "themes": [
+        "幽霊",
+        "絵画",
+        "徳願寺",
+        "行徳",
+        "見間違い",
+        "寺宝",
+        "伝承由来"
+      ],
+      "story_type": [
+        "怪異譚",
+        "寺社伝承",
+        "由来譚",
+        "絵画伝承"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-YUREI",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "幽霊の絵／浦安の世間話／1992",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA-YUREI",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/ichikawa.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "幽霊の絵／浦安の世間話／徳願寺",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-LOCAL-YUREI-EMO",
+          "title": "幽霊にはなぜ足がないの？",
+          "publisher": "まいぷれ[千葉市]・九十九屋さんたの妖怪古今録",
+          "source_type": "local_history_article",
+          "url": "https://chiba.mypl.net/mp/tsukumoyasanta_mypl/?sid=46538",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "行徳の旅籠志がらきと徳願寺の幽霊画",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "浦安版の収録題と徳願寺という関連地は県立図書館索引で確認。具体的な由来筋は市川・行徳側の地域資料で確認した。『浦安の世間話』本文そのものは未直接閲覧のため、浦安版の本文と行徳側伝承を同一本文とは断定しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-sosa-kappa-shomon-matsu",
+      "status": "draft",
+      "title": "河童の証文松",
+      "title_normalized": "河童の証文松",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "匝瑳市吉崎・新堀渕・宝珠院に結び付く河童伝承。河童の証文をめぐる話として複数の郷土資料に収録されている。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-SOUSA"
+        ]
+      },
+      "story_summary": "河童が宝珠院のお坊さんに懲らしめられ、証文を残したという話が『河童の証文松』として伝えられている。千葉県立図書館の民話索引では吉崎地区、新堀渕、宝珠院が関連地点として挙げられている。",
+      "story_content": "河童が宝珠院のお坊さんに懲らしめられ、証文を残したという話が『河童の証文松』として伝えられている。千葉県立図書館の民話索引では吉崎地区、新堀渕、宝珠院が関連地点として挙げられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": null,
+        "municipality": "匝瑳市",
+        "area_name": "吉崎地区"
+      },
+      "locations": [
+        {
+          "name": "新堀渕・宝珠院",
+          "type": "水辺・寺院",
+          "description": "河童の証文松に関連する伝承地。",
+          "source_ids": [
+            "SRC-CHIBA-LIB-SOUSA"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [],
+      "themes": [
+        "河童",
+        "寺",
+        "渕",
+        "証文"
+      ],
+      "story_type": [
+        "河童伝承",
+        "寺社縁起・世間話"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-SOUSA",
+          "title": "千葉県の民話 匝瑳市",
+          "publisher": "千葉県立図書館",
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/sousa.html",
+          "relevant_section": "河童の証文・河童の証文松",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "全国展開フェーズで、公開されている公的図書館・博物館または日文研資料から確認できる代表的伝承として登録。後段で本文・由来・現地情報を深掘りする。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-tateyama-susaki-funayuurei",
+      "status": "draft",
+      "title": "館山・洲崎の船幽霊と舟歌",
+      "title_normalized": "館山・洲崎の船幽霊と舟歌",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "安房国洲崎には潮の流れが鋭く、船が入ると逃れにくい場所があるとされ、船幽霊や難船した亡霊がその潮路をやって来て洲崎で止まり、恨めしげな舟歌を歌うという伝承が記録されている。",
+        "based_on_source_ids": [
+          "chiba-tateyama-susaki-funayuurei-src"
+        ]
+      },
+      "story_summary": "船幽霊や難破船の亡霊が潮路を進んで洲崎へ来て、そこで止まり、恨めしげな舟歌を歌うと語られた。",
+      "story_content": "藤沢衛彦「海から呼びかける怪異」に記録された安房国洲崎の伝承。洲崎には潮の流れが鋭く、船がひとたび入ると逃げられない場所があるとされた。船幽霊や難船した亡霊たちはその潮路をやって来るが、洲崎で止まり、恨めしげな舟歌を歌うという。海流の危険と海難の記憶が怪異の語りに結び付いた例として登録する。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "安房",
+        "municipality": "館山市",
+        "area_name": "洲崎"
+      },
+      "locations": [
+        {
+          "name": "洲崎",
+          "type": "岬・海域",
+          "description": "船幽霊と舟歌の伝承が記録された海域。危険な潮流の具体的な範囲は航海資料で別途確認する。",
+          "source_ids": [
+            "chiba-tateyama-susaki-funayuurei-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "船幽霊",
+          "type": "伝承存在",
+          "description": "難船した亡霊と結び付けられ、洲崎で舟歌を歌うとされた。",
+          "source_ids": [
+            "chiba-tateyama-susaki-funayuurei-src"
+          ]
+        },
+        {
+          "name": "難船した亡霊",
+          "type": "伝承存在",
+          "description": "潮路をたどって洲崎に現れると語られた。",
+          "source_ids": [
+            "chiba-tateyama-susaki-funayuurei-src"
+          ]
+        }
+      ],
+      "themes": [
+        "船幽霊",
+        "舟歌",
+        "海難",
+        "潮流",
+        "洲崎"
+      ],
+      "story_type": [
+        "海の怪異",
+        "船幽霊伝承",
+        "海難伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "hub-motif-sea-bozu-traditions",
+          "relationship": "related_motif"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "chiba-tateyama-susaki-funayuurei-src",
+          "title": "海から呼びかける怪異",
+          "publisher": "日本伝説学会大鐙閣（『伝説』1巻4号）",
+          "publication_date": "1926-09-01",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1380005",
+          "relevant_section": "掲載頁37–38",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。現地の海域を訪れる場合は、伝承紹介と実際の航行上の危険情報を混同しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-yachiyo-fox-fish-smell-lost-road",
+      "status": "draft",
+      "title": "八千代・魚の匂いに寄ってきた狐と迷い道",
+      "title_normalized": "八千代・魚の匂いに寄ってきた狐と迷い道",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "千葉県八千代市勝田の伝承。夜遅く魚を持って帰る人に、その匂いにつられて狐が寄ってきて化かした。帰り道が分からなくなり、同じ場所をぐるぐる回っていたという。",
+        "based_on_source_ids": [
+          "chiba-yachiyo-fox-fish-smell-lost-road-src"
+        ]
+      },
+      "story_summary": "魚を持って夜道を帰る人が、匂いにつられて来た狐に化かされ、同じ場所を回り続けた話。",
+      "story_content": "都留文科大学民俗学研究会による『勝田の民俗―千葉県八千代市勝田』に記録された伝承。夜遅く魚を持って帰っていると、その匂いで狐が寄ってきて人を化かし、家へ帰る道が分からなくなって同じところをぐるぐる回っていたという。食べ物の匂いが狐を引き寄せるきっかけとして語られている点を記録する。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総",
+        "municipality": "八千代市",
+        "area_name": "勝田"
+      },
+      "locations": [
+        {
+          "name": "夜道",
+          "type": "道",
+          "description": "魚を持って帰る人が道に迷い、同じ場所を回ったとされる。",
+          "source_ids": [
+            "chiba-yachiyo-fox-fish-smell-lost-road-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "魚を持って帰る人",
+          "type": "人間",
+          "description": "夜遅く魚を持って帰る途中、狐に化かされた。",
+          "source_ids": [
+            "chiba-yachiyo-fox-fish-smell-lost-road-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "魚の匂いにつられて現れ、人を化かして帰路を分からなくさせた。",
+          "source_ids": [
+            "chiba-yachiyo-fox-fish-smell-lost-road-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "魚",
+        "匂い",
+        "迷い道",
+        "夜道"
+      ],
+      "story_type": [
+        "狐の化かし譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "chiba-yachiyo-fox-fish-smell-lost-road-src",
+          "title": "Ⅷ口承文芸 §3世間話",
+          "publisher": "都留文科大学民俗学研究会（『勝田の民俗―千葉県八千代市勝田』通巻8号）",
+          "publication_date": "1983-02-11",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1310104",
+          "relevant_section": "掲載頁57",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-yachiyo-kappa-katsuta",
+      "status": "draft",
+      "title": "勝田の河童",
+      "title_normalized": "勝田の河童",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "八千代市勝田の民俗資料に記録された河童伝承。深い川で泳いだり遊んだりしていると河童が現れて悪さをすると語られている。",
+        "based_on_source_ids": [
+          "SRC-YOUKAI-1310111"
+        ]
+      },
+      "story_summary": "勝田では、川の深いところで泳いだり遊んだりしていると河童が出てきて悪さをするという世間話が記録されている。",
+      "story_content": "勝田では、川の深いところで泳いだり遊んだりしていると河童が出てきて悪さをするという世間話が記録されている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": null,
+        "municipality": "八千代市",
+        "area_name": "勝田"
+      },
+      "locations": [
+        {
+          "name": "勝田の川",
+          "type": "水辺",
+          "description": "河童が現れるとされた川の深み。",
+          "source_ids": [
+            "SRC-YOUKAI-1310111"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [],
+      "themes": [
+        "河童",
+        "川",
+        "子ども",
+        "水難"
+      ],
+      "story_type": [
+        "河童伝承",
+        "世間話"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-YOUKAI-1310111",
+          "title": "河童（勝田の民俗 千葉県八千代市勝田）",
+          "publisher": "国際日本文化研究センター",
+          "publication_date": "1983",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/YoukaiCard/1310111.html",
+          "relevant_section": "地域・要約",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "全国展開フェーズで、公開されている公的図書館・博物館または日文研資料から確認できる代表的伝承として登録。後段で本文・由来・現地情報を深掘りする。"
+    }
+  ]
+}

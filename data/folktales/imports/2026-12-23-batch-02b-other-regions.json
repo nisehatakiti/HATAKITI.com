@@ -1,0 +1,6004 @@
+{
+  "records": [
+    {
+      "schema_version": "1.0",
+      "record_id": "aichi-inuyama-fox-circling-same-place",
+      "status": "draft",
+      "title": "犬山・狐に同じ場所を歩かされる",
+      "title_normalized": "犬山・狐に同じ場所を歩かされる",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "愛知県犬山市今井の口承文芸記録。狐は人を化かして、同じ場所をぐるぐる歩かせ、家へ帰れなくするといわれていた。",
+        "based_on_source_ids": [
+          "aichi-inuyama-fox-circling-same-place-src"
+        ]
+      },
+      "story_summary": "狐が人を化かして同じ場所を回らせ、帰れなくするという短い伝承。",
+      "story_content": "東京女子大学史学科民俗調査団『今井の民俗―愛知県犬山市今井―』に記録された口承文芸。狐は人を化かし、同じところをくるくる歩かせて帰れなくさせるという。千葉県八千代市の魚の匂いに関する話とは、迷い道のモチーフを共有するが、この記録には誘因が記されていないため独立した記録とする。",
+      "region": {
+        "prefecture": "愛知県",
+        "historical_province": "尾張",
+        "municipality": "犬山市",
+        "area_name": "今井"
+      },
+      "locations": [
+        {
+          "name": "道",
+          "type": "道",
+          "description": "狐に化かされた人が同じ場所を歩かされるとされる。具体的な地点は記録されていない。",
+          "source_ids": [
+            "aichi-inuyama-fox-circling-same-place-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "人を同じ場所に歩き回らせ、帰れなくするといわれる。",
+          "source_ids": [
+            "aichi-inuyama-fox-circling-same-place-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "化かし",
+        "迷い道",
+        "反復",
+        "帰宅できない"
+      ],
+      "story_type": [
+        "狐の化かし譚",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "aichi-inuyama-fox-circling-same-place-src",
+          "title": "九 口承文芸",
+          "publisher": "東京女子大学史学科民俗調査団（『今井の民俗―愛知県犬山市今井―』通巻28号）",
+          "publication_date": "1995-09",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1422250",
+          "relevant_section": "掲載頁130",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "短い記録のため、具体的な遭遇や解決方法は追加していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "ehime-ozu-ashi-nashi-tengu-resting-stone",
+      "status": "draft",
+      "title": "足なし天狗の足休めの岩",
+      "title_normalized": "足なし天狗の足休めの岩",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "愛媛県大洲市旧河辺村の伝承では、山の神の祠の左にある大石を「足なし天狗の足休めの岩」と呼ぶ。山で木を切っていた杣が、何度も頭を踏まれるように感じて斧を振ると、天狗の足を切ってしまった。それ以来、足なし天狗として祀られたという。",
+        "based_on_source_ids": [
+          "2366255"
+        ]
+      },
+      "story_summary": "山仕事中に天狗の足を切った杣の話と、足なし天狗の岩の由来。",
+      "story_content": "国学院大学民俗学研究会「愛媛県喜多郡河辺村」に収録された伝承では、山の神の祠の左に大きな石があり、「足なし天狗の足休めの岩」と呼ばれている。杣が山で木を切っていると、何かが頭を何度も踏んだため払いのけたが、それでも続いた。杣があつかましいと思って斧を頭上で振ると、天狗の足を切ってしまったという。杣は無心で行ったため、天狗にも心を読めなかったのだと説明され、その後は足なし天狗として祀られた。天狗は風の神とも伝えられている。",
+      "region": {
+        "prefecture": "愛媛県",
+        "historical_province": "伊予国",
+        "municipality": "大洲市",
+        "area_name": "旧喜多郡河辺村"
+      },
+      "locations": [
+        "山の神の祠",
+        "足なし天狗の足休めの岩"
+      ],
+      "characters": [
+        "杣"
+      ],
+      "beings": [
+        "天狗"
+      ],
+      "themes": [
+        "山の神",
+        "祠と岩",
+        "身体の一部を失う怪異",
+        "樹木伐採"
+      ],
+      "story_type": [
+        "由来譚",
+        "妖怪譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "2366255",
+          "title": "愛媛県喜多郡河辺村",
+          "publisher": "国学院大学民俗学研究会（『民俗採訪』通巻昭和60年度号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2366255",
+          "publication_date": "1986-10-01",
+          "relevant_section": "掲載頁95",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。現在の自治体名は大洲市、旧地名は河辺村として併記。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "ehime-saijo-tengu-felling-tree-invisible",
+      "status": "draft",
+      "title": "西条・天狗の止まり木と見えない倒し木",
+      "title_normalized": "西条・天狗の止まり木と見えない倒し木",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "愛媛県西条市などの伝承。天狗の止まり木を断りなく切ると、木を倒した際に跳ね飛ばされたり、木の下敷きになったりするとされた。また夜中に山が裂けるような音や木が倒れる音がしても、朝になると何も起きていない。これを「天狗の倒し木」と呼んだ。",
+        "based_on_source_ids": [
+          "ehime-saijo-tengu-felling-tree-invisible-src"
+        ]
+      },
+      "story_summary": "天狗の止まり木を無断で切る危険と、夜に聞こえるのに実際には何も倒れていない木の音を語る伝承。",
+      "story_content": "宮本常一「世間師」に記録された愛媛県西条市・上浮穴郡の伝承。天狗の止まり木を断りなく切ると、伐り倒した際に人が跳ね飛ばされたり、木の下敷きになったりするといわれた。また、夜半に山が裂けるような大きな音や、木が倒れる音が聞こえることがあったが、夜が明けて見ると何も起きていなかった。こうした現象は「天狗の倒し木」と呼ばれた。",
+      "region": {
+        "prefecture": "愛媛県",
+        "historical_province": "伊予",
+        "municipality": null,
+        "area_name": "西条市・上浮穴郡"
+      },
+      "locations": [
+        {
+          "name": "天狗の止まり木",
+          "type": "樹木",
+          "description": "天狗が止まる木とされ、無断で切ることが禁忌とされた。",
+          "source_ids": [
+            "ehime-saijo-tengu-felling-tree-invisible-src"
+          ]
+        },
+        {
+          "name": "山林",
+          "type": "山林",
+          "description": "夜中に山が裂ける音や木が倒れる音が聞こえるとされた場所。",
+          "source_ids": [
+            "ehime-saijo-tengu-felling-tree-invisible-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "妖怪",
+          "description": "止まり木を持つとされ、木を無断で切ることや夜間の怪音と結びついている。",
+          "source_ids": [
+            "ehime-saijo-tengu-felling-tree-invisible-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "止まり木",
+        "山林の禁忌",
+        "怪音",
+        "倒し木"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "山の禁忌",
+        "怪音伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "ehime-saijo-tengu-felling-tree-invisible-src",
+          "title": "世間師",
+          "publisher": "未来社（『民話』通巻15号）",
+          "publication_date": "1959-12-10",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2440006",
+          "relevant_section": "掲載頁21",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。市町村名は複数地域を示すため、特定の一地点に絞っていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "ehime-uwajima-umibozu-no-racing",
+      "status": "draft",
+      "title": "宇和島・海坊主の船と競漕してはならない",
+      "title_normalized": "宇和島・海坊主の船と競漕してはならない",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "愛媛県宇和島市の伝承では、海坊主の船には帆柱の滑車（セミ）が付いていないため見分けられるとされ、その船と競漕しても勝ち目がないので競争してはならないという。",
+        "based_on_source_ids": [
+          "ehime-uwajima-umibozu-no-racing-src"
+        ]
+      },
+      "story_summary": "海坊主の船は帆柱の滑車がないことを目印に見分けられ、競漕しても勝てないため、競争を避けるべきだと語られる。",
+      "story_content": "国際日本文化研究センター「怪異・妖怪伝承データベース」に収録された愛媛県宇和島市の記録。海坊主の船には帆柱のセミ（滑車）がついていないので、すぐに見分けられるという。その船と競漕しても勝ち目はないため、競漕してはいけないとされる。記録の中心は、海坊主の姿や船を沈める方法ではなく、船の装備に現れる異常な徴候と、それを見た際に避けるべき行動である。資料要約にない競漕の結果や海坊主の正体は補わない。\n\n演劇的・民俗学的に筋を分解すると、「船具の欠落に気づく（徴候）→海坊主の船だと見分ける（認識）→競漕しない（回避行動）」という短い因果の形を持つ。危険を回避する知恵は、怪異との格闘や撃退ではなく、異常な徴候を見逃さず、勝ち目のない競争に入らないことに置かれている。これは資料要約から導ける構造の整理であり、伝承に記されていない遭遇後の展開を付け足すものではない。",
+      "region": {
+        "prefecture": "愛媛県",
+        "historical_province": "伊予",
+        "municipality": "宇和島市",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "宇和島市沿岸",
+          "type": "伝承地域",
+          "description": "海坊主の船に関する伝承の記録地域。個別の出現地点は資料要約からは特定できない。",
+          "source_ids": [
+            "ehime-uwajima-umibozu-no-racing-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "海坊主",
+          "type": "伝承存在",
+          "description": "帆柱の滑車がない船と結び付けられ、その船と競漕することを避けるよう伝えられる。",
+          "source_ids": [
+            "ehime-uwajima-umibozu-no-racing-src"
+          ]
+        }
+      ],
+      "themes": [
+        "海坊主",
+        "異常な船の特徴",
+        "競漕の禁忌",
+        "海上安全",
+        "徴候による識別",
+        "回避行動の教訓"
+      ],
+      "story_type": [
+        "海の怪異",
+        "禁忌伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-sea-bozu-traditions",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "related_motif"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "ehime-uwajima-umibozu-no-racing-src",
+          "title": "第五章 第三節：二 憑きもの・妖怪伝承",
+          "publisher": "愛媛県（『愛媛県史 民俗上巻』）",
+          "publication_date": "1983-03-31",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C3820086-000",
+          "relevant_section": "掲載頁829",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードC3820086-000に基づく。カード要約に記された船の特徴・競漕の禁忌のみを採録し、他地域の海坊主伝承と混同しない。 既存記述を深掘りし、船具の欠落を徴候、識別を認識、競漕を避けることを行動として整理。出典にない勝負の経過や怪異の正体は補っていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "fukui-wakasa-kuzayemon-tengu-bean-fireproof-house",
+      "status": "draft",
+      "title": "若狭・久左衛門と天狗の豆一粒",
+      "title_normalized": "若狭・久左衛門と天狗の豆一粒",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "福井県若狭町の伝承。手相のよい久左衛門のもとへ天狗が手の筋を借りに来て、礼として豆を一粒置いていった。その後、大火事で近隣が燃えたときも久左衛門の家だけは燃えなかったという。",
+        "based_on_source_ids": [
+          "fukui-wakasa-kuzayemon-tengu-bean-fireproof-house-src"
+        ]
+      },
+      "story_summary": "天狗に手相を貸した礼として豆を一粒もらい、その後の大火事で家が焼け残ったという伝承。",
+      "story_content": "玉岡松一郎「若狭神常小集」に記録された若狭町の伝承。手の筋がよい久左衛門のところへ、天狗が手の筋を借りに来た。天狗は礼として豆を一粒置いていった。ある年に大火事が起き、近隣は燃えたものの、久左衛門の家だけは燃えなかったという。豆と火災回避の関係について詳細な説明は要約にないため、授与と結果の連続として記録する。",
+      "region": {
+        "prefecture": "福井県",
+        "historical_province": "若狭",
+        "municipality": "若狭町",
+        "area_name": "三方郡西田村の伝承"
+      },
+      "locations": [
+        {
+          "name": "久左衛門の家",
+          "type": "家",
+          "description": "天狗から豆を受け取り、大火事の際に焼け残ったとされる家。",
+          "source_ids": [
+            "fukui-wakasa-kuzayemon-tengu-bean-fireproof-house-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "久左衛門",
+          "type": "人間",
+          "description": "手相がよいとされ、天狗に手の筋を貸した礼として豆を一粒受け取った。",
+          "source_ids": [
+            "fukui-wakasa-kuzayemon-tengu-bean-fireproof-house-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "妖怪",
+          "description": "久左衛門から手の筋を借り、礼として豆を一粒置いていった。",
+          "source_ids": [
+            "fukui-wakasa-kuzayemon-tengu-bean-fireproof-house-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "手相",
+        "豆",
+        "火災",
+        "家を守る",
+        "恩返し"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "授与譚",
+        "火伏せ伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "fukui-wakasa-kuzayemon-tengu-bean-fireproof-house-src",
+          "title": "若狭神常小集（三方郡西田村）―十年九月末調査",
+          "publisher": "近畿民俗学会（『近畿民俗』1巻3号）",
+          "publication_date": "1936-06",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0700023",
+          "relevant_section": "掲載頁50",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。豆が火災を防いだと明示されてはいないため、因果関係を断定しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "fukuoka-kappa-severed-hand-bone-setting",
+      "status": "draft",
+      "title": "福岡・河童の手を返して接骨法を習う",
+      "title_normalized": "福岡・河童の手を返して接骨法を習う",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "福岡県の伝承。接骨医が夜に便所へ行くと、尻を撫でる手があったため切り落とした。それは河童の手で、毎夜「手を返せ」と声がする。手を返す代わりに、接骨医は接骨法を習ったという。",
+        "based_on_source_ids": [
+          "fukuoka-kappa-severed-hand-bone-setting-src"
+        ]
+      },
+      "story_summary": "河童の手を切り落とした接骨医が、手を返す代わりに接骨法を教わる話。",
+      "story_content": "中田千畝「河童の妙薬」に記録された福岡県の伝承。接骨医が夜に便所へ行くと、尻をなでまわす手があった。手を切り落とすと河童の手であり、その後、毎夜「手を返せ」という河童の声がした。接骨医は手を返す代わりに接骨法を習ったという。埼玉県熊谷の「傷薬の処方を教わる」伝承とは、同じ文献題名・河童の手を返す構造を持つが、地域と授けられる技術が異なるため別記録として扱う。",
+      "region": {
+        "prefecture": "福岡県",
+        "historical_province": "筑前・筑後・豊前のいずれかは特定不可",
+        "municipality": null,
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "便所",
+          "type": "便所",
+          "description": "接骨医が怪しい手に尻をなでられた場所。",
+          "source_ids": [
+            "fukuoka-kappa-severed-hand-bone-setting-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "接骨医",
+          "type": "人間",
+          "description": "河童の手を切り落とし、返す代わりに接骨法を習った。",
+          "source_ids": [
+            "fukuoka-kappa-severed-hand-bone-setting-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "妖怪",
+          "description": "夜に人の尻をなで、切り落とされた手を返すよう求めた。",
+          "source_ids": [
+            "fukuoka-kappa-severed-hand-bone-setting-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "接骨法",
+        "切られた手",
+        "返礼",
+        "技術の伝授"
+      ],
+      "story_type": [
+        "河童伝承",
+        "知識授与譚",
+        "異類との交渉"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "fukuoka-kappa-severed-hand-bone-setting-src",
+          "title": "河童の妙薬",
+          "publisher": "三元社（『旅と伝説』通巻2号）",
+          "publication_date": "1928-02-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230007",
+          "relevant_section": "掲載頁6",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研個別カードの要約に基づく。市町村名が示されていないため県単位で記録。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "fukushima-minamiaizu-kitsune-hole-stone-mushroom",
+      "status": "draft",
+      "title": "南会津・狐の穴を塞いだ石が大きな茸に見えた話",
+      "title_normalized": "南会津・狐の穴を塞いだ石が大きな茸に見えた話",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "福島県南会津町の伝承。狐の穴に石を投げ入れて塞いだ人が、夕方にマエダケを採りに行くと大きな茸を見つけた。喜んで持ち帰ったが、それは昼間に狐の穴へ投げた石だったという。",
+        "based_on_source_ids": [
+          "fukushima-minamiaizu-kitsune-hole-stone-mushroom-src"
+        ]
+      },
+      "story_summary": "狐の穴を塞いだ石が、夕方には大きな茸に見えたという狐の化かし譚。",
+      "story_content": "野口長義「南会津の民俗（完）」に記録された福島県南会津町の伝承。人が狐の穴へ石を投げ込んで塞いでおいた。夕方、マエダケを採りに出かけると大きな茸があったので喜んで持ち帰ったが、それは昼間に穴へ投げ込んだ石だったという。見慣れた石が茸に見えるという認識の変化を中心に記録する。",
+      "region": {
+        "prefecture": "福島県",
+        "historical_province": "陸奥",
+        "municipality": "南会津町",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "狐の穴",
+          "type": "動物の穴",
+          "description": "石を投げ込んで塞いだとされる狐の穴。",
+          "source_ids": [
+            "fukushima-minamiaizu-kitsune-hole-stone-mushroom-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "石を投げ込んだ人",
+          "type": "人間",
+          "description": "狐の穴を石で塞いだ後、同じ石を茸と見誤って持ち帰った。",
+          "source_ids": [
+            "fukushima-minamiaizu-kitsune-hole-stone-mushroom-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "穴を塞いだ石が茸に見えるという化かしと結びつく。",
+          "source_ids": [
+            "fukushima-minamiaizu-kitsune-hole-stone-mushroom-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "狐の穴",
+        "石",
+        "茸",
+        "見間違い",
+        "化かし"
+      ],
+      "story_type": [
+        "狐の化かし譚",
+        "見間違い譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "fukushima-minamiaizu-kitsune-hole-stone-mushroom-src",
+          "title": "南会津の民俗（完）",
+          "publisher": "三元社（『旅と伝説』11巻5号・通巻125号）",
+          "publication_date": "1938-05-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230662",
+          "relevant_section": "掲載頁72",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。「マエダケ」は資料表記を維持し、茸の種類を推測で特定していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "gifu-kappa-grass-doll-origin",
+      "status": "draft",
+      "title": "岐阜・草人形から生まれた河童",
+      "title_normalized": "岐阜・草人形から生まれた河童",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "岐阜県の伝承として記録された話では、神々が戦をする際、人手不足を補うため草人形に棒を通して兵として用いた。用が済むと水に入り、周囲のものを食べてよいと告げられ、その中に子どもも含まれていたため、河童が子どもにいたずらをするようになったと説明される。",
+        "based_on_source_ids": [
+          "gifu-kappa-grass-doll-origin-src"
+        ]
+      },
+      "story_summary": "神々の戦に使われた草人形が、水に入って子どもも食べてよいと告げられたことを、河童のいたずらの由来として語る話。",
+      "story_content": "柳田国男「河童の話」に収録された岐阜県の記録。神様が戦をするとき、人手不足を補うため草人形を作り、一本の棒を通して手にしたという。用が済むと、水に入ってその辺にあるものを食べるように言われたが、その中には子どもも含まれていた。それが、河童が今もいたずらをする理由だと説明される。これは河童の行動を神々の戦と草人形に結び付ける由来譚であり、河童の姿や水難の具体的な場面を語る話とは異なる。記録上の地域は岐阜県までで、具体的な市町村は特定できない。\n\nこの由来譚では、草人形が神々の戦に使われるという人形・兵士のイメージと、水に入った後の食行動が結び付けられている。河童を水辺の危険から説明するのではなく、神々の行為を起点に「なぜ子どもにいたずらをするのか」を説明する構造である。山鹿の河童が人間に助けを求めて返礼する話や、天竜川流域の竜宮使者が家の繁栄を支える話とは、物語上の役割が異なるため、同じ河童ハブに置きつつ起源譚として区別する。",
+      "region": {
+        "prefecture": "岐阜県",
+        "historical_province": null,
+        "municipality": null,
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [
+        {
+          "name": "神々",
+          "type": "神格",
+          "description": "戦の人手を補うため草人形を用いたとされる。",
+          "source_ids": [
+            "gifu-kappa-grass-doll-origin-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "伝承存在",
+          "description": "草人形が水に入り、子どもも食べてよいと告げられたことに由来すると説明される。",
+          "source_ids": [
+            "gifu-kappa-grass-doll-origin-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童の由来",
+        "草人形",
+        "神々の戦",
+        "子どもの水難",
+        "起源譚",
+        "草人形と兵士",
+        "神々の行為による由来説明",
+        "子どもへのいたずらの理由づけ"
+      ],
+      "story_type": [
+        "妖怪起源譚",
+        "由来譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "gifu-kappa-grass-doll-origin-src",
+          "title": "河童の話",
+          "publisher": "実業之日本社（『日本民俗学』2巻2号）",
+          "publication_date": "1954-09-30",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1710007",
+          "relevant_section": "掲載頁4–5",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード1710007に基づく。草人形→神々の戦→水中での食行動→子どもへのいたずらという説明の連鎖を明確化。地域は岐阜県までの記録にとどめ、具体的な市町村は補わない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "gunma-numata-usunemachi-kama-ryugu-kappa",
+      "status": "draft",
+      "title": "沼田・田釜川の深淵「釜」と河童",
+      "title_normalized": "沼田・田釜川の深淵「釜」と河童",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "群馬県沼田市薄根町を流れる田釜川には、大岩が立ち並ぶ深い淵があり、「釜」と呼ばれている。その一部は竜宮に通じ、河童が住むとも語り継がれている。",
+        "based_on_source_ids": [
+          "gunma-numata-kama-kappa-src"
+        ]
+      },
+      "story_summary": "大岩が並ぶ田釜川の深い淵「釜」の一部は竜宮に通じ、河童が住むと伝えられる。",
+      "story_content": "直江広治「利根川流域における水神信仰」に記録された群馬県沼田市薄根町の伝承。旧薄根村内を流れる田釜川には、大岩が立ち並ぶ深い淵があり、「釜」と呼ばれる。その淵の一部は竜宮に通じ、河童が住むとも語り継がれている。ここで重要なのは、河童が人を襲う具体的な事件ではなく、岩の並ぶ深淵という地形、固有の呼称「釜」、竜宮への接続、河童の居住伝承が一つの場所に重なっている点である。資料要約には河童の行動や目撃談、現在の安全な訪問経路までは記載されていないため、追加していない。\n\n地形と物語の関係を整理すると、この伝承の核は「深い淵」という地形の特異性、「釜」という場所の固有名、竜宮へ通じるという境界性、河童が住むという存在の配置にある。水辺の怪異を単に河童の目撃談として読むよりも、地形に名前を与え、その場所を異界への入口として語る伝承として捉えられる。ただし、この読みは記録された要素の関係を整理したもので、淵の正確な位置や竜宮への経路を示すものではない。",
+      "region": {
+        "prefecture": "群馬県",
+        "historical_province": "上野",
+        "municipality": "沼田市薄根町",
+        "area_name": "田釜川の淵「釜」"
+      },
+      "locations": [
+        {
+          "name": "田釜川の「釜」と呼ばれる淵",
+          "type": "河川・淵",
+          "description": "大岩が立ち並ぶ深い淵。竜宮に通じ、河童が住むとも語られる。正確な現在地・訪問可否は別途確認が必要。",
+          "source_ids": [
+            "gunma-numata-kama-kappa-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "伝承存在",
+          "description": "田釜川の深い淵「釜」に住むとも語られる。",
+          "source_ids": [
+            "gunma-numata-kama-kappa-src"
+          ]
+        },
+        {
+          "name": "竜宮",
+          "type": "水界・異界",
+          "description": "淵の一部が通じているとされる水中の異界。",
+          "source_ids": [
+            "gunma-numata-kama-kappa-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "田釜川",
+        "釜と呼ばれる淵",
+        "竜宮",
+        "水神信仰",
+        "深淵の禁忌",
+        "淵の地名伝承",
+        "竜宮への通路"
+      ],
+      "story_type": [
+        "水辺の伝承",
+        "河童伝承",
+        "異界への入口"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "hub-motif-ryu",
+          "relationship": "related_motif"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "gunma-numata-kama-kappa-src",
+          "title": "利根川流域における水神信仰",
+          "publisher": "九学会連合（開明堂）『人類科学』通巻22号",
+          "publication_date": "1970-03-31",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1130007",
+          "relevant_section": "掲載頁195–196",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード1130007に基づく。記録された地域名・淵の呼称・竜宮との関係のみを採録し、現地地点の精度や河童の具体的行動は推測で補わない。 既存記述を深掘りし、地形・固有地名・異界接続・河童の居住という要素を分けて整理。これは記録内容からの分析であり、実地の位置情報や未記載の事件は追加していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "hamamatsu-tenryu-tengu-forest-lantern-kamikakushi",
+      "status": "draft",
+      "title": "天竜・天狗の森に連なる提灯と神隠し",
+      "title_normalized": "天竜・天狗の森に連なる提灯と神隠し",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "静岡県浜松市天竜区の記録では、天狗の森に赤く少し青みがかった提灯のような光が数珠つなぎに見えることがあり、その近くで考え事や居眠りをするなど気が緩むと、天狗にさらわれるとされた。",
+        "based_on_source_ids": [
+          "hamamatsu-tengu-forest-lantern-src"
+        ]
+      },
+      "story_summary": "天狗の森に連なる提灯のような光が現れ、その近くで気を緩めると天狗にさらわれるとされた伝承。",
+      "story_content": "久谷哲久・斉藤八千代・井上まなみ「伝説」に記録された静岡県浜松市天竜区の伝承。天狗の森には、赤く、少し青みがかった提灯のようなものが数珠つなぎに見えることがある。その近くで考え事をしたり居眠りをしたりするなど、心に隙があると天狗にさらわれるとされた。同じ地域の別カードには、天狗が提灯を持って通り、その火を見ると赤痢や疫痢にかかるという話もある。本記録は、光を見ること自体を病と結び付ける話ではなく、光の近くで注意を失うことが連れ去りにつながる話として区別する。資料要約にない具体的な被害者や帰還の展開は補わない。",
+      "region": {
+        "prefecture": "静岡県",
+        "historical_province": "遠江",
+        "municipality": "浜松市天竜区",
+        "area_name": "天狗の森"
+      },
+      "locations": [
+        {
+          "name": "天狗の森",
+          "type": "伝承地",
+          "description": "提灯状の光が連なって見え、天狗による神隠しが語られる場所。現在の具体的地点は資料要約からは特定できない。",
+          "source_ids": [
+            "hamamatsu-tengu-forest-lantern-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "伝承存在",
+          "description": "森の提灯状の光の近くで気を緩めた者をさらうとされる。",
+          "source_ids": [
+            "hamamatsu-tengu-forest-lantern-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "天狗の森",
+        "提灯状の光",
+        "神隠し",
+        "注意の弛緩",
+        "山林の禁忌"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "神隠し伝承",
+        "禁忌伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "hamamatsu-tengu-forest-lantern-src",
+          "title": "伝説",
+          "publisher": "中京大学郷土研究会『中京民俗』通巻8号",
+          "publication_date": "1971-04-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1260003",
+          "relevant_section": "掲載頁86",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード1260003に基づく。大茂沢の「提灯の火を見ると病になる」カード1260004とは別記録で、前者は光の近くでの神隠し、後者は火を見る禁忌として別々に保持する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "hamamatsu-tenryu-tengu-lantern-disease",
+      "status": "draft",
+      "title": "浜松・天狗の提灯の火と病",
+      "title_normalized": "浜松・天狗の提灯の火と病",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "静岡県浜松市天竜区大茂沢では、天狗が提灯を持って通ることがあり、その提灯の火を見ると赤痢や疫痢にかかると伝えられた。天狗の姿そのものより、提灯の火を見ることが病につながるという警戒が中心の伝承である。",
+        "based_on_source_ids": [
+          "hamamatsu-tenryu-tengu-lantern-src"
+        ]
+      },
+      "story_summary": "天狗が提灯を持って通り、その火を見ると赤痢や疫痢にかかるとされた浜松・大茂沢の伝承。",
+      "story_content": "久谷哲久・斉藤八千代・井上まなみ「伝説」に収録された静岡県浜松市天竜区の記録。大茂沢では、時々天狗が提灯を持って通っていくといい、その提灯の火を見ると赤痢や疫痢にかかるとされた。記録にあるのは、天狗の提灯と病との結び付きであり、提灯が現れる時刻、天狗の姿、病を避ける具体的な方法までは示されていない。したがって、疫病の流行や特定の出来事と直接結び付けることはせず、火を見てはいけないという地域の警戒を伝える話として整理する。\n\n同じ大茂沢の別記録（カード1260003）では、天狗の森に赤く青みがかった提灯状の光が連なって見え、その近くで気を緩めると天狗にさらわれると語られる。本レコードの「火を見ると病になる」という禁忌とは、同じ地域・同じ提灯状の光をめぐりながら、危険の生じる条件が異なる。こちらは光を見ること自体が危険とされるのに対し、別記録では光の近くで注意を失うことが危険とされるため、別々の記録として比較する。\n\nこの伝承の危険条件は、天狗の提灯の火を「見る」ことそのものに置かれている。対して、同じ天竜地域の別記録では、森の提灯状の光の近くで気を緩めたり、うたた寝したりすることと神隠しが結び付けられている。両者は光という共通の目印を持つが、前者は視認と病、後者は注意の緩みと連れ去りという違いがある。したがって、光を見た後に何をしたか、どのような結果が語られるかを比較軸として残し、同一の筋書きには統合しない。",
+      "region": {
+        "prefecture": "静岡県",
+        "historical_province": "遠江",
+        "municipality": "浜松市天竜区",
+        "area_name": "大茂沢"
+      },
+      "locations": [
+        {
+          "name": "大茂沢",
+          "type": "伝承地域",
+          "description": "天狗の提灯と病の伝承が記録された地域。現在の詳細な地点は追加調査対象。",
+          "source_ids": [
+            "hamamatsu-tenryu-tengu-lantern-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "伝承存在",
+          "description": "提灯を持って通り、その火を見ることが病につながるとされた。",
+          "source_ids": [
+            "hamamatsu-tenryu-tengu-lantern-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "提灯",
+        "火を見る禁忌",
+        "疫病",
+        "地域の警戒",
+        "提灯状の光に関する地域内の異伝",
+        "神隠しとの比較",
+        "視認の禁忌",
+        "病の原因説明",
+        "地域内異伝の比較"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "禁忌伝承",
+        "疫病由来・警戒譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "hamamatsu-tenryu-tengu-forest-lantern-kamikakushi",
+          "relationship": "related_local_variant"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "hamamatsu-tenryu-tengu-lantern-src",
+          "title": "伝説",
+          "publisher": "中京大学郷土研究会（『中京民俗』通巻8号）",
+          "publication_date": "1971-04-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1260004",
+          "relevant_section": "掲載頁86",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード1260004に基づく。カード1260003の同地域の天狗の森・提灯状の光・神隠し型と比較し、光を見ること自体を禁忌とする点を明確化。両者を同一話として統合しない。 既存記録をさらに深掘りし、危険の条件を「光を見ること」と明確化。同地域の神隠し型とは共通モチーフと因果の違いを分けて記述。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "ibaraki-hitachi-tengu-woodcutting-sounds-no-fallen-tree",
+      "status": "draft",
+      "title": "日立・天狗の木倒しと山中の怪音",
+      "title_normalized": "日立・天狗の木倒しと山中の怪音",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "茨城県日立市十王町の伝承。炭焼きのため小屋に泊まり込んでいた村人たちが、夜にけたたましい音と小屋の上を飛び立つものを感じ、その後、山奥から木を伐る音や大木が倒れる音を聞いた。翌日確かめても木は倒れておらず、天狗の木倒しだと考えられた。",
+        "based_on_source_ids": [
+          "ibaraki-hitachi-tengu-woodcutting-sounds-no-fallen-tree-src"
+        ]
+      },
+      "story_summary": "山中で木を伐る音や大木が倒れる音がしたのに、翌朝には何も倒れていなかったという天狗の怪音譚。",
+      "story_content": "岩波秀俊「十王町地方」に記録された日立市十王町の伝承。村人たちが炭焼きのため山小屋に泊まり込んでいると、けたたましい音がして小屋の上を飛び立つものがあった。その後、山奥から木を伐るような音や大木が倒れる音が聞こえた。翌日調べても木は倒れておらず、人々は天狗の木倒しだろうと考えたという。音の現象と翌朝の不在を中心に記録する。",
+      "region": {
+        "prefecture": "茨城県",
+        "historical_province": "常陸",
+        "municipality": "日立市十王町",
+        "area_name": "山中の炭焼き小屋"
+      },
+      "locations": [
+        {
+          "name": "山中の炭焼き小屋",
+          "type": "小屋",
+          "description": "炭焼きの村人が泊まり、夜に怪音を聞いた場所。",
+          "source_ids": [
+            "ibaraki-hitachi-tengu-woodcutting-sounds-no-fallen-tree-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "炭焼きの村人たち",
+          "type": "人間",
+          "description": "小屋に泊まり、夜の怪音を聞いた。翌朝に山を調べたが木は倒れていなかった。",
+          "source_ids": [
+            "ibaraki-hitachi-tengu-woodcutting-sounds-no-fallen-tree-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "妖怪",
+          "description": "木を伐る音や大木の倒れる音を起こしたと考えられた。",
+          "source_ids": [
+            "ibaraki-hitachi-tengu-woodcutting-sounds-no-fallen-tree-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "木倒し",
+        "怪音",
+        "炭焼き",
+        "山小屋",
+        "音と実景の食い違い"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "音の怪異"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "ibaraki-hitachi-tengu-woodcutting-sounds-no-fallen-tree-src",
+          "title": "十王町地方",
+          "publisher": "茨城民俗学の会（『茨城の民俗』通巻6号）",
+          "publication_date": "1967-12-24",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0180006",
+          "relevant_section": "掲載頁66–67",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。音がしたことと、実際には木が倒れていなかったことを区別して記録。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "ibaraki-kasumigaura-funayuurei-three-pronged-offshore",
+      "status": "draft",
+      "title": "霞ヶ浦の三叉沖に現れる船幽霊",
+      "title_normalized": "霞ヶ浦の三叉沖に現れる船幽霊",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "茨城県の霞ヶ浦では、雨の夕方に三叉沖を通ると幽霊船が浮かび上がり、「柄杓貸せ」と手を伸ばすという。柄杓を渡すと「幽霊友を呼ぶ」と言いながら船に水を注いで沈めるため、この海域を通る船は底の抜けた柄杓を用意したと伝えられる。",
+        "based_on_source_ids": [
+          "1230148"
+        ]
+      },
+      "story_summary": "雨の夕方、霞ヶ浦の三叉沖で幽霊船が浮かび上がり、船上の者へ柄杓を求める。渡した柄杓で海水を船に注がれて沈められるため、通航する船は底の抜けた柄杓を備えたという、特定の水域と対処具が結び付いた伝承。",
+      "story_content": "小寺融吉「船幽霊」による記録では、雨の夕方に霞ヶ浦の三叉沖を船が通ると、幽霊船が浮かび上がり、手を伸ばして「柄杓貸せ」と求める。柄杓を投げ渡すと、幽霊船は「幽霊友を呼ぶ」と言いながら、その柄杓で船に水を注いで沈めるという。そのため、この水域を通る船は底の抜けた柄杓を用意しているとされる。\n\nこの話では、怪異の出現条件（雨の夕方）、局所的な場所（三叉沖）、要求される物（柄杓）、被害の仕組み（船内への注水）、予防具（底抜け柄杓）がひと続きに語られる。底抜け柄杓は単なるお守りではなく、怪異が悪用する「水を汲む機能」を成立させないための道具として描かれている。なお、三叉沖の現代の位置や名称の継承は、現時点では確定できない。",
+      "region": {
+        "prefecture": "茨城県",
+        "historical_province": "常陸国",
+        "municipality": null,
+        "area_name": "霞ヶ浦・三叉沖"
+      },
+      "locations": [
+        "霞ヶ浦",
+        "三叉沖"
+      ],
+      "characters": [],
+      "beings": [
+        "船幽霊",
+        "幽霊船"
+      ],
+      "themes": [
+        "水難",
+        "底抜け柄杓",
+        "海上の禁忌",
+        "出現条件",
+        "局所的な危険水域",
+        "予防具",
+        "航行の安全"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "1230148",
+          "title": "船幽霊",
+          "publisher": "三元社（『旅と伝説』5巻6号・通巻54号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230148",
+          "publication_date": "1932-06-01",
+          "relevant_section": "掲載頁10",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。霞ヶ浦の「三叉沖」の現代の位置を特定できていないため、自治体名は設定していない。分析では資料本文に記された出現時刻・場所・要求・被害・対処具の連鎖を整理し、伝承の説明を史実として断定していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "ishikawa-hakusan-tengu-abducted-disciple-thirty-three-years",
+      "status": "draft",
+      "title": "白山・天狗にさらわれ弟子となった男の帰還",
+      "title_normalized": "白山・天狗にさらわれ弟子となった男の帰還",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "石川県白山市の天狗伝承。天狗にだまされて連れ去られ、弟子として修行した男が33年目に帰還する。その男が雑木原を燃やす際、畑の周囲を指でなぞる「天狗さんの水縄」を行うと、火がそこから先へ燃え広がらなかったと語られる。",
+        "based_on_source_ids": [
+          "2470002"
+        ]
+      },
+      "story_summary": "天狗に連れ去られて弟子となった男が33年目に帰り、天狗から得たとされる火除けの技を示す伝承。",
+      "story_content": "国際日本文化研究センター「怪異・妖怪伝承データベース」カード2470002に収録された石川県白山市の伝承。男は天狗にだまされて連れて行かれ、弟子となって修行した。33年目に帰ってきた男が雑木原を燃やすとき、「天狗さんの水縄」と呼ばれる方法として、畑の周囲を指で書くと、火は延焼せず、その場所で消えたという。その際、天狗の使者とされる鳶が鳴き、天狗の親方である「ミナカミの旦那」が現れる。\n\n筋の構造は、連れ去りと修行、長期間の不在、帰還後に示される技、天狗側の使者・親方の出現という段階に分かれる。「天狗さんの水縄」は火の広がりを境界線で止める技として語られるが、資料が伝える民俗的な説明であり、実際の防火方法として扱うものではない。カードに記された以上の修行内容や、男がどこで過ごしたかは補わない。",
+      "region": {
+        "prefecture": "石川県",
+        "historical_province": "加賀国",
+        "municipality": "白山市",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "白山市（具体地点不詳）",
+          "type": "伝承地域",
+          "description": "カードには市名が記載されるが、細かな地区・山名は特定できない。",
+          "source_ids": [
+            "2470002"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "天狗にさらわれた男",
+          "role": "天狗の弟子となり、33年目に帰還する人物"
+        },
+        {
+          "name": "ミナカミの旦那",
+          "role": "天狗の親方として語られる存在"
+        }
+      ],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "伝承存在",
+          "description": "男を連れ去って弟子とし、帰還後の火除けの技や鳶の使者と結び付けられる。",
+          "source_ids": [
+            "2470002"
+          ]
+        },
+        {
+          "name": "鳶",
+          "type": "天狗の使者",
+          "description": "男が雑木原を燃やす際に鳴いたと記録される。",
+          "source_ids": [
+            "2470002"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗隠し",
+        "異界での修行",
+        "長期不在と帰還",
+        "火除け",
+        "境界を引く技"
+      ],
+      "story_type": [
+        "神隠し譚",
+        "天狗伝承",
+        "由来・技法伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "2470002",
+          "title": "加賀・能登の天狗伝説考",
+          "author": "小倉学",
+          "publisher": "昔話伝説研究会『昔話伝説研究』通巻2号",
+          "publication_date": "1972-04-30",
+          "relevant_section": "掲載頁19",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2470002",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研カード2470002に基づく。33年、天狗さんの水縄、鳶、ミナカミの旦那の要素を採録。水縄を現実の防火技術として説明せず、具体的な修行場所など未記載情報を補わない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "ishikawa-kanazawa-oni-welcomed-at-setsubun-fortune",
+      "status": "draft",
+      "title": "節分に鬼を迎える富永家",
+      "title_normalized": "節分に鬼を迎える富永家",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "石川県金沢市長町の富永家では、節分に「福は内、鬼は内」と唱えた。節分の夜に鬼が家へ入り込んでから家運がよくなったという話や、金沢大火の際に鬼のような黒い影が笠で火を防いだという伝承が理由として語られた。",
+        "based_on_source_ids": [
+          "0290009"
+        ]
+      },
+      "story_summary": "鬼を追い払うのではなく家に迎え入れることで、家運がよくなったと語る伝承。",
+      "story_content": "長岡博男「通信資料」には、金沢市長町の富永家では節分に「福は内、鬼は内」と唱えていたと記されている。その理由として、昔の節分の夜に鬼が一匹入り込んでから家の身代がよくなったという話と、金沢大火の際に鬼形の黒い影が笠で火を防いでくれたという話が紹介される。同じ記事には疱瘡神に関する別の伝承も記録されているが、本記録では鬼を迎える習俗と家運の由来に焦点を絞る。",
+      "region": {
+        "prefecture": "石川県",
+        "historical_province": "加賀国",
+        "municipality": "金沢市",
+        "area_name": "長町"
+      },
+      "locations": [
+        "富永家"
+      ],
+      "characters": [
+        "富永家の人々"
+      ],
+      "beings": [
+        "鬼"
+      ],
+      "themes": [
+        "節分",
+        "鬼を迎える習俗",
+        "家運",
+        "火災除け"
+      ],
+      "story_type": [
+        "家伝",
+        "由来譚",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-oni",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "0290009",
+          "title": "通信資料",
+          "publisher": "大阪民俗談話会（『大阪民俗談話会々報』通巻3号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0290009",
+          "publication_date": "1940-03-01",
+          "relevant_section": "掲載頁17",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。「鬼は内」と唱える地域・家の個別事例として登録し、一般的な節分習俗と混同しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "ishikawa-nanao-tengu-pine-stump-household-illness",
+      "status": "draft",
+      "title": "天狗の松の根株を踏んで病が続く",
+      "title_normalized": "天狗の松の根株を踏んで病が続く",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "石川県七尾市能登島の伝承では、昭和33年ごろ、家人がたびたび病気になる理由を占ってもらうと、天狗の松を切った祟りだと告げられた。根株が家の入口にあり、出入りのたびに踏んでいたため、小祠を建てて天狗を祀ったという。",
+        "based_on_source_ids": [
+          "2470008"
+        ]
+      },
+      "story_summary": "天狗の松を切った後、根株を踏み続けた家で病人が出たため、天狗を祀ったという伝承。",
+      "story_content": "小倉学「加賀・能登の天狗伝説考」によれば、昭和33年、家の者がよく病気になるので占ってもらったところ、天狗の松を切った祟りだとされた。松の根株は家の入口にあり、人々が出入りするたびに踏んでいたという。そこで小祠を建て、天狗を祀ったと記録されている。病気と祟りの関係は、伝承内での説明として記述する。",
+      "region": {
+        "prefecture": "石川県",
+        "historical_province": "能登国",
+        "municipality": "七尾市",
+        "area_name": "能登島"
+      },
+      "locations": [
+        "天狗の松",
+        "家の入口"
+      ],
+      "characters": [],
+      "beings": [
+        "天狗"
+      ],
+      "themes": [
+        "禁忌",
+        "祟り",
+        "樹木信仰",
+        "鎮祭"
+      ],
+      "story_type": [
+        "祟り譚",
+        "由来譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "2470008",
+          "title": "加賀・能登の天狗伝説考",
+          "publisher": "昔話伝説研究会（『昔話伝説研究』2号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2470008",
+          "publication_date": "1972-04-30",
+          "relevant_section": "掲載頁17",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。現在の市町村名はデータベース記載の七尾市に合わせ、地区名として能登島を記載。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "iwate-ichinoseki-fox-disguised-as-merchant-steals-fish",
+      "status": "draft",
+      "title": "大東・商人に化けた狐が魚を奪う",
+      "title_normalized": "大東・商人に化けた狐が魚を奪う",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "岩手県一関市大東町の伝承。魚を持って帰る途中の人を商人に化けた狐がだまし、魚を取ったという。",
+        "based_on_source_ids": [
+          "iwate-ichinoseki-fox-disguised-as-merchant-steals-fish-src"
+        ]
+      },
+      "story_summary": "魚を持って帰る人が商人に化けた狐にだまされ、魚を奪われる話。",
+      "story_content": "東洋大学民俗研究会『旧中川村の民俗―岩手県東磐井郡大東町旧中川村―』に記録された伝承。魚を持って帰る途中の人を、商人に化けた狐がだまして魚を取ったという。女に化けた狐が魚を奪う同地域の記録とは、化ける姿が異なるため別の事例として記録する。",
+      "region": {
+        "prefecture": "岩手県",
+        "historical_province": "陸中",
+        "municipality": "一関市大東町",
+        "area_name": "旧中川村"
+      },
+      "locations": [
+        {
+          "name": "帰り道",
+          "type": "道",
+          "description": "魚を持って帰る途中で狐に遭遇したとされる。具体的な地点は記録されていない。",
+          "source_ids": [
+            "iwate-ichinoseki-fox-disguised-as-merchant-steals-fish-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "魚を持って帰る人",
+          "type": "人間",
+          "description": "帰宅途中に商人に化けた狐にだまされ、魚を取られた。",
+          "source_ids": [
+            "iwate-ichinoseki-fox-disguised-as-merchant-steals-fish-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "商人に化けて魚を持ち帰る人をだまし、魚を奪った。",
+          "source_ids": [
+            "iwate-ichinoseki-fox-disguised-as-merchant-steals-fish-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "商人への変身",
+        "魚",
+        "詐術",
+        "化かし"
+      ],
+      "story_type": [
+        "狐の化かし譚",
+        "変身譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "iwate-ichinoseki-fox-disguised-as-merchant-steals-fish-src",
+          "title": "九 口承文芸",
+          "publisher": "東洋大学民俗研究会（『旧中川村の民俗―岩手県東磐井郡大東町旧中川村―』昭和47年度号）",
+          "publication_date": "1973-06",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1460520",
+          "relevant_section": "掲載頁287",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。化かしの具体的な会話や経緯は記録されていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "iwate-ichinoseki-fox-woman-steals-carried-fish",
+      "status": "draft",
+      "title": "大東・女に化けた狐が魚を奪う",
+      "title_normalized": "大東・女に化けた狐が魚を奪う",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "岩手県一関市大東町の伝承。魚を担いでいた人が、女に化けた狐に魚を取られたという。",
+        "based_on_source_ids": [
+          "iwate-ichinoseki-fox-woman-steals-carried-fish-src"
+        ]
+      },
+      "story_summary": "魚を運ぶ人が女に化けた狐にだまされ、魚を奪われたという短い伝承。",
+      "story_content": "東洋大学民俗研究会『旧中川村の民俗―岩手県東磐井郡大東町旧中川村―』に記録された伝承。魚を担いでいた人が、女に化けた狐に魚を取られたという。個別カードの要約は短く、女がどのように話しかけたか、魚を取られたと気づいた経緯は記されていないため、詳細は補わずに記録する。",
+      "region": {
+        "prefecture": "岩手県",
+        "historical_province": "陸中",
+        "municipality": "一関市大東町",
+        "area_name": "旧中川村"
+      },
+      "locations": [
+        {
+          "name": "道",
+          "type": "道",
+          "description": "魚を担いだ人が狐に遭遇した場所。詳細な地点は記録されていない。",
+          "source_ids": [
+            "iwate-ichinoseki-fox-woman-steals-carried-fish-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "魚を担いでいた人",
+          "type": "人間",
+          "description": "魚を運んでいる途中、女に化けた狐に魚を取られた。",
+          "source_ids": [
+            "iwate-ichinoseki-fox-woman-steals-carried-fish-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "女の姿に化け、魚を運ぶ人から魚を奪ったとされる。",
+          "source_ids": [
+            "iwate-ichinoseki-fox-woman-steals-carried-fish-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "変身",
+        "魚",
+        "食べ物を奪う",
+        "化かし"
+      ],
+      "story_type": [
+        "狐の化かし譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "iwate-ichinoseki-fox-woman-steals-carried-fish-src",
+          "title": "九 口承文芸",
+          "publisher": "東洋大学民俗研究会（『旧中川村の民俗―岩手県東磐井郡大東町旧中川村―』昭和47年度号）",
+          "publication_date": "1973-06",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1460500",
+          "relevant_section": "掲載頁285",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。短い記録のため、具体的な化かし方は追加していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "iwate-ichinoseki-kitsunebi-autumn-winter-mountain-procession",
+      "status": "draft",
+      "title": "一関・秋から冬に山に見える狐火の行列",
+      "title_normalized": "一関・秋から冬に山に見える狐火の行列",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "岩手県一関市大東町旧中川村の採録では、狐火は秋から冬にかけて山の方に見え、行列を作るが、提灯の明かりとは少し違うと語られる。",
+        "based_on_source_ids": [
+          "1460556"
+        ]
+      },
+      "story_summary": "秋から冬、山の方に提灯とは異なる光の行列が見えるものを狐火とする伝承。",
+      "story_content": "東洋大学民俗研究会『旧中川村の民俗―岩手県東磐井郡大東町旧中川村―』に収録された伝承。話者は小山一夫氏。狐火は秋から冬にかけて山の方に見え、行列を作るが、提灯の明かりとは少し違うと語られている。\n\nこの記録で明示される特徴は、季節（秋から冬）、方向（山の方）、形（行列）、比較対象（提灯の明かりとの違い）である。光の色や発生原因、行列の数・距離などはこのカードの要約には記されていないため、他地域の狐火伝承から補っていない。秋田県横手市の「突然消え、しばらくすると再び現れる」狐火とは、同じ狐火という呼称でも語られる識別点が異なるため、別記録として比較する。\n\n同じ旧中川村の民俗資料に関係するカード1460513では、狐火を「提灯行列」と呼ぶ言い方があると記録される。これは1460556の「提灯の明かりとは少し違う」という観察とは焦点が異なり、一方は呼称・見立て、もう一方は光の識別に関する語りである。近い資料群の事例として関連付けるが、同一の話者・同一の体験とは断定しない。",
+      "region": {
+        "prefecture": "岩手県",
+        "historical_province": "陸中国",
+        "municipality": "一関市",
+        "area_name": "旧中川村（旧東磐井郡大東町）"
+      },
+      "locations": [
+        {
+          "name": "旧中川村の山地（具体地点不詳）",
+          "type": "伝承地域",
+          "description": "山の方に狐火の行列が見えると語られる。個別の山名・観察地点はカードから特定できない。",
+          "source_ids": [
+            "1460556"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "小山一夫",
+          "type": "話者",
+          "description": "資料でこの伝承の話者として記録される。",
+          "source_ids": [
+            "1460556"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐火",
+          "type": "怪異・伝承現象",
+          "description": "秋から冬に山の方に行列を作って見え、提灯の明かりとは少し違うと語られる。",
+          "source_ids": [
+            "1460556"
+          ]
+        }
+      ],
+      "themes": [
+        "狐火",
+        "光の行列",
+        "季節性",
+        "山の怪異",
+        "提灯との比較"
+      ],
+      "story_type": [
+        "怪異目撃譚",
+        "自然現象の伝承的解釈"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "iwate-unknown-area-kitsunebi-lantern-procession-term",
+          "relationship": "related_variant"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "1460556",
+          "title": "九 口承文芸",
+          "author": "東洋大学民俗研究会",
+          "publisher": "東洋大学民俗研究会『旧中川村の民俗―岩手県東磐井郡大東町旧中川村―』昭和47年度号",
+          "publication_date": "1973-06",
+          "informant": "小山一夫",
+          "relevant_section": "掲載頁292",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1460556",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研個別カード1460556に基づく。旧地名の旧中川村・大東町と現行自治体名の一関市を併記。色・原因・行列の規模は出典要約にないため補わず、秋田県横手市の狐火記録と識別特徴を比較する。 2026-10-09追補。カード1460513の検索対象事例に「狐火を提灯行列という言い方もする」とあることを確認。1460556の識別特徴と、呼称としての「提灯行列」を区別して関連付けた。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "iwate-miyako-yamanba-ito-maki-gift",
+      "status": "draft",
+      "title": "宮古・山姥がくれた尽きない糸巻き",
+      "title_normalized": "宮古・山姥がくれた尽きない糸巻き",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "岩手県宮古市の伝承。松月の妻が糸を紡ぐとき、いつも手伝いに来る女がいた。その女は自分が山姥であることを明かし、誰にも話さないように言って糸巻きを与えた。糸は使っても尽きなかったが、妻が夫に秘密を話すと、その夜さらわれ、鍋倉山の穴の前で遺体となって見つかった。村人が穴へ矢を射ると大きな音がし、山姥は消え、骨だけが残ったという。",
+        "based_on_source_ids": [
+          "iwate-miyako-yamanba-ito-maki-gift-src"
+        ]
+      },
+      "story_summary": "山姥から尽きない糸巻きをもらった妻が秘密を破り、山姥の報復を受ける話。",
+      "story_content": "村上辰午郎「宮古町と秋田与次郎稲荷の伝説―四山姥の伝説―」に記録された宮古市の伝承。松月の妻が糸を紡ぐとき、いつも手伝いに来る女がいた。ある日、その女は自分が山姥であることを明かし、他言しないよう告げて糸巻きを渡した。糸巻きはいくら使っても糸が尽きなかったが、妻が夫に話してしまうと、その夜さらわれ、鍋倉山の穴の前に遺体となって横たわっていた。村人が穴へ矢を射ると大きな音がし、山姥は消え失せ、骨だけが残っていたという。贈り物の恩恵と、秘密を守る約束の破綻が結びつく伝承として記録する。",
+      "region": {
+        "prefecture": "岩手県",
+        "historical_province": "陸中",
+        "municipality": "宮古市",
+        "area_name": "鍋倉山"
+      },
+      "locations": [
+        {
+          "name": "松月の家",
+          "type": "家",
+          "description": "山姥が糸紡ぎを手伝い、糸巻きを渡した場所。",
+          "source_ids": [
+            "iwate-miyako-yamanba-ito-maki-gift-src"
+          ]
+        },
+        {
+          "name": "鍋倉山の穴",
+          "type": "洞穴",
+          "description": "妻が遺体となって見つかり、村人が矢を射た場所。",
+          "source_ids": [
+            "iwate-miyako-yamanba-ito-maki-gift-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "松月の妻",
+          "type": "人間",
+          "description": "山姥から尽きない糸巻きを受け取ったが、秘密を夫に話してしまった。",
+          "source_ids": [
+            "iwate-miyako-yamanba-ito-maki-gift-src"
+          ]
+        },
+        {
+          "name": "松月",
+          "type": "人間",
+          "description": "妻が山姥の秘密を打ち明けた相手。",
+          "source_ids": [
+            "iwate-miyako-yamanba-ito-maki-gift-src"
+          ]
+        },
+        {
+          "name": "村人",
+          "type": "人間",
+          "description": "鍋倉山の穴へ矢を射た。",
+          "source_ids": [
+            "iwate-miyako-yamanba-ito-maki-gift-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "山姥",
+          "type": "妖怪",
+          "description": "糸紡ぎを手伝い、尽きない糸巻きを与えるが、秘密が漏れた後に妻をさらったとされる。",
+          "source_ids": [
+            "iwate-miyako-yamanba-ito-maki-gift-src"
+          ]
+        }
+      ],
+      "themes": [
+        "山姥",
+        "糸巻き",
+        "尽きない糸",
+        "秘密",
+        "約束",
+        "報復"
+      ],
+      "story_type": [
+        "山姥伝承",
+        "不思議な宝物譚",
+        "禁忌破り譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-yamanba",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "iwate-miyako-yamanba-ito-maki-gift-src",
+          "title": "宮古町と秋田与次郎稲荷の伝説―四山姥の伝説―",
+          "publisher": "三元社（『旅と伝説』2巻2号・通巻14号）",
+          "publication_date": "1929-02-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1231614",
+          "relevant_section": "掲載頁17",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "iwate-shiwa-ushikata-yamanba-fish-cattle",
+      "status": "draft",
+      "title": "紫波・魚を食べ尽くした山姥と牛方",
+      "title_normalized": "紫波・魚を食べ尽くした山姥と牛方",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "岩手県紫波郡の昔話。牛方が残った魚を山姥に与えたが、山姥は食い足りないと牛まで食べてしまう。逃げた牛方は百姓の家に隠れるが、その家の妻に長持ちへ閉じ込められ、湯を注がれて殺され、金を奪われたという。",
+        "based_on_source_ids": [
+          "iwate-shiwa-ushikata-yamanba-fish-cattle-src"
+        ]
+      },
+      "story_summary": "魚を食べた山姥に牛まで食われた牛方が逃げ込んだ家でも、家人に裏切られる昔話。",
+      "story_content": "関敬吾「牛方山姥の昔話―逃鼠昔話の一類型として―」に記録された『紫波郡昔話』の一話。牛方が残った魚を山姥に与えると、山姥は食い足りないと言って牛まで食べてしまう。牛方は逃げて百姓の家に隠れるが、その家の妻に長持ちへ穴を開けられ、湯を注がれて殺され、金を奪われる。山姥から逃げても安全が得られない構成であり、資料自身も主人公が不幸になる点を珍しいものとしている。",
+      "region": {
+        "prefecture": "岩手県",
+        "historical_province": "陸中",
+        "municipality": "紫波郡",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "山道・山中",
+          "type": "山林",
+          "description": "牛方が山姥に出会ったとされる場所。",
+          "source_ids": [
+            "iwate-shiwa-ushikata-yamanba-fish-cattle-src"
+          ]
+        },
+        {
+          "name": "百姓の家",
+          "type": "家",
+          "description": "逃げ込んだ牛方が家人に殺され、金を奪われた場所。",
+          "source_ids": [
+            "iwate-shiwa-ushikata-yamanba-fish-cattle-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "牛方",
+          "type": "人間",
+          "description": "魚を山姥に与え、牛を食われた後に逃げるが、逃げ込んだ家でも殺される。",
+          "source_ids": [
+            "iwate-shiwa-ushikata-yamanba-fish-cattle-src"
+          ]
+        },
+        {
+          "name": "百姓の家の妻",
+          "type": "人間",
+          "description": "牛方を長持ちに閉じ込め、湯を注いで殺し金を奪った。",
+          "source_ids": [
+            "iwate-shiwa-ushikata-yamanba-fish-cattle-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "山姥",
+          "type": "妖怪",
+          "description": "牛方の魚を食べ尽くし、さらに牛も食べた。",
+          "source_ids": [
+            "iwate-shiwa-ushikata-yamanba-fish-cattle-src"
+          ]
+        }
+      ],
+      "themes": [
+        "山姥",
+        "牛方",
+        "魚",
+        "牛",
+        "逃走",
+        "裏切り"
+      ],
+      "story_type": [
+        "山姥昔話",
+        "逃走譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-yamanba",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "iwate-shiwa-ushikata-yamanba-fish-cattle-src",
+          "title": "牛方山姥の昔話―逃鼠昔話の一類型として―",
+          "publisher": "三元社（『旅と伝説』9巻4号・通巻100号）",
+          "publication_date": "1936-04-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1233103",
+          "relevant_section": "掲載頁182",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。類型研究の一例として、地域伝承と昔話類型の両面を持つ記録。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "iwate-unknown-area-kitsunebi-lantern-procession-term",
+      "status": "draft",
+      "title": "岩手・狐火を「提灯行列」と呼ぶ",
+      "title_normalized": "岩手・狐火を提灯行列と呼ぶ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "1973年の岩手県の採録では、狐火を指して「提灯行列」という言い方もすると記録される。光の色や出現季節の説明ではなく、狐火をどのようなものとして呼び表すかに焦点がある。",
+        "based_on_source_ids": [
+          "iwate-kitsunebi-lantern-procession-term-src"
+        ]
+      },
+      "story_summary": "岩手県の1973年の採録では、狐火のことを「提灯行列」という言い方もするとされる。狐火を灯りの列に見立てる呼称の記録である。",
+      "story_content": "日文研怪異・妖怪伝承データベースの検索対象事例カード1460513には、1973年・岩手県の記録として、呼称「キツネビ，チョウチンギョゥレツ」、表記「狐火，提灯行列」が示され、「狐火のことを指して、提灯行列という言い方もする」と記されている。この記録は、狐火がどの色に見えたか、どの季節に現れるか、どの程度点滅するかといった観察の説明ではなく、狐火を「提灯行列」と呼ぶ言語的な見立てを示す。\n\n同じ1973年の岩手県の別カードには、秋から冬に山の方に行列が見え、提灯の明かりとは少し違うという記録（1460556）や、弓細工集落の山を麓から見た際に提灯とは色が異なるとする記録（1460577）がある。これらは共通して提灯行列のイメージに触れるが、採録内容が異なるため統合しない。呼称、色の違い、季節、目撃地点をそれぞれ独立した情報として保持する。",
+      "region": {
+        "prefecture": "岩手県",
+        "historical_province": null,
+        "municipality": null,
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [],
+      "beings": [
+        {
+          "name": "狐火",
+          "type": "怪異・伝承現象",
+          "description": "「提灯行列」と呼び表されることがある。",
+          "source_ids": [
+            "iwate-kitsunebi-lantern-procession-term-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐火",
+        "提灯行列",
+        "呼称",
+        "見立て"
+      ],
+      "story_type": [
+        "怪異伝承",
+        "呼称伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "iwate-ichinoseki-kitsunebi-autumn-winter-mountain-procession",
+          "relationship": "related_variant"
+        },
+        {
+          "record_id": "iwate-unknown-area-kitsunebi-yumizaiku-procession",
+          "relationship": "related_variant"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "iwate-kitsunebi-lantern-procession-term-src",
+          "title": "狐火，提灯行列",
+          "publisher": "国際日本文化研究センター 怪異・妖怪伝承データベース",
+          "publication_year": 1973,
+          "source_type": "database_simsearch_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=1460513",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "national_expansion_source_detail_pending",
+      "research_notes": "2026-10-09作成。カード1460513の検索対象事例に明記された呼称情報に限定。個別カードの書誌・採録者・自治体の詳細は未確認のため記載せず。カード1460556・1460577とは共通する「行列」表現があるが、同一の証言と断定せず別レコードで保持。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "iwate-unknown-area-kitsunebi-yumizaiku-procession",
+      "status": "draft",
+      "title": "岩手・弓細工集落の山に見える狐火の行列",
+      "title_normalized": "岩手・弓細工集落の山に見える狐火の行列",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "1973年の岩手県の狐火伝承として、弓細工集落の山に狐火の行列が見え、麓から目撃したこと、提灯の光とは色が異なることが記録されている。自治体名や詳細書誌は、参照できた検索対象事例からは確定できない。",
+        "based_on_source_ids": [
+          "iwate-kitsunebi-yumizaiku-src"
+        ]
+      },
+      "story_summary": "狐火は提灯の光とは色が違い、弓細工集落の山を行列しているのを麓から見たことがあるという。光の行列という視覚的特徴に加え、通常の提灯との色の違いが伝承の識別点となっている。",
+      "story_content": "日文研怪異・妖怪伝承データベースのカード1460577を検索対象とする類似事例ページには、1973年の岩手県の記録として「狐火は提灯の光とは色が違う。弓細工集落の山を行列しているのを、麓から見たことがある」と記載されている。この記録では、狐火の存在理由や正体を説明するよりも、目撃場所（集落の山）、観察位置（麓）、見え方（行列）、提灯との色の違いが中心となる。別の岩手県の狐火記録1460556にも季節性と行列の記述があるが、同一の証言とは確認できないため、別レコードとして保持する。\n\n日文研の類似事例一覧では、同じ1973年・岩手県の狐火について、山上に提灯が多数並び明滅する、普通の火より青く見える、枯れ木が青白く光るものだとする説明、狐火を「提灯行列」と呼ぶ例など、複数の異なる語りが並ぶ。これらは検索上の関連例であって、弓細工集落の目撃者が述べた内容と同一とは限らない。そのため、このレコードの本文には「麓から見た行列」「提灯との色の違い」を中心に残し、明滅や原因説明は比較情報としてのみ扱う。",
+      "region": {
+        "prefecture": "岩手県",
+        "historical_province": null,
+        "municipality": null,
+        "area_name": "弓細工集落の山（資料表記）"
+      },
+      "locations": [
+        {
+          "name": "弓細工集落の山",
+          "type": "伝承地（資料表記）",
+          "description": "麓から狐火の行列を見たという記録。現在の自治体・所在地は未確認。",
+          "source_ids": [
+            "iwate-kitsunebi-yumizaiku-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "狐火",
+          "type": "怪異・伝承現象",
+          "description": "提灯の光とは色が異なり、山を行列するように見えたと記録される。",
+          "source_ids": [
+            "iwate-kitsunebi-yumizaiku-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐火",
+        "光の行列",
+        "山",
+        "提灯との比較"
+      ],
+      "story_type": [
+        "怪異伝承",
+        "目撃伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "iwate-ichinoseki-kitsunebi-autumn-winter-mountain-procession",
+          "relationship": "related_variant"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "iwate-kitsunebi-yumizaiku-src",
+          "title": "狐火（検索対象事例：カード1460577）",
+          "publisher": "国際日本文化研究センター 怪異・妖怪伝承データベース",
+          "publication_year": 1973,
+          "source_type": "database_simsearch_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=1460577",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "national_expansion_source_detail_pending",
+      "research_notes": "2026-10-09作成。カード1460577の検索対象事例に明記された伝承要素に限定して記述。個別カード表示の書誌情報・正確な自治体は未確認。1460556と近い要素があるが、証言の同一性が確認できないため統合していない。 2026-10-09追補。日文研のカード1460577の類似事例一覧を確認し、同年・同県に複数の狐火の見え方や説明が記録されることを補足。別の語りを当該記録の証言内容へ混入させないよう明記。\n[2026-12-23 公開テキストから移動] story_content: 弓細工集落の現在の所在地や個別カードの詳細書誌は未確認であり、ここでは補完しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "kagawa-yamanba-golden-rope-children-escape",
+      "status": "draft",
+      "title": "讃岐山村・母に化けた山姥と金の綱",
+      "title_normalized": "讃岐山村・母に化けた山姥と金の綱",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "香川県の山村伝承。母親が買い物に出かけ、留守番をしていた二人の子どものもとへ山姥が母親のふりをしてやって来た。戸を開けてしまった子どもたちは逃げ、天から降りた金の綱を伝って天へ昇る。山姥も追いかけたが、腐れ縄が切れて落ち、石に頭を打って死んだという。",
+        "based_on_source_ids": [
+          "kagawa-yamanba-golden-rope-children-escape-src"
+        ]
+      },
+      "story_summary": "母親に化けた山姥から逃げる子どもたちが、天から降りた金の綱で救われる話。",
+      "story_content": "谷原博信「讃岐山村の伝説と昔話」に記録された香川県の伝承。母親が買い物に出ている間、二人の子どもが留守番をしていると、山姥が母親のふりをして訪れる。子どもたちは戸を開けてしまうが、その後逃げ、天から降りた金の綱を伝って天へ昇った。山姥も追って綱を上るが、腐れ縄が切れて落下し、石に頭を打って死んだという。子どもが危機から逃れる助けと、追跡者が落下する結末を備えた話として記録する。",
+      "region": {
+        "prefecture": "香川県",
+        "historical_province": "讃岐",
+        "municipality": null,
+        "area_name": "讃岐山村"
+      },
+      "locations": [
+        {
+          "name": "子どもたちの家",
+          "type": "家",
+          "description": "母親に化けた山姥が訪れた場所。",
+          "source_ids": [
+            "kagawa-yamanba-golden-rope-children-escape-src"
+          ]
+        },
+        {
+          "name": "天へ続く金の綱",
+          "type": "異界への道",
+          "description": "子どもたちが伝って天へ昇ったとされる綱。",
+          "source_ids": [
+            "kagawa-yamanba-golden-rope-children-escape-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "二人の子ども",
+          "type": "人間",
+          "description": "母親に化けた山姥から逃げ、金の綱で天へ昇った。",
+          "source_ids": [
+            "kagawa-yamanba-golden-rope-children-escape-src"
+          ]
+        },
+        {
+          "name": "母親",
+          "type": "人間",
+          "description": "子どもたちが留守番をしている間に買い物へ出ていた。",
+          "source_ids": [
+            "kagawa-yamanba-golden-rope-children-escape-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "山姥",
+          "type": "妖怪",
+          "description": "母親に化けて子どもたちに近づき、逃げた子どもを追って綱を上るが落下した。",
+          "source_ids": [
+            "kagawa-yamanba-golden-rope-children-escape-src"
+          ]
+        }
+      ],
+      "themes": [
+        "山姥",
+        "変身",
+        "子どもの逃走",
+        "金の綱",
+        "天上",
+        "追跡"
+      ],
+      "story_type": [
+        "山姥昔話",
+        "逃走譚",
+        "異界訪問譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-yamanba",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "kagawa-yamanba-golden-rope-children-escape-src",
+          "title": "讃岐山村の伝説と昔話",
+          "publisher": "山村民俗の会（『あしなか』通巻221号）",
+          "publication_date": "1991-05",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0030392",
+          "relevant_section": "掲載頁1–2",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。地域が県単位のため市町村名は特定していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "kanagawa-sagamihara-kappa-asks-for-fire",
+      "status": "draft",
+      "title": "火を求めに来る子どもの正体は河童",
+      "title_normalized": "火を求めに来る子どもの正体は河童",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "神奈川県相模原市の伝承では、夫が仕事に出て妻が一人で家にいると、見知らぬ可愛い子どもが毎日「火をくれ」と訪ねてくる。夫に相談したところ河童ではないかと言われ、火を渡すと、子どもは謝って逃げたという。",
+        "based_on_source_ids": [
+          "C1450059-000"
+        ]
+      },
+      "story_summary": "夫が不在の家へ、見知らぬ子どもが繰り返し火を求めに来る。夫の助言で河童と疑い、実際に火を渡すと子どもは謝って逃げるという、反復する訪問と試しによって正体が露見する伝承。",
+      "story_content": "神奈川県史の記録によると、夫が仕事に出て妻が一人で家にいると、見慣れない可愛い子どもが訪れ「火をくれ」と言った。妻は子どもには危ないからと断ったが、翌日以降も毎日同じことを求めてくる。妻が夫に相談すると、夫は河童ではないかと考えた。次に来たとき、妻が試しに火を差し出すと、子どもは謝って逃げ出したという。\n\nこの話では、怪異の正体が最初から明かされず、①一人でいる家への訪問、②同じ要求の反復、③家族内での相談、④仮説を確かめる試み、⑤怪異の退散という順序で明らかになる。火を渡す行為がなぜ正体を暴くのか、資料の要約だけでは詳しく説明されていないため、火に対する河童の弱点などを推測で追加しない。物語の中心は、異常な要求をその場で判断せず、経験を共有してから試す点にある。",
+      "region": {
+        "prefecture": "神奈川県",
+        "historical_province": "相模国",
+        "municipality": "相模原市",
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [
+        "夫",
+        "妻",
+        "子どもの姿をした怪異"
+      ],
+      "beings": [
+        "河童"
+      ],
+      "themes": [
+        "火",
+        "正体の見破り",
+        "家への訪問",
+        "反復する要求",
+        "家族内の相談",
+        "試しによる確認"
+      ],
+      "story_type": [
+        "妖怪譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "C1450059-000",
+          "title": "第六編 信仰生活 第三章 俗信 第一節 妖怪・憑きもの",
+          "publisher": "神奈川県（『神奈川県史 各論編5 民俗』）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C1450059-000",
+          "publication_date": "1977-03-31",
+          "relevant_section": "掲載頁807–813",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。記録の要約には具体的な市町村より「相模原市」とあるため、より細かい地名は補っていない。火を渡した後に逃げる理由は資料に明示されないため、河童一般の性質で説明せず、物語の行動順序を整理した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "kanagawa-sagamihara-kawa-tengu-fireball-fish-offering",
+      "status": "draft",
+      "title": "川天狗の火の玉と魚の供え物",
+      "title_normalized": "川天狗の火の玉と魚の供え物",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "神奈川県相模原市の伝承では、夜中に川へ行くと暗闇の中を火の玉が転がってくることがあり、川天狗と呼ばれた。現れたときは河原の石を洗い清め、獲れた魚を供えると消えるという。また、投網をする人影や大勢の声、松明の灯が見えても実際には何もない現象も川天狗の仕業とされた。",
+        "based_on_source_ids": [
+          "C1450062-000"
+        ]
+      },
+      "story_summary": "夜の川の火の玉や、姿の見えない漁人の気配を川天狗とし、魚を供えて鎮める伝承。",
+      "story_content": "『神奈川県史 各論編5 民俗』の「川天狗」には、夜中に川へ行くと、真っ暗な中を火の玉が転がってくることがあり、それを川天狗と呼ぶとある。川天狗が出たときは、河原の石を洗い清め、獲れた魚を供えると消えるという。投網をしていると少し離れた場所でも同じように投網をする者が見える場合や、大勢の声と松明の灯があるように感じられても実際には何もない場合も、川天狗の仕業と説明されている。",
+      "region": {
+        "prefecture": "神奈川県",
+        "historical_province": "相模国",
+        "municipality": "相模原市",
+        "area_name": "旧相州内郷村"
+      },
+      "locations": [
+        "川",
+        "河原"
+      ],
+      "characters": [],
+      "beings": [
+        "川天狗"
+      ],
+      "themes": [
+        "火の玉",
+        "川の怪異",
+        "魚の供え物",
+        "漁の禁忌"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "C1450062-000",
+          "title": "第六編 信仰生活 第三章 俗信 第一節 妖怪・憑きもの",
+          "publisher": "神奈川県（『神奈川県史 各論編5 民俗』）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C1450062-000",
+          "publication_date": "1977-03-31",
+          "relevant_section": "掲載頁808",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。河童が火を求める相模原の伝承とは別の怪異であるため、川天狗として独立記録にした。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "kochi-kuroshio-funayuurei-bottomless-ladle",
+      "status": "draft",
+      "title": "底を抜いた杓を求める船幽霊",
+      "title_normalized": "底を抜いた杓を求める船幽霊",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "高知県幡多郡田ノ口村（現在の黒潮町）の俗信では、船幽霊は船に「杓を貸せ」と求める。底を抜いていない杓を渡すと船内に海水を汲み入れられ、船が沈むと伝えられている。",
+        "based_on_source_ids": [
+          "2260176"
+        ]
+      },
+      "story_summary": "船幽霊に杓を求められたときは、底を抜いた杓を渡さなければならないという海上の俗信。",
+      "story_content": "怪異・妖怪伝承データベースの記録によれば、高知県幡多郡田ノ口村（現在の黒潮町）では、船幽霊は必ず「杓を貸せ」と言うとされた。底を打ち抜いた杓を貸さないと、船中いっぱいに海水を汲み込まれて沈没すると伝えられている。これは、船幽霊への対処法として「水を汲めない道具を渡す」という知恵を伝える話である。\n\nこの型では、怪異の要求に従って普通の杓を渡すことが危険の入口となり、底を抜いた杓を渡すことが対処になる。重要なのは、怪異を追い払うのではなく、要求された道具の機能を無効にして被害を防ぐ点である。日文研の解説では、船幽霊は柄杓を求めて船に水を入れる型とされる一方、「幽霊船」は汽笛・進行方向・船灯など近代的な船の異常として現れる別の型と区別されている。この黒潮町の記録は底抜け杓の対処型として分類し、船体の異常や光の徴候を中心とする幽霊船の記録と同一視しない。",
+      "region": {
+        "prefecture": "高知県",
+        "historical_province": "土佐国",
+        "municipality": "黒潮町",
+        "area_name": "旧幡多郡田ノ口村"
+      },
+      "locations": [],
+      "characters": [],
+      "beings": [
+        "船幽霊"
+      ],
+      "themes": [
+        "海の怪異",
+        "船の安全",
+        "怪異への対処",
+        "道具の機能を無効化する対処",
+        "底抜け杓",
+        "要求への対抗"
+      ],
+      "story_type": [
+        "俗信",
+        "妖怪伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "2260176",
+          "title": "高知県幡多郡田ノ口村下田ノ口の俗信",
+          "publisher": "民俗学会（『民俗学』3巻5号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2260176",
+          "publication_date": "1931-05",
+          "relevant_section": "掲載頁62",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研「怪異・妖怪伝承データベース」の個別カードに基づく。本文中の「阿迦換」は資料記載の表記を踏まえ、要約では一般的な道具名として杓とした。 既存記録を深掘りし、道具を無効化する対処の仕組みと、近代的な船影・船灯の異常を中心とする幽霊船型との分類上の違いを明示。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "kochi-unknown-area-yureisen-bottomless-ladle-glowing-hull",
+      "status": "draft",
+      "title": "高知・幽霊船の船底の光と底抜け杓",
+      "title_normalized": "高知・幽霊船の船底の光と底抜け杓",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "高知県の幽霊船伝承。普段なら出会わない場所で船と行き会うと、それを幽霊船とみなす話があり、船の下半分がない、杓を借りて船を沈める、船底が光るといった複数の語りが記録されている。",
+        "based_on_source_ids": [
+          "kochi-yureisen-1480006"
+        ]
+      },
+      "story_summary": "高知県の聞き書き資料には、通常は船同士が出会わない場所で行き会う船を幽霊船とする語りがあり、船体の下半分が見えない話、杓を借りて船を沈める話、船底が光る話が記録されている。",
+      "story_content": "国際日本文化研究センター「怪異・妖怪伝承データベース」のカード1480006は、高知県の「幽霊船」伝承を収録する。要約によれば、普段は行き会うことのない場所で出会った船を幽霊船とする。関連する語りとして、船の下半分がなかったという話、杓を借りて船を沈める話、船の下が光るという話が挙げられている。\n\nこの記録では、幽霊船の異常さが一つの特徴だけでなく、①出会うはずのない場所で遭遇すること、②船体の見え方が通常と異なること、③道具を介して船を沈める危険、④船底の発光という複数の徴候に分かれている。ただし、資料の要約はこれらを個別の語りとして列挙しており、すべてが同じ出来事に含まれるとは断定できない。また、市町村名や具体的な海域はカードに記載されていないため、地域は高知県までにとどめる。",
+      "region": {
+        "prefecture": "高知県",
+        "historical_province": "土佐",
+        "municipality": null,
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "高知県内（具体地点不詳）",
+          "type": "伝承地域",
+          "description": "資料カードには県名のみが記載され、具体的な市町村・海域は特定できない。",
+          "source_ids": [
+            "kochi-yureisen-1480006"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "幽霊船",
+          "type": "伝承存在",
+          "description": "通常なら出会わない場所で遭遇する船として語られ、船体の下半分がない、船底が光る、杓を借りて船を沈めるといった特徴が記録される。",
+          "source_ids": [
+            "kochi-yureisen-1480006"
+          ]
+        }
+      ],
+      "themes": [
+        "幽霊船",
+        "船体の異常",
+        "船底の発光",
+        "底抜け杓",
+        "海上の危険"
+      ],
+      "story_type": [
+        "海の怪異",
+        "怪異遭遇譚",
+        "禁忌・対処伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "hub-motif-sea-bozu-traditions",
+          "relationship": "related_motif"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "kochi-yureisen-1480006",
+          "title": "海村漁老聞書",
+          "publisher": "土佐民俗学会『土佐民俗』通巻7号",
+          "publication_date": "1964-03-01",
+          "author": "浜田数義",
+          "informant": "野村豊馬",
+          "page": "掲載頁27（論文 pp.25–28）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1480006",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研カード1480006の要約に基づく。高知県より細かな地域は不詳。船体の下半分がない話、杓で船を沈める話、船底が光る話は同一の筋書きと決めつけず、資料が列挙する特徴として分けて記述した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "kumamoto-amakusa-kappa-shibuyasan-yamawaro",
+      "status": "draft",
+      "title": "上天草・シブヤサンの祭祀と山童のことば",
+      "title_normalized": "上天草・シブヤサンの祭祀と山童のことば",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "1985年刊『季刊人類学』掲載の熊本県上天草市龍ヶ岳町の記録。河童の神を「シブヤサン」と呼び、各地区で祀っていること、また「山童」が子どもを脅かす言葉として残っていることが記される。",
+        "based_on_source_ids": [
+          "kumamoto-kappa-shibuyasan-src"
+        ]
+      },
+      "story_summary": "熊本県上天草市龍ヶ岳町では、シブヤサンと呼ばれる河童の神を各地区に祀っている。また「山童」という言葉は、子どもを脅かす言葉として残っていると記録される。",
+      "story_content": "日文研怪異・妖怪伝承データベースのカード0570073「河童，ヤマワロ」は、奥野広隆「山にのぼる河童」（『季刊人類学』16巻1号、1985年）に基づく。地域は熊本県上天草市龍ヶ岳町、掲載箇所は187頁とされる。要約によれば、シブヤサンと呼ばれる河童の神を各地区に祀っている。また、山童という言葉が子どもを脅かす言葉として残っている。これは、河童系の存在が水辺の怪異としてのみ語られるのではなく、地区ごとの祭祀対象として位置付けられる一方、山童という呼称が子どもへの言語的な戒めにも用いられることを示す記録である。カードの要約以上に、祭祀の具体的な手順や脅し文句の文言は確認できないため補っていない。\n\n比較上の注意：同じ熊本県内でも、カード0570088の「セコ」は春秋彼岸の季節移動を記録する一方、本カード0570073はシブヤサンの地区祭祀と「山童」という言葉の残存を記録する。山童・河童系の語彙が重なることだけを理由に同じ存在・同じ話型と断定せず、地域と記録された役割を別々に保つ。",
+      "region": {
+        "prefecture": "熊本県",
+        "historical_province": null,
+        "municipality": "上天草市龍ヶ岳町",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "上天草市龍ヶ岳町",
+          "type": "採録地域",
+          "description": "日文研DBカード0570073に記載された地域。各地区でシブヤサンを祀るとされる。",
+          "source_ids": [
+            "kumamoto-kappa-shibuyasan-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "シブヤサン",
+          "type": "河童の神・祭祀対象",
+          "description": "各地区に祀られていると記録される河童の神。",
+          "source_ids": [
+            "kumamoto-kappa-shibuyasan-src"
+          ]
+        },
+        {
+          "name": "山童",
+          "type": "伝承存在・呼称",
+          "description": "子どもを脅かす言葉として残っていると記録される。",
+          "source_ids": [
+            "kumamoto-kappa-shibuyasan-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "山童",
+        "地域祭祀",
+        "子どもへの戒め",
+        "呼称の残存"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "祭祀伝承",
+        "俗信・言語伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "kumamoto-unknown-area-kappa-yamawaro-seasonal-migration",
+          "relationship": "regional_comparison"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "kumamoto-kappa-shibuyasan-src",
+          "title": "河童，ヤマワロ",
+          "author": "奥野広隆",
+          "work_title": "山にのぼる河童",
+          "publisher": "京都大学人類学研究室・講談社",
+          "publication_date": "1985-03-15",
+          "publication_year": 1985,
+          "volume_issue": "季刊人類学16巻1号",
+          "pages": "168–211",
+          "relevant_section": "187頁",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/YoukaiCard/0570073.html",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "source_verified_national_expansion",
+      "research_notes": "2026-10-09作成。日文研個別カード0570073で書誌・地域・要約を確認。祭祀の細部や「山童」を用いた具体的な文言は、カード要約にないため推測で補わない。 2026-10-09追補。熊本県のカード0570088「セコ」の季節移動型と比較する説明を追加。呼称の近さだけで同一伝承とはせず、祭祀・言語的記憶と季節移動を区別。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "kumamoto-unknown-area-kappa-iron-pond-drowned-search",
+      "status": "draft",
+      "title": "熊本・池に鉄物を埋める河童除けと水死人の捜索",
+      "title_normalized": "熊本・池に鉄物を埋める河童除けと水死人の捜索",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "日文研怪異・妖怪伝承データベースの検索対象事例カード0030492には、新しく池を掘る際、河童が住み着かないよう池底に鉄物を埋めるという伝承と、水死人を探す際に棹の先へ鎌を付けるという方法が記録される。自治体名や詳細書誌は今回確認できていない。",
+        "based_on_source_ids": [
+          "kumamoto-kappa-iron-pond-src"
+        ]
+      },
+      "story_summary": "新しく池を掘るときには、河童が住み着かないよう底に鉄物を埋める。また、水死人が出た場合は棹の先に鎌を付けて探すと、すぐに見つかるという。水辺の危険に対して、河童を遠ざける予防と捜索の方法が語られる。",
+      "story_content": "日文研怪異・妖怪伝承データベースの検索対象事例カード0030492（呼称「カッパ」、1975年、熊本県）には、池を新しく掘る際には底に鉄物を必ず埋めるという伝承が記録されている。河童は鉄を嫌うため、鉄物を埋めることで住み着かなくなると説明される。同じ記録には、水死人が出た場合、棹の先に鎌を付けて探せばすぐに見つかるという方法も含まれる。前者は池を作る段階で行う予防策、後者は水難発生後の捜索方法であり、目的と場面が異なる。どちらも水辺の危険を人間側が道具によって制御しようとする知識として比較できるが、鎌による捜索が河童除けと同じ原理だとは資料に明記されていないため、別要素として記録する。",
+      "region": {
+        "prefecture": "熊本県",
+        "historical_province": null,
+        "municipality": null,
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "伝承存在",
+          "description": "鉄を嫌うため、池底に鉄物を埋めると住み着かないとされる。",
+          "source_ids": [
+            "kumamoto-kappa-iron-pond-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "池",
+        "鉄",
+        "水難",
+        "水死人の捜索",
+        "予防伝承"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "生活知・禁忌",
+        "水難伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "kumamoto-kappa-iron-pond-src",
+          "title": "カッパ（検索対象事例カード0030492）",
+          "publisher": "国際日本文化研究センター 怪異・妖怪伝承データベース",
+          "publication_year": 1975,
+          "source_type": "database_simsearch_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=0030492",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_status": "national_expansion_source_detail_pending",
+      "research_notes": "2026-10-09作成。検索対象事例に記載された要素に限定。自治体・採録者・書誌詳細は未確認のため熊本県レベルに留めた。池への鉄物埋設は河童の定着を防ぐ予防、水死人捜索の鎌は事故後の対応であり、同一の呪術的機序とは断定しない。\n[2026-12-23 公開テキストから移動] story_content: 検索対象事例の自治体名、採録者、掲載文献の詳細は未確認のため補完しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "kumamoto-unknown-area-kappa-yamawaro-seasonal-migration",
+      "status": "draft",
+      "title": "熊本・春彼岸に山から下り秋彼岸に山へ戻る河童",
+      "title_normalized": "熊本・春秋彼岸の河童・山童の季節移動",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "奥野広隆「山にのぼる河童」に収録された熊本県の採録では、「セコ」は春彼岸に山から下りて来て、秋彼岸には川を伝って山へ帰るとされる。河童系の存在の居場所が山と水辺の間で季節により変化する記録だが、カード上の地域は人吉市・上益城郡と複数地域にまたがるため、特定の町村には限定しない。",
+        "based_on_source_ids": [
+          "kumamoto-kappa-yamawaro-season-src"
+        ]
+      },
+      "story_summary": "「セコ」は春彼岸に山から人里・水辺側へ下り、秋彼岸には川を伝って山へ帰ると伝えられる。山と川を往来する時期が春秋彼岸という暦の節目で示されている。",
+      "story_content": "日文研怪異・妖怪伝承データベースのカード0570088「セコ」は、奥野広広「山にのぼる河童」（『季刊人類学』16巻1号、1985年）に収録された熊本県の記録である。要約には、春彼岸に山から降りて来て、秋彼岸に川を伝って山に帰るとある。\n\nこの記録では、移動する存在の呼称は「セコ」とされ、移動時期は春彼岸と秋彼岸で区切られる。宮崎県のカード0640255にある「冬は山、夏は川」という説明と共通して山・川の季節的な居場所を扱うが、移動の時期の示し方は異なる。また、熊本県上天草市龍ヶ岳町のシブヤサン祭祀・山童の記録は、地域の祭祀と子どもへの言葉としての残存に焦点がある。これらを同一の伝承とせず、季節移動、祭祀、呼称の用法という別の軸で比較する。カードの地域欄は人吉市・上益城郡とされ、町村や具体的な川筋は特定できないため補っていない。\n\n熊本県内の比較記録として、八代市日奈久町ではガコ／ガワッパが正月11日に人里へ下り、半夏生に田へ入り、八朔の日に山へ上るという別の暦型が記録される（カード0570095）。本記録の春彼岸・秋彼岸という区切りとは異なるため、同じ年間行動として統合せず、地域ごとの暦と移動経路を比較する。",
+      "region": {
+        "prefecture": "熊本県",
+        "historical_province": null,
+        "municipality": null,
+        "area_name": "人吉市・上益城郡（カードの地域欄）"
+      },
+      "locations": [
+        {
+          "name": "熊本県内（人吉市・上益城郡）",
+          "type": "伝承地域",
+          "description": "日文研DBカードの地域欄は人吉市・上益城郡。特定の町村・川筋は未確認。",
+          "source_ids": [
+            "kumamoto-kappa-yamawaro-season-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "セコ",
+          "type": "河童・山童系の伝承存在",
+          "description": "春彼岸に山から下り、秋彼岸に川を伝って山へ帰ると記録される。",
+          "source_ids": [
+            "kumamoto-kappa-yamawaro-season-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "山童",
+        "セコ",
+        "季節移動",
+        "春彼岸",
+        "秋彼岸",
+        "山と川"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "季節伝承",
+        "山川境界伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "miyazaki-unknown-area-kappa-mountain-river-season",
+          "relationship": "regional_comparison"
+        },
+        {
+          "record_id": "kumamoto-amakusa-kappa-shibuyasan-yamawaro",
+          "relationship": "regional_comparison"
+        },
+        {
+          "record_id": "kumamoto-yatsushiro-kappa-hinagu-seasonal-cycle",
+          "relationship": "regional_comparison"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "kumamoto-kappa-yamawaro-season-src",
+          "title": "セコ",
+          "author": "奥野広隆",
+          "work_title": "山にのぼる河童",
+          "publisher": "京都大学人類学研究室・講談社",
+          "publication_date": "1985-03-15",
+          "publication_year": 1985,
+          "volume_issue": "季刊人類学16巻1号",
+          "pages": "168–211",
+          "relevant_section": "198頁",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0570088",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion_source_verified",
+      "research_notes": "2026-10-09作成。個別カード0570088の呼称・地域欄・掲載頁・要約に基づく。カードの地域欄は人吉市・上益城郡と広く、単一自治体や特定の河川名は推測で追加していない。宮崎県の冬山・夏川型とは移動時期の記述が異なるため、同一記録に統合せず比較リンクを設定。 2026-10-09追補。八代市日奈久町のカード0570095と比較。春秋彼岸型と、正月11日・半夏生・八朔型の違いを明記し、地域別の暦を混同しない方針を追加。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "kumamoto-yatsushiro-kappa-hinagu-seasonal-cycle",
+      "status": "draft",
+      "title": "八代・日奈久のガワッパと季節の節目",
+      "title_normalized": "八代市日奈久町・ガワッパの季節移動",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "1985年刊『季刊人類学』の採録では、日奈久町のガコ／ガワッパは正月11日に人里へ下り、半夏生には田の根ざらいのため田に入り、八朔の日に山へ上るとされる。農事暦や年中行事の節目と、山・人里・田の移動が結び付く記録である。",
+        "based_on_source_ids": [
+          "kumamoto-kappa-hinagu-seasonal-cycle-src"
+        ]
+      },
+      "story_summary": "日奈久町のガコ／ガワッパは正月11日に人里へ下り、半夏生には田の根ざらいのため降りて田に入り、八朔の日に山へ上ると伝えられる。",
+      "story_content": "日文研怪異・妖怪伝承データベースのカード0570095「ガゴ，ガワッパ」は、奥野広隆「山にのぼる河童」（『季刊人類学』16巻1号、1985年）に収録された熊本県八代市日奈久町の記録である。要約によれば、ガコは正月11日に人里に下り、半夏生には田の根ざらいのため降りて来て田に入り河童になり、八朔の日に山へ上る。\n\nこの記録では、山と川だけでなく、人里や田が季節移動の途中に現れる。正月11日、半夏生、八朔という具体的な暦日・節目が移動の時期として挙げられており、農作業（根ざらい）との関係も明記される。熊本県人吉市・上益城郡のカード0570088「セコ」は春彼岸に山から下り、秋彼岸に川を伝って山へ帰るとされるが、日奈久の記録は日付・農事との関係・呼称が異なる別の採録である。これらを同一の年間行動パターンとして合成せず、地域ごとの暦と移動経路を保持する。",
+      "region": {
+        "prefecture": "熊本県",
+        "historical_province": null,
+        "municipality": "八代市",
+        "area_name": "日奈久町"
+      },
+      "locations": [
+        {
+          "name": "日奈久町",
+          "type": "伝承地域",
+          "description": "日文研DBカード0570095の地域欄に記載された熊本県八代市日奈久町。",
+          "source_ids": [
+            "kumamoto-kappa-hinagu-seasonal-cycle-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "ガコ／ガワッパ",
+          "type": "河童・山童系の伝承存在",
+          "description": "正月11日に人里へ下り、半夏生に田へ入り、八朔の日に山へ上ると記録される。",
+          "source_ids": [
+            "kumamoto-kappa-hinagu-seasonal-cycle-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "ガワッパ",
+        "季節移動",
+        "農事暦",
+        "半夏生",
+        "八朔",
+        "田の根ざらい"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "季節伝承",
+        "農耕・年中行事伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "kumamoto-unknown-area-kappa-yamawaro-seasonal-migration",
+          "relationship": "regional_comparison"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "kumamoto-kappa-hinagu-seasonal-cycle-src",
+          "title": "ガゴ，ガワッパ",
+          "author": "奥野広隆",
+          "work_title": "山にのぼる河童",
+          "publisher": "京都大学人類学研究室・講談社",
+          "publication_date": "1985-03-15",
+          "publication_year": 1985,
+          "volume_issue": "季刊人類学16巻1号",
+          "pages": "168–211",
+          "relevant_section": "199頁",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0570095",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion_source_verified",
+      "research_notes": "2026-10-09作成。個別カード0570095の要約と地域・書誌情報に基づく。正月11日、半夏生、八朔という節目と田の根ざらいの関係を記録。別地域の春秋彼岸型と同一の季節移動として合成せず、比較リンクのみ設定。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "mie-taki-kitsune-deep-field-walking",
+      "status": "draft",
+      "title": "多気・着物を頭に載せて田を歩いた狐の化かし",
+      "title_normalized": "多気・着物を頭に載せて田を歩いた狐の化かし",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "三重県多気町の伝承。狐に化かされた人が、着物を頭に載せて「ああ深い、ああ深い」と言いながら田んぼの中を歩いたという。",
+        "based_on_source_ids": [
+          "mie-taki-kitsune-deep-field-walking-src"
+        ]
+      },
+      "story_summary": "狐に化かされた人が、着物を頭に載せて深い田の中を歩いていると思い込んだという話。",
+      "story_content": "『中京民俗』通巻18号「口承文芸」に記録された三重県多気町の伝承。狐に化かされた人は、着物を頭に載せ「ああ深い、ああ深い」と言いながら田んぼの中を歩いていたという。短い要約には化かされた人がどのように正気に戻ったかは記されていないため、結末は補わず、田の深さを誤認する狐の化かし譚として記録する。",
+      "region": {
+        "prefecture": "三重県",
+        "historical_province": "伊勢",
+        "municipality": "多気町",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "田んぼ",
+          "type": "農地",
+          "description": "狐に化かされた人が深い場所だと思い込んで歩いていたとされる場所。",
+          "source_ids": [
+            "mie-taki-kitsune-deep-field-walking-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "狐に化かされた人",
+          "type": "人間",
+          "description": "着物を頭に載せ、「ああ深い」と言いながら田んぼを歩いた。",
+          "source_ids": [
+            "mie-taki-kitsune-deep-field-walking-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "人の認識を惑わせ、田んぼを深い場所のように思わせたとされる。",
+          "source_ids": [
+            "mie-taki-kitsune-deep-field-walking-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "狐に化かされる",
+        "田んぼ",
+        "深さの誤認"
+      ],
+      "story_type": [
+        "狐の化かし譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "mie-taki-kitsune-deep-field-walking-src",
+          "title": "口承文芸",
+          "publisher": "中京大学郷土研究会（『中京民俗』通巻18号）",
+          "publication_date": "1981-08-01",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/YoukaiCard/1260124.html",
+          "relevant_section": "掲載頁153",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。化かしが解けた経緯は要約にないため記載していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "miyagi-watari-kitsune-trickery-witness-account",
+      "status": "draft",
+      "title": "亘理・狐に化かされた人を太鼓で探した話",
+      "title_normalized": "亘理・狐に化かされた人を太鼓で探した話",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "宮城県亘理町の記録。1950年頃、狐に化かされて山道などから帰れなくなる人がいると、集落の人々は鼓や太鼓を鳴らして山中を探し回った。見つかった人の袂や帯には狐の毛がたくさん付いていたという。",
+        "based_on_source_ids": [
+          "miyagi-watari-kitsune-trickery-witness-account-src"
+        ]
+      },
+      "story_summary": "狐に化かされて帰らない人を、集落の人々が鼓や太鼓を鳴らして山中に探しに行ったという実見談。",
+      "story_content": "『宮城縣史 民俗3』「妖怪変化・幽霊：事例篇」に記録された亘理町の実見談。1950年頃、狐に化かされて山道などから帰宅しない人がいると、集落の人々は鼓や太鼓を鳴らしながら山中を探し回った。化かされた人は袂や帯に狐の毛を多く付けて戻ってきたという。記録は個人の体験談と当時の地域の対応を伝えるもので、狐の毛が付いた理由については伝承上の説明として記載する。",
+      "region": {
+        "prefecture": "宮城県",
+        "historical_province": "陸前",
+        "municipality": "亘理町",
+        "area_name": "山道・山中"
+      },
+      "locations": [
+        {
+          "name": "山道・山中",
+          "type": "山道",
+          "description": "狐に化かされた人が帰れなくなり、集落の人々が探し回った場所。",
+          "source_ids": [
+            "miyagi-watari-kitsune-trickery-witness-account-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "捜索する集落の人々",
+          "type": "人間",
+          "description": "鼓や太鼓を鳴らして山中を探し回った。",
+          "source_ids": [
+            "miyagi-watari-kitsune-trickery-witness-account-src"
+          ]
+        },
+        {
+          "name": "狐に化かされた人",
+          "type": "人間",
+          "description": "帰宅できなくなり、戻った際には袂や帯に狐の毛が付いていたとされる。",
+          "source_ids": [
+            "miyagi-watari-kitsune-trickery-witness-account-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "人を化かし、帰路を見失わせたと伝えられる。",
+          "source_ids": [
+            "miyagi-watari-kitsune-trickery-witness-account-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "狐に化かされる",
+        "山道",
+        "太鼓",
+        "捜索",
+        "実見談"
+      ],
+      "story_type": [
+        "狐の化かし譚",
+        "近現代の伝承記録"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "miyagi-watari-kitsune-trickery-witness-account-src",
+          "title": "妖怪変化・幽霊：事例篇",
+          "publisher": "宮城県史刊行会（『宮城縣史 民俗3』21巻）",
+          "publication_date": "1956-10-20",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C0411257-000",
+          "relevant_section": "掲載頁530",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。狐の毛の付着は記録中の伝承内容として記し、因果関係を検証済みの事実とは扱わない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "miyazaki-unknown-area-kappa-mountain-river-season",
+      "status": "draft",
+      "title": "宮崎・山で「おーい」と呼ぶと河童が返事をする",
+      "title_normalized": "宮崎・山で「おーい」と呼ぶと河童が返事をする",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "1916年の宮崎県の採録。山で友人を呼ぶ際は「おーい」ではなく名前を呼ぶようにし、「おーい」と呼ぶと河童が返事をするという。当地では河童は冬は山に棲み、夏は川にいると伝えられている。",
+        "based_on_source_ids": [
+          "miyazaki-kappa-mountain-river-season-src"
+        ]
+      },
+      "story_summary": "山で友人を呼ぶときは必ず相手の名前を呼び、「おーい」とは呼ばない。「おーい」と呼ぶと河童が返事をするという。河童は冬には山に棲み、夏には川にいるとされる。呼びかけの禁忌と季節による居場所の移動が一つの採録に併存する。",
+      "story_content": "日文研怪異・妖怪伝承データベースの検索対象事例カード0640255は、1916年・宮崎県の記録として、山で友人を呼ぶ際は必ず名前を呼び、「おーい」とは呼ばないこと、「おーい」と呼ぶと河童が返事をすることを記す。また、この地方では河童は冬は山に棲み、夏は川にいると伝えられている。\n\nこの記録では、河童の季節的な居場所と、山中での呼びかけ方の禁忌が結び付いている。単に「河童は水辺に出る」という説明では、冬の山という居場所や、呼びかけに返答する存在への警戒が抜け落ちる。日文研の類似事例には、春秋の彼岸を移動時期とする九州各地の記録や、山にいる時は山童系の名で呼ぶ記録もある。ただし、それらは別地域・別採録であり、本記録の詳細として混ぜず、比較の手がかりとして扱う。",
+      "region": {
+        "prefecture": "宮崎県",
+        "historical_province": null,
+        "municipality": null,
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "伝承存在",
+          "description": "冬は山、夏は川にいるとされる。山中での呼びかけをめぐる注意と結び付く。",
+          "source_ids": [
+            "miyazaki-kappa-mountain-river-season-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "山と川",
+        "季節移動",
+        "呼びかけの禁忌"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "季節伝承",
+        "禁忌・戒め"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "miyazaki-kappa-mountain-river-season-src",
+          "title": "カッパ，ヤマ",
+          "author": "柴野未樵",
+          "work_title": "報告",
+          "publisher": "郷土研究",
+          "volume_issue": "4巻3号",
+          "publication_year": 1916,
+          "source_type": "database_simsearch_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=0640255",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "source_detail_verified",
+      "research_notes": "2026-10-09追補。日文研の検索対象事例ページで、1916年・宮崎県、呼称「カッパ，ヤマ」、伝承本文の要点を再確認。個別カード表示ではなく類似事例検索ページに依拠しているため、自治体名と詳細書誌は未確認のまま保持。ページに並ぶ九州各地の類似事例は比較軸としてのみ記述し、本記録の内容に統合していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagano-chikuma-kitsune-new-geta-eyebrow-spit",
+      "status": "draft",
+      "title": "長野・新しい下駄と狐よけの眉唾",
+      "title_normalized": "長野・新しい下駄と狐よけの眉唾",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "長野市・千曲市・埴科郡坂城町の一部に伝わる言い習わし。夜に新しい下駄を履くと狐に化かされるとされ、野原へ行くときは眉毛に唾をつけて毛を固めると狐に化かされないという。狐は眉毛の数で人を化かすとも語られた。",
+        "based_on_source_ids": [
+          "nagano-chikuma-kitsune-new-geta-eyebrow-spit-src"
+        ]
+      },
+      "story_summary": "夜に新しい下駄を履くことを避け、眉毛に唾をつけて狐よけにするという言い習わし。",
+      "story_content": "荒井きい「言ひ慣なし」に記録された長野県の言い習わし。夜に新しい下駄を履くと狐に化かされるといわれた。また、野原へ行くときは眉毛に唾をつけて毛を固めておけば狐に化かされないとされた。狐は眉毛の数によって人を化かすという説明も記録されている。具体的な物語というより、狐に化かされないための禁忌・予防法として扱う。",
+      "region": {
+        "prefecture": "長野県",
+        "historical_province": "信濃",
+        "municipality": "長野市・千曲市・埴科郡坂城町の一部",
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "夜の新しい下駄や眉毛に関する言い習わしの中で、人を化かす存在として語られる。",
+          "source_ids": [
+            "nagano-chikuma-kitsune-new-geta-eyebrow-spit-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "狐よけ",
+        "新しい下駄",
+        "眉毛",
+        "唾",
+        "禁忌"
+      ],
+      "story_type": [
+        "言い習わし",
+        "妖怪回避の習俗"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "nagano-chikuma-kitsune-new-geta-eyebrow-spit-src",
+          "title": "言ひ慣なし",
+          "publisher": "郷土発行所（『郷土』1巻1号）",
+          "publication_date": "1930-10-30",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0610017",
+          "relevant_section": "掲載頁118",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。地域欄はカードに記載された複数地域を保持し、単一の自治体に絞っていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagano-nakano-kitsune-child-sleeping-tree-root",
+      "status": "draft",
+      "title": "中野・狐に化かされ木の根で眠っていた女児",
+      "title_normalized": "中野・狐に化かされ木の根で眠っていた女児",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "長野県中野市の伝承。春の夕暮れ、女児が狐に化かされて姿が見えなくなり、夜中になって家の裏の木の根元で眠っているところを発見された。",
+        "based_on_source_ids": [
+          "nagano-nakano-kitsune-child-sleeping-tree-root-src"
+        ]
+      },
+      "story_summary": "夕暮れに行方が分からなくなった女児が、夜中に家の裏の木の根元で眠っているところを見つけられたという狐の化かし譚。",
+      "story_content": "安間清「狐にばかされた話（完）―長野県下高井郡―」に記録された中野市の伝承。ある春の夕暮れ、女児が狐に化かされて姿が見えなくなった。夜中になって、家の裏の木の根元で眠っているところを発見されたという。資料要約は女児がどのようにしてそこへ行ったか、本人が何を見聞きしたかを詳述していないため、確認できる筋書きに留める。",
+      "region": {
+        "prefecture": "長野県",
+        "historical_province": "信濃",
+        "municipality": "中野市",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "家の裏の木の根元",
+          "type": "木の根元",
+          "description": "行方不明になった女児が夜中に眠っているところを発見された場所。",
+          "source_ids": [
+            "nagano-nakano-kitsune-child-sleeping-tree-root-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "女児",
+          "type": "人間",
+          "description": "春の夕暮れに姿が見えなくなり、夜中に家の裏の木の根元で眠っているところを発見された。",
+          "source_ids": [
+            "nagano-nakano-kitsune-child-sleeping-tree-root-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "女児を化かしたと伝えられる。",
+          "source_ids": [
+            "nagano-nakano-kitsune-child-sleeping-tree-root-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "神隠し",
+        "子ども",
+        "夕暮れ",
+        "眠り"
+      ],
+      "story_type": [
+        "狐の化かし譚",
+        "行方不明譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "nagano-nakano-kitsune-child-sleeping-tree-root-src",
+          "title": "狐にばかされた話（完）―長野県下高井郡―",
+          "publisher": "三元社（『旅と伝説』11巻10号・通巻130号）",
+          "publication_date": "1938-10-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230767",
+          "relevant_section": "掲載頁63",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。行方不明の経緯や女児の証言は要約にないため推測していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagano-nakano-kitsune-girl-disguise-lantern-blow",
+      "status": "draft",
+      "title": "中野・娘に化けた狐と豆ランプ",
+      "title_normalized": "中野・娘に化けた狐と豆ランプ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "長野県中野市の伝承。野原を歩いていた人の前に狐が娘に化けて現れた。男が天秤棒で殴ると娘の姿は消え、実際には自分の豆ランプを殴っていたと気づいた。",
+        "based_on_source_ids": [
+          "nagano-nakano-kitsune-girl-disguise-lantern-blow-src"
+        ]
+      },
+      "story_summary": "娘に見えた狐を天秤棒で殴ったつもりが、自分の豆ランプを殴っていたという化かし譚。",
+      "story_content": "安間清「狐にばかされた話（完）―長野県下高井郡―」に記録された中野市の伝承。野原を歩いていると、狐が娘に化けて現れた。男が天秤棒で殴ると娘の姿は消え、自分が殴っていたのは豆ランプだったと分かったという。見えている相手と実際の対象が食い違う狐の化かしとして記録する。",
+      "region": {
+        "prefecture": "長野県",
+        "historical_province": "信濃",
+        "municipality": "中野市",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "野原",
+          "type": "野原",
+          "description": "歩いていた男の前に、娘に化けた狐が現れた場所。",
+          "source_ids": [
+            "nagano-nakano-kitsune-girl-disguise-lantern-blow-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "男",
+          "type": "人間",
+          "description": "娘に化けた狐を天秤棒で殴ったつもりが、豆ランプを殴っていた。",
+          "source_ids": [
+            "nagano-nakano-kitsune-girl-disguise-lantern-blow-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "娘の姿に化けて男を惑わせた。",
+          "source_ids": [
+            "nagano-nakano-kitsune-girl-disguise-lantern-blow-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "化ける",
+        "娘",
+        "豆ランプ",
+        "幻覚"
+      ],
+      "story_type": [
+        "狐の化かし譚",
+        "正体露見譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "nagano-nakano-kitsune-girl-disguise-lantern-blow-src",
+          "title": "狐にばかされた話（完）―長野県下高井郡―",
+          "publisher": "三元社（『旅と伝説』11巻10号・通巻130号）",
+          "publication_date": "1938-10-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230750",
+          "relevant_section": "掲載頁61",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。男のその後や狐の姿の詳細は資料要約にないため補っていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagano-nakano-kitsune-lantern-jizo-reveals-fox",
+      "status": "draft",
+      "title": "中野・地蔵に化けた狐と提灯",
+      "title_normalized": "中野・地蔵に化けた狐と提灯",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "長野県中野市の伝承。野原に湧く湯に入った人が提灯を持って帰る途中、近所の人がぼんやり立っているのを見かけた。近づくと地蔵で、提灯を後ろへ差し出すと狐が鳴きながら飛び出して藪へ逃げたという。",
+        "based_on_source_ids": [
+          "nagano-nakano-kitsune-lantern-jizo-reveals-fox-src"
+        ]
+      },
+      "story_summary": "地蔵に見えたものの正体が狐だったと分かり、提灯を差し出すと狐が逃げたという話。",
+      "story_content": "安間清「狐にばかされた話（二）」に記録された長野県中野市の伝承。ある人が野原に湧く湯に入って提灯を持って帰っていると、近所の人がぼんやり立っているように見えた。近づくとそれは地蔵であった。提灯を後ろへ差し出したところ、狐が鳴きながら飛び出し、藪の中へ逃げたという。地蔵に見えたものと狐の正体が結びつく話として記録する。",
+      "region": {
+        "prefecture": "長野県",
+        "historical_province": "信濃",
+        "municipality": "中野市",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "野原の湧き湯",
+          "type": "湧泉",
+          "description": "入浴後、提灯を持って帰る人が地蔵に見えるものと出会った場所。",
+          "source_ids": [
+            "nagano-nakano-kitsune-lantern-jizo-reveals-fox-src"
+          ]
+        },
+        {
+          "name": "藪",
+          "type": "藪",
+          "description": "提灯を差し出された狐が逃げ込んだ場所。",
+          "source_ids": [
+            "nagano-nakano-kitsune-lantern-jizo-reveals-fox-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "湯から帰る人",
+          "type": "人間",
+          "description": "提灯を持って帰る途中、地蔵に見えるものに出会った。",
+          "source_ids": [
+            "nagano-nakano-kitsune-lantern-jizo-reveals-fox-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "地蔵に見える姿で人を惑わせたとみられ、提灯を差し出されると鳴きながら逃げた。",
+          "source_ids": [
+            "nagano-nakano-kitsune-lantern-jizo-reveals-fox-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "化ける",
+        "地蔵",
+        "提灯",
+        "湧き湯"
+      ],
+      "story_type": [
+        "狐の化かし譚",
+        "正体露見譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "nagano-nakano-kitsune-lantern-jizo-reveals-fox-src",
+          "title": "狐にばかされた話（二）",
+          "publisher": "三元社（『旅と伝説』11巻9号・通巻129号）",
+          "publication_date": "1938-09-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230716",
+          "relevant_section": "掲載頁50",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。湧き湯の固有名や地蔵の由来は資料要約にないため補っていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagano-okaya-tengu-whooshing-over-mountain-pass",
+      "status": "draft",
+      "title": "岡谷・峠を轟音で飛び過ぎた天狗",
+      "title_normalized": "岡谷・峠を轟音で飛び過ぎた天狗",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "長野県岡谷市の伝承。七、八人が峠で草刈りをしていたところ、空中をすさまじい音を立てて何かが通り過ぎた。通過後、人々はあれは天狗だったのだろうと話し合ったという。",
+        "based_on_source_ids": [
+          "nagano-okaya-tengu-whooshing-over-mountain-pass-src"
+        ]
+      },
+      "story_summary": "峠で草刈りをしていた人々が、空を轟音とともに通り過ぎる何かを天狗と考えた話。",
+      "story_content": "有賀恭一「信濃諏訪の天狗」に記録された岡谷市の伝承。七、八人が峠で草刈りをしていたとき、空中をすさまじい音を立てて通り過ぎるものがあった。何かが通過した後、人々はあれは天狗だと話し合ったという。姿を確認したとは記されていないため、轟音を伴う通過現象を天狗と解釈した伝承として記録する。",
+      "region": {
+        "prefecture": "長野県",
+        "historical_province": "信濃",
+        "municipality": "岡谷市",
+        "area_name": "峠"
+      },
+      "locations": [
+        {
+          "name": "峠",
+          "type": "峠",
+          "description": "草刈りをしていた人々が空中の轟音を聞いた場所。固有名は資料にない。",
+          "source_ids": [
+            "nagano-okaya-tengu-whooshing-over-mountain-pass-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "草刈りをしていた人々",
+          "type": "人間",
+          "description": "七、八人で峠におり、轟音とともに何かが通り過ぎるのを聞いた。",
+          "source_ids": [
+            "nagano-okaya-tengu-whooshing-over-mountain-pass-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "妖怪",
+          "description": "空中を轟音とともに通過した存在として人々に推測された。",
+          "source_ids": [
+            "nagano-okaya-tengu-whooshing-over-mountain-pass-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "轟音",
+        "峠",
+        "草刈り",
+        "姿の見えない怪異"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "音の怪異"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "nagano-okaya-tengu-whooshing-over-mountain-pass-src",
+          "title": "信濃諏訪の天狗",
+          "publisher": "郷土研究社（『郷土研究』7巻1号）",
+          "publication_date": "1933-01-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0640415",
+          "relevant_section": "掲載頁79–80",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。天狗の姿は見えたとされていないため、音による解釈として記録。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagano-yamanouchi-kitsune-manure-pit-hot-spring",
+      "status": "draft",
+      "title": "山ノ内・肥溜めを温泉と思わされた狐の話",
+      "title_normalized": "山ノ内・肥溜めを温泉と思わされた狐の話",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "長野県下高井郡山ノ内町の伝承。田舎の女性が狐に化かされ、田んぼの肥料溜まりに入って温泉のように気持ちよく感じていたという。",
+        "based_on_source_ids": [
+          "nagano-yamanouchi-kitsune-manure-pit-hot-spring-src"
+        ]
+      },
+      "story_summary": "狐に化かされた女性が、田の肥料溜まりを温泉と思い込んで入っていたという話。",
+      "story_content": "安間清「狐にばかされた話（二）」に記録された長野県下高井郡山ノ内町の伝承。田舎の女性が狐に化かされ、田んぼの肥料溜まりに入り、温泉のように気持ちよく感じていたという。資料の要約には、女性がどのように正気に戻ったかは記されていないため、結末は補わず記録する。狐が日常の場所の感覚を別のものに変えてしまう「化かし」の例である。",
+      "region": {
+        "prefecture": "長野県",
+        "historical_province": "信濃",
+        "municipality": "山ノ内町",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "田んぼの肥料溜まり",
+          "type": "農地の設備",
+          "description": "女性が温泉と思い込んで入っていたとされる場所。",
+          "source_ids": [
+            "nagano-yamanouchi-kitsune-manure-pit-hot-spring-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "女性",
+          "type": "人間",
+          "description": "狐に化かされ、肥料溜まりを温泉のように感じていた。",
+          "source_ids": [
+            "nagano-yamanouchi-kitsune-manure-pit-hot-spring-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "女性の感覚を惑わせ、肥料溜まりを温泉のように思わせたとされる。",
+          "source_ids": [
+            "nagano-yamanouchi-kitsune-manure-pit-hot-spring-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "狐に化かされる",
+        "幻覚",
+        "温泉",
+        "農村生活"
+      ],
+      "story_type": [
+        "狐の化かし譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "nagano-yamanouchi-kitsune-manure-pit-hot-spring-src",
+          "title": "狐にばかされた話（二）",
+          "publisher": "三元社（『旅と伝説』11巻9号・通巻129号）",
+          "publication_date": "1938-09-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230713",
+          "relevant_section": "掲載頁50–54",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。正気に戻る過程や後日談は資料要約にないため記載していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagasaki-goto-funayuurei-shiusai-sama-hishaku",
+      "status": "draft",
+      "title": "しゆうさいさまと船幽霊",
+      "title_normalized": "しゆうさいさまと船幽霊",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "長崎県五島市の伝承では、大正11年秋の深夜、漁船の乗組員が萬燈のように明るい汽船を目撃し、船幽霊とされた。また、罪を人に負わせたため淵に沈められた人物の祟りを鎮める神として「しゆうさいさま」を祀り、海上では柄杓を貸せと求めると伝えられている。",
+        "based_on_source_ids": [
+          "1230179"
+        ]
+      },
+      "story_summary": "深夜に目撃された怪しい汽船と、海上で柄杓を求める「しゆうさいさま」の伝承。",
+      "story_content": "櫻田勝徳「船幽霊など」の記録には、長崎県五島市で大正11年秋の午前2時ごろ、雨が降り出した際、漁船の乗組員が萬燈のように灯をつけた汽船を見たという話が収録されている。それは船幽霊とされた。同じ記録では、「しゆうさいさま」は自分の罪を人に負わせたため淵に沈められて死んだ者の祟りを鎮めるために祀られた神と説明され、海に出ると柄杓を貸せと言うとも伝えられる。目撃談と神の由来は同一記事に記載されているが、両者の関係を資料以上に断定しない。",
+      "region": {
+        "prefecture": "長崎県",
+        "historical_province": "肥前国",
+        "municipality": "五島市",
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [
+        "しゆうさいさま"
+      ],
+      "beings": [
+        "船幽霊"
+      ],
+      "themes": [
+        "海の怪異",
+        "祟り",
+        "海上安全"
+      ],
+      "story_type": [
+        "怪異譚",
+        "由来譚",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "1230179",
+          "title": "船幽霊など",
+          "publisher": "三元社（『旅と伝説』5巻8号・通巻56号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230179",
+          "publication_date": "1932-08-01",
+          "relevant_section": "掲載頁25",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。資料の表記「しゆうさいさま」を保持。既存の同誌・同地域の船幽霊記録（1230178）とは別カードで、異なる記述を独立記録として登録。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagasaki-iki-dragon-palace-reed-escape",
+      "status": "draft",
+      "title": "龍宮から授かったはぎわらで海を割る",
+      "title_normalized": "龍宮から授かったはぎわらで海を割る",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "長崎県壱岐市の伝承では、長者原の夫婦が長く龍宮を信仰し、龍宮に招かれて龍王から「はぎわら」を授かった。それを先に立てると海が割れ、家へ帰ることができた。さらに望みを叶える力があったが、龍宮へ返すと得たものをすべて失ったという。",
+        "based_on_source_ids": [
+          "1233085"
+        ]
+      },
+      "story_summary": "龍宮から授かった不思議な「はぎわら」で海を割り、願いを叶える夫婦の話。",
+      "story_content": "山口麻太郎「昔話雑考」に収録された『壱岐国続風土記』由来の話では、長者原に住む夫婦が長年龍宮を信仰していたところ、龍宮へ招かれ、龍王から「はぎわら」を授かった。それを先達にすると海が割れ、すぐに家へ帰り着いた。夫婦はその道具を使って住居や蔵などを願い、望みを叶えたが、はぎわらを龍宮に返すと得たものをすべて失ったとされる。資料の「はぎわら」の具体的な物品・性質は、記録の表記以上に断定しない。",
+      "region": {
+        "prefecture": "長崎県",
+        "historical_province": "壱岐国",
+        "municipality": "壱岐市",
+        "area_name": "長者原"
+      },
+      "locations": [
+        "長者原",
+        "龍宮"
+      ],
+      "characters": [
+        "夫婦",
+        "龍王"
+      ],
+      "beings": [
+        "龍王"
+      ],
+      "themes": [
+        "龍宮訪問",
+        "不思議な道具",
+        "願いの成就",
+        "返還による喪失"
+      ],
+      "story_type": [
+        "異界訪問譚",
+        "宝物譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-ryu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "1233085",
+          "title": "昔話雑考",
+          "publisher": "三元社（『旅と伝説』9巻4号・通巻100号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1233085",
+          "publication_date": "1936-04-01",
+          "relevant_section": "掲載頁175–176",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研「怪異・妖怪伝承データベース」の個別カードに基づく。道具名は資料の表記「はぎわら」を維持し、現代語での正体を推定していない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagasaki-iki-kappa-marriage-loofah-test",
+      "status": "draft",
+      "title": "壱岐・河童の嫁入りと浮かぶ糸瓜",
+      "title_normalized": "壱岐・河童の嫁入りと浮かぶ糸瓜",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "長崎県壱岐市の伝承。旱魃の際、長者が湖の河童に田へ水を入れてくれれば娘を嫁にやると約束する。河童は約束を果たすが、長女と次女は嫁入りを拒み、末娘が向かうことになる。長者は中を空にして水に浮く糸瓜を荷物として持たせ、河童はそれを沈められない娘を嫁に迎えるのをやめたという。",
+        "based_on_source_ids": [
+          "nagasaki-iki-kappa-marriage-loofah-test-src"
+        ]
+      },
+      "story_summary": "旱魃を救う代わりに娘を求めた河童に、長者が浮かぶ糸瓜を持たせて嫁入りを断念させた話。",
+      "story_content": "山口麻太郎「昔話雑考」に記録された壱岐の伝承。旱魃のとき、長者は湖の河童に田へ十分な水を入れてくれれば娘を嫁にやると約束した。河童は水を満たしたが、長女と次女は嫁になることを拒み、末娘が嫁入りに向かうことになった。長者は中身を空にして水に浮く糸瓜を荷物にして持たせた。河童は娘の荷物だから沈めようとしたが沈まず、こんな荷物を持ってくる娘は嫁にいらないとして、嫁入りは成立しなかったという。水の恩恵と婚姻の約束、機転による回避を組み合わせた伝承である。\n\nこの話では、河童との約束が単純に破棄されるのではなく、長者が約束の履行を避けるための条件を作り出す。河童は水を供給するという約束を果たす一方、長者側は娘を差し出すという約束を回避しようとする。浮かぶ糸瓜は、荷物を沈められるかどうかを試す道具となり、河童自身が婚姻を取りやめる結末を生む。河童が糸瓜を沈められない理由や、末娘本人の意思の詳細は資料要約にないため、補って解釈しない。",
+      "region": {
+        "prefecture": "長崎県",
+        "historical_province": "壱岐",
+        "municipality": "壱岐市",
+        "area_name": "湖のほとり"
+      },
+      "locations": [
+        {
+          "name": "湖",
+          "type": "湖",
+          "description": "旱魃の際、河童が水を満たしたとされる場所。固有名は資料要約にない。",
+          "source_ids": [
+            "nagasaki-iki-kappa-marriage-loofah-test-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "長者",
+          "type": "人間",
+          "description": "旱魃を救う代わりに娘を河童へ嫁がせる約束をし、末娘に糸瓜を持たせて機転を働かせた。",
+          "source_ids": [
+            "nagasaki-iki-kappa-marriage-loofah-test-src"
+          ]
+        },
+        {
+          "name": "末娘",
+          "type": "人間",
+          "description": "河童の嫁入りに向かうが、浮かぶ糸瓜を荷物として持たされる。",
+          "source_ids": [
+            "nagasaki-iki-kappa-marriage-loofah-test-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "妖怪",
+          "description": "旱魃を救う代わりに長者の娘を嫁に求める。",
+          "source_ids": [
+            "nagasaki-iki-kappa-marriage-loofah-test-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "旱魃",
+        "水の恩恵",
+        "婚姻の約束",
+        "糸瓜",
+        "機転",
+        "約束の履行と回避",
+        "浮力を利用した機知",
+        "婚姻条件の交渉"
+      ],
+      "story_type": [
+        "河童譚",
+        "婚姻譚",
+        "機知譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "nagasaki-iki-kappa-marriage-loofah-test-src",
+          "title": "昔話雑考",
+          "publisher": "三元社（『旅と伝説』9巻4号・通巻100号）",
+          "publication_date": "1936-04-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1233084",
+          "relevant_section": "掲載頁173–174",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード1233084に基づく。水の供給と婚姻の約束、糸瓜を使った回避の順序を明確化。糸瓜が沈まないことへの河童の反応を超える理由付けは資料にないため追加しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagasaki-shinkamigoto-isoyurei-island-rice-ball",
+      "status": "draft",
+      "title": "島に化ける磯幽霊と握り飯",
+      "title_normalized": "島に化ける磯幽霊と握り飯",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "長崎県新上五島町の有川では、船幽霊を「磯幽霊」と呼び、波が打ち寄せない島の姿になることがあると伝えられる。柄杓を求められたら底を抜いて渡さないと船を沈められる。また、大きなものに化けるよう言うとその姿になり、しつこいときは握り飯を投げるとついてこなくなるという。",
+        "based_on_source_ids": [
+          "2570018"
+        ]
+      },
+      "story_summary": "有川では船幽霊を「磯幽霊」と呼び、波の打ち寄せない島の姿に化ける。底抜け柄杓で沈没を防ぎ、相手の変身を言葉で促すこともでき、しつこい場合には握り飯を投げるという、複数の対処法を持つ海上怪異譚。",
+      "story_content": "桜田勝徳「船幽霊と水死人」には、五島有川では船幽霊を「磯幽霊」と呼ぶと記録されている。磯幽霊はしばしば島の姿になるが、その島には波が打ち寄せず、暗い時でも見えるという。柄杓（アカトリ）を貸せと言われたら底を抜いて貸し、そうしないと船に水を入れられて沈められる。鯨などの大きなものになれと言うとその姿になり、あまりに出てしつこい時には握り飯を投げるとついてこなくなると伝えられている。\n\nこの記録には、①島に見えるが波が打ち寄せないという視覚的な異常、②柄杓による沈没の危険、③相手の姿を言葉で変えさせる応答、④握り飯を用いた追い払い、という異なる要素が同居する。底抜け柄杓は船を守る防御、変身を促す言葉は怪異の姿を操作する対処、握り飯は執拗な接近を断つ手段として、それぞれ別に整理できる。資料にある呼称「磯幽霊」と地域固有の対処法を、他地域の船幽霊型に統合せず保持する。",
+      "region": {
+        "prefecture": "長崎県",
+        "historical_province": "肥前国",
+        "municipality": "新上五島町",
+        "area_name": "有川"
+      },
+      "locations": [
+        "有川沿岸"
+      ],
+      "characters": [],
+      "beings": [
+        "磯幽霊",
+        "船幽霊"
+      ],
+      "themes": [
+        "島に化ける怪異",
+        "底抜け柄杓",
+        "握り飯",
+        "海上安全",
+        "視覚的な異常",
+        "言葉による対処",
+        "追い払い",
+        "海上の判断"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "2570018",
+          "title": "船幽霊と水死人",
+          "publisher": "単美社（『俚俗と民譚』12号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2570018",
+          "publication_date": "1933-05-20",
+          "relevant_section": "掲載頁4",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。長崎県五島市の船幽霊記録とは別の出典・地域表記であり、磯幽霊の変身や握り飯による対処を独立して記録。複数の対処法は同じ効能とみなさず、記録内の役割の違いを分析メモに整理した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nara-nara-city-setsubun-oni-escaped-by-iwashi-holly",
+      "status": "draft",
+      "title": "焼いた鰯と柊を恐れて逃げる鬼",
+      "title_normalized": "焼いた鰯と柊を恐れて逃げる鬼",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "奈良県奈良市の年中行事記録では、節分の夜、鬼は焼いた鰯の臭いに誘われて家へ来るが、柊で目を突かれて逃げるとも、鰯の頭を焼いた悪臭を嫌って逃げるとも伝えられる。",
+        "based_on_source_ids": [
+          "C2910020-000"
+        ]
+      },
+      "story_summary": "節分に焼いた鰯と柊を用いて鬼を遠ざけるという習俗。",
+      "story_content": "『奈良県史12 民俗（上）』の年中行事の記録では、節分の夜に鬼が焼いた鰯の臭いに誘われてやって来るが、柊で目を突かれて逃げるという説明と、鰯の頭を焼いた悪臭を嫌って逃げるという説明が併記されている。鬼の侵入を防ぐために、臭いと棘のある植物を組み合わせる習俗として記録する。",
+      "region": {
+        "prefecture": "奈良県",
+        "historical_province": "大和国",
+        "municipality": "奈良市",
+        "area_name": null
+      },
+      "locations": [
+        "家の戸口"
+      ],
+      "characters": [],
+      "beings": [
+        "鬼"
+      ],
+      "themes": [
+        "節分",
+        "鬼除け",
+        "鰯",
+        "柊"
+      ],
+      "story_type": [
+        "年中行事",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-oni",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "C2910020-000",
+          "title": "第五章 暮しのリズム：第二節 春の行事",
+          "publisher": "名著出版（『奈良県史12 民俗（上）』）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C2910020-000",
+          "publication_date": "1986-10-08",
+          "relevant_section": "掲載頁432",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。記録にある二つの説明を統合して断定せず、異なる説明として残した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "niigata-itoigawa-kappa-written-pledge-aoiumi",
+      "status": "draft",
+      "title": "河童の腕と青海の証文",
+      "title_normalized": "河童の腕と青海の証文",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "新潟県糸魚川市青海の伝承では、馬を青海川で洗っていた家の者が河童の腕をつかまえた。河童が腕を返してほしいと頼んだため、青海の子どもに悪さをしないという証文を持ってこさせて腕を返した。その後、家の垣根に生魚が届けられたが、木の股を鉄かぎに替えると魚は来なくなったという。",
+        "based_on_source_ids": [
+          "C1510253-001"
+        ]
+      },
+      "story_summary": "青海川で捕らえた河童の腕を返す条件として、地域の子どもに悪さをしない証文を求めた話。水難が減ったこと、生魚の贈与、垣根の木の股を鉄かぎに替えると贈り物が止んだことまで続く、契約・報恩・禁忌の伝承。",
+      "story_content": "水沢謙一「第6編 2 第2節 7 河童」によると、清水弥五郎家には河童の証文が伝わっていた。何代か前の当主が馬を青海川で洗っていた際、河童の腕をつかまえた。河童は、両手でつかめば強いが片手ではすぐ抜けると説明し、その夜に腕を返してほしいと頼んだ。家の者は、青海の子どもに悪さをしないという証文を持ってくることを条件に腕を返した。その後、水死人が出なくなり、翌朝から垣根の木の股に生魚が届けられたという。木の股を鉄かぎに替えると魚は来なくなった。資料には、河童が竜宮の乙姫の使いで金物を嫌うという説明も記されている。\n\n話の展開は、①水辺で河童を捕らえる、②身体の一部を返す交渉をする、③地域の子どもを守る約束を文書化する、④水難の減少と魚の贈与が起きる、⑤金物への変更で贈与が途絶える、という複数段階からなる。単なる「河童の恩返し」だけではなく、個人間の交換を地域共同体の安全へつなぐ契約譚として読める。ただし、水難が減った理由や生魚の贈与の意味は、伝承内の説明として扱い、外部の事実として断定しない。",
+      "region": {
+        "prefecture": "新潟県",
+        "historical_province": "越後国",
+        "municipality": "糸魚川市",
+        "area_name": "青海"
+      },
+      "locations": [
+        "青海川",
+        "清水弥五郎家"
+      ],
+      "characters": [
+        "清水弥五郎家の先祖"
+      ],
+      "beings": [
+        "河童"
+      ],
+      "themes": [
+        "証文",
+        "子どもの保護",
+        "河童の腕",
+        "贈り物",
+        "共同体の安全",
+        "文書による契約",
+        "贈与の停止",
+        "金物の禁忌"
+      ],
+      "story_type": [
+        "妖怪譚",
+        "契約譚",
+        "報恩譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "C1510253-001",
+          "title": "第6編 2 第2節 7 河童",
+          "publisher": "新潟県（『新潟県史 資料編22 民俗1』）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C1510253-001",
+          "publication_date": "1982-03-31",
+          "relevant_section": "掲載頁1019–1020",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。証文・魚の贈与・鉄かぎの逸話を同じ資料内の連続した伝承として記録。物語の段階を整理し、伝承上の因果関係と確認可能な事実を区別した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "niigata-nagaoka-tengu-stones-rolling-sound",
+      "status": "draft",
+      "title": "長岡・天狗の投げつぶてと石ころがし",
+      "title_normalized": "長岡・天狗の投げつぶてと石ころがし",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "新潟県長岡市の山で桑摘みや山道歩きをしていると、どこからか石を投げつけるような音がして木々にぱらぱら当たる。しかし石そのものは見えず、「天狗の投げつぶて」と呼ばれた。また山の上から石が転がり落ちるような音がする現象は「天狗の石ころがし」と呼ばれた。",
+        "based_on_source_ids": [
+          "niigata-nagaoka-tengu-stones-rolling-sound-src"
+        ]
+      },
+      "story_summary": "石が木に当たる音や石の転がる音だけが聞こえる山の怪異を、天狗の仕業とした伝承。",
+      "story_content": "水沢謙一『新潟県史 資料編22 民俗1』に記録された長岡市の伝承。山の畑で桑摘みなどをしていたり、山道を歩いたりしていると、どこからか投げた石つぶてが木にぱらぱら当たるような音がする。石そのものは見えず、これを「天狗の投げつぶて」と呼んだ。また、山の上から石が転がり落ちるような音がする現象は「天狗の石ころがし」と呼ばれた。音だけが知覚され、原因となる石を確認できない点に特徴がある。",
+      "region": {
+        "prefecture": "新潟県",
+        "historical_province": "越後",
+        "municipality": "長岡市",
+        "area_name": "山の桑畑・山道"
+      },
+      "locations": [
+        {
+          "name": "山の桑畑",
+          "type": "畑",
+          "description": "桑摘みなどの作業中に石つぶてのような音が聞こえるとされた場所。",
+          "source_ids": [
+            "niigata-nagaoka-tengu-stones-rolling-sound-src"
+          ]
+        },
+        {
+          "name": "山道",
+          "type": "道",
+          "description": "歩行中に石が木に当たる音や石が転がる音が聞こえるとされた。",
+          "source_ids": [
+            "niigata-nagaoka-tengu-stones-rolling-sound-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "妖怪",
+          "description": "見えない石つぶてや石ころがしの音の原因とされた。",
+          "source_ids": [
+            "niigata-nagaoka-tengu-stones-rolling-sound-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "投げつぶて",
+        "石ころがし",
+        "山の怪音",
+        "不可視の音"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "怪音伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "niigata-nagaoka-tengu-stones-rolling-sound-src",
+          "title": "第5編 5 第3節 6 天狗の石ころがし",
+          "publisher": "新潟県（『新潟県史 資料編22 民俗1』）",
+          "publication_date": "1982-03-31",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C1510218-000",
+          "relevant_section": "掲載頁901–902",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。既存の長岡市内の天狗怪音記録とは、現象の内容が異なるため別記録としている。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "niigata-niigata-city-choshiro-osan-foxes-trickster-trap",
+      "status": "draft",
+      "title": "新潟近郊・長四郎狐とおさん狐の化かし合い",
+      "title_normalized": "新潟近郊・長四郎狐とおさん狐の化かし合い",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "新潟市東区の伝承。長四郎狐とおさん狐は、狐や人間に化けてうまく儲けようと相談していた。その計画を知った男は長十郎狐をだますことに成功する。腹を立てた狐が男のところへ行くと好物が置かれており、仕掛けられたひょうたんに引っかかって生け捕りにされたという。",
+        "based_on_source_ids": [
+          "niigata-niigata-city-choshiro-osan-foxes-trickster-trap-src"
+        ]
+      },
+      "story_summary": "人をだまそうとした狐たちの計画を見抜いた男が、逆に狐を罠にかけて捕らえる話。",
+      "story_content": "鏡淵九六郎「新潟近郊の狐を語る」に記録された新潟市東区の伝承。長四郎狐とおさん狐が話し合い、狐や人間に化けてうまく儲けようと計画した。その計画を知った男は長十郎狐をだますことに成功する。腹立たしく思った狐が男のところへ行くと、大好物が置いてあり、仕掛けられていたひょうたんに引っかかって生け捕りにされたという。狐が人を化かすだけでなく、人間側が狐の欲を利用して逆に捕らえる点に特徴がある。",
+      "region": {
+        "prefecture": "新潟県",
+        "historical_province": "越後",
+        "municipality": "新潟市東区",
+        "area_name": "新潟近郊"
+      },
+      "locations": [
+        {
+          "name": "男の家",
+          "type": "家",
+          "description": "狐の好物と罠が用意され、狐が生け捕りにされた場所。",
+          "source_ids": [
+            "niigata-niigata-city-choshiro-osan-foxes-trickster-trap-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "男",
+          "type": "人間",
+          "description": "狐たちの計画を知り、狐をだまして罠にかけた。",
+          "source_ids": [
+            "niigata-niigata-city-choshiro-osan-foxes-trickster-trap-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "長四郎狐",
+          "type": "狐",
+          "description": "おさん狐とともに、人間や狐に化けて利益を得ようと相談した。",
+          "source_ids": [
+            "niigata-niigata-city-choshiro-osan-foxes-trickster-trap-src"
+          ]
+        },
+        {
+          "name": "おさん狐",
+          "type": "狐",
+          "description": "長四郎狐と化かし合いの計画を立てた。",
+          "source_ids": [
+            "niigata-niigata-city-choshiro-osan-foxes-trickster-trap-src"
+          ]
+        },
+        {
+          "name": "長十郎狐",
+          "type": "狐",
+          "description": "男にだまされ、ひょうたんの罠で生け捕りにされた狐。資料要約内では名称表記が長四郎狐と異なるため、同一個体とは断定しない。",
+          "source_ids": [
+            "niigata-niigata-city-choshiro-osan-foxes-trickster-trap-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "化ける",
+        "化かし合い",
+        "知恵比べ",
+        "罠",
+        "ひょうたん"
+      ],
+      "story_type": [
+        "狐の化かし譚",
+        "機知譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "niigata-niigata-city-choshiro-osan-foxes-trickster-trap-src",
+          "title": "新潟近郊の狐を語る",
+          "publisher": "新潟県民俗学会（『高志路』2巻5号・通巻17号）",
+          "publication_date": "1936-05",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0780033",
+          "relevant_section": "掲載頁42–44",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。本文要約に登場する長四郎狐・長十郎狐の表記が異なるため、同一個体と断定しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "niigata-sado-oni-and-the-beans-of-setsubun",
+      "status": "draft",
+      "title": "佐渡を取ろうとした鬼と節分の豆",
+      "title_normalized": "佐渡を取ろうとした鬼と節分の豆",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "新潟県佐渡市金沢村の伝承では、北から来た鬼が佐渡を取ると言うと、金北山大権現は節分の豆から芽が出たら渡すと答えた。豆が芽を出したため、権現は土竜を作って豆を枯らそうとしたが、鬼は猫を作って土竜を捕らえさせた。この話から節分の豆はよく炒らなければならないと説明される。",
+        "based_on_source_ids": [
+          "0640237_001"
+        ]
+      },
+      "story_summary": "鬼と金北山大権現の駆け引きから、節分の豆を炒る習俗の由来を語る伝承。",
+      "story_content": "茅原鐵蔵「佐渡金澤村より」によれば、昔、北から来た鬼が佐渡を取ると言った。金北山大権現は、節分の豆から芽が出たら佐渡を渡そうと応じたが、豆は芽を出した。そこで権現は土竜を作って大豆を枯らそうとしたものの、鬼は猫を作り、土竜を捕まえさせたという。この由来譚は、節分の豆をよく炒る習俗を説明する形で伝えられている。",
+      "region": {
+        "prefecture": "新潟県",
+        "historical_province": "佐渡国",
+        "municipality": "佐渡市",
+        "area_name": "旧金沢村"
+      },
+      "locations": [
+        "金北山"
+      ],
+      "characters": [
+        "金北山大権現"
+      ],
+      "beings": [
+        "鬼"
+      ],
+      "themes": [
+        "節分",
+        "豆まき",
+        "習俗の由来",
+        "鬼との駆け引き"
+      ],
+      "story_type": [
+        "由来譚",
+        "神仏譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-oni",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "0640237_001",
+          "title": "佐渡金澤村より",
+          "publisher": "郷土研究社（『郷土研究』4巻1号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0640237_001",
+          "publication_date": "1916-04-01",
+          "relevant_section": "掲載頁56–57",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。土竜は資料の表記を保持し、現代語での生物分類に置き換えていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "niigata-tokamachi-tengu-sumo-sword-training-at-night",
+      "status": "draft",
+      "title": "十日町・夜に相撲と剣術の稽古をする天狗",
+      "title_normalized": "十日町・夜に相撲と剣術の稽古をする天狗",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "新潟県十日町市の天狗伝承。村人が寝ていると天狗が現れ、別の天狗が空から飛来し、互いに相撲を取った。大きな土俵で人間離れした相撲をした後、剣術の稽古を行い、夜明けになると各地へ去ったと記録される。",
+        "based_on_source_ids": [
+          "0780203"
+        ]
+      },
+      "story_summary": "夜のあいだに天狗たちが相撲と剣術の稽古を行い、夜明けとともに去るという目撃譚。",
+      "story_content": "国際日本文化研究センター「怪異・妖怪伝承データベース」カード0780203に収録された新潟県十日町市の記録。村人が寝ていると天狗が現れ、さらに別の天狗が空から飛んできて、互いに相撲を取り始めた。大きな土俵を作り、人間離れした相撲を取った後、剣術の稽古をした。夜が明けると、天狗たちは方々へ去っていったという。\n\nこの話は人間が天狗にさらわれる型ではなく、人間のいない時間帯に天狗同士が武芸を行う場面を目撃する型である。相撲から剣術へと稽古が移り、夜明けが怪異の活動の終わりを区切る。ただし、村人がどのように目撃したか、天狗の人数や稽古の目的は資料要約にないため断定しない。",
+      "region": {
+        "prefecture": "新潟県",
+        "historical_province": "越後国",
+        "municipality": "十日町市",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "十日町市（具体地点不詳）",
+          "type": "伝承地域",
+          "description": "カードには市名が記載されるが、集落名・目撃地点は特定できない。",
+          "source_ids": [
+            "0780203"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "村人",
+          "role": "天狗たちの行動が語られる場面に居合わせる人々"
+        }
+      ],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "伝承存在",
+          "description": "空から飛来し、夜のあいだ相撲と剣術の稽古を行い、夜明けに去る。",
+          "source_ids": [
+            "0780203"
+          ]
+        }
+      ],
+      "themes": [
+        "夜の怪異",
+        "天狗の相撲",
+        "武芸の稽古",
+        "夜明けによる境界"
+      ],
+      "story_type": [
+        "怪異目撃譚",
+        "天狗伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "0780203",
+          "title": "妻有炉話（12）",
+          "author": "高柳正文",
+          "publisher": "新潟県民俗学会『高志路』8巻6号・通巻90号",
+          "publication_date": "1942-07-01",
+          "relevant_section": "掲載頁28",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0780203",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研カード0780203に基づく。相撲・剣術・夜明けの順序を保持し、天狗の人数や行為の目的など資料にない要素は加えない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "niigata-tsunan-tengu-stones-rolling-at-night",
+      "status": "draft",
+      "title": "津南・山小屋へ石が転がる音だけがする天狗の石ころがし",
+      "title_normalized": "津南・山小屋へ石が転がる音だけがする天狗の石ころがし",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "新潟県津南町の伝承。春に山へゼンマイ採りに行き山小屋に泊まっていると、夜中に山の上から小屋へ石がごろごろ転がってくる音がする。しかし音だけで、実際に石は転がってこない。昔から「天狗の石ころがし」と伝えられている。",
+        "based_on_source_ids": [
+          "niigata-tsunan-tengu-stones-rolling-at-night-src"
+        ]
+      },
+      "story_summary": "山小屋で夜を過ごす人が、実際の石は見えないのに石が転がる音を聞くという伝承。",
+      "story_content": "水沢謙一『新潟県史 資料編22 民俗1』に記録された津南町の伝承。春にゼンマイ採りに出かけ、山小屋に泊まっていると、夜中に山の上から小屋へ石がごろごろ転がってくる音が聞こえる。しかし音だけで、石そのものは転がってこない。こうした現象は昔から「天狗の石ころがし」と呼ばれた。長岡市の「天狗の投げつぶて」と同じ資料章に収録されるが、地域と音の状況が異なるため独立した記録として登録する。",
+      "region": {
+        "prefecture": "新潟県",
+        "historical_province": "越後",
+        "municipality": "津南町",
+        "area_name": "山小屋・山中"
+      },
+      "locations": [
+        {
+          "name": "山小屋",
+          "type": "山小屋",
+          "description": "ゼンマイ採りに来た人が泊まり、石が転がる音を聞いた場所。",
+          "source_ids": [
+            "niigata-tsunan-tengu-stones-rolling-at-night-src"
+          ]
+        },
+        {
+          "name": "山の上",
+          "type": "山",
+          "description": "石が転がり落ちてくるような音の発生源と考えられた方向。",
+          "source_ids": [
+            "niigata-tsunan-tengu-stones-rolling-at-night-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "妖怪",
+          "description": "実際には石が見えないまま、山から石が転がる音を起こす存在として伝えられる。",
+          "source_ids": [
+            "niigata-tsunan-tengu-stones-rolling-at-night-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "石ころがし",
+        "山小屋",
+        "夜の怪音",
+        "不可視の現象"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "怪音伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "niigata-tsunan-tengu-stones-rolling-at-night-src",
+          "title": "第5編 5 第3節 6 天狗の石ころがし",
+          "publisher": "新潟県（『新潟県史 資料編22 民俗1』）",
+          "publication_date": "1982-03-31",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C1510217-000",
+          "relevant_section": "掲載頁901–902",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "niigata-ghost-ship-bottomless-ladle",
+      "status": "draft",
+      "title": "難破船の幽霊船と底抜け柄杓",
+      "title_normalized": "難破船の幽霊船と底抜け柄杓",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "新潟県の伝承記録では、海で難破した船を幽霊船と呼び、出会うと絶叫するような声で柄杓をくれと呼ぶという。底を抜いた柄杓を与えなければ、その柄杓で海水を汲み入れ、こちらの船を沈めると伝えられる。",
+        "based_on_source_ids": [
+          "0780106"
+        ]
+      },
+      "story_summary": "海難で失われた船を幽霊船と呼び、その姿に出会うと絶叫するような声で柄杓を求められる。底を抜いた柄杓を渡さないと海水を汲み入れられて沈没するという、難破船の記憶と実用的な回避法が結び付いた短い伝承。",
+      "story_content": "佐藤豊「郷土の伝説（四）」には、海で難破した船を幽霊船と呼び、それに出会うと絶入るような声で柄杓をくれと呼ぶという話が収録されている。その際は底を抜いた柄杓を与えなければならず、万一、普通の柄杓を貸すと、それで水を汲み入れて船を沈めると伝えられる。\n\nこの記録で明示されるのは、幽霊船の由来を難破船と結び付ける説明、強い声による要求、柄杓を介した沈没の仕組み、底抜け柄杓という対処法である。出現する時刻や具体的な海域、船幽霊の姿の細部は記録されていないため、他地域の話から補わない。地理情報も県名を超えて特定できないので、現段階では新潟県の広域事例として保持する。",
+      "region": {
+        "prefecture": "新潟県",
+        "historical_province": "越後国",
+        "municipality": null,
+        "area_name": null
+      },
+      "locations": [
+        "海上"
+      ],
+      "characters": [],
+      "beings": [
+        "幽霊船"
+      ],
+      "themes": [
+        "難破船",
+        "海上の怪異",
+        "底抜け柄杓",
+        "難破・水難の記憶",
+        "声による接近",
+        "記録の地域的不詳"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "0780106",
+          "title": "郷土の伝説（四）",
+          "publisher": "新潟県民俗学会（『高志路』5巻5号・通巻53号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0780106",
+          "publication_date": "1939-05",
+          "relevant_section": "掲載頁25",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。市町村の記載がないため、県より細かい地域を推定していない。本文にない出現時刻・姿・由来の詳細は追加せず、難破船という呼称の説明と対処法を区別して記録した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "oita-himeshima-moujaisen-bottomless-ladle",
+      "status": "draft",
+      "title": "姫島の亡者船と底抜け柄杓",
+      "title_normalized": "姫島の亡者船と底抜け柄杓",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "大分県東国東郡姫島村の漁民伝承では、亡者船（幽霊船）に柄杓を貸すとき、底を抜いて渡さなければならない。そうしないと船に潮を汲み込まれて沈没すると伝えられている。",
+        "based_on_source_ids": [
+          "1350103"
+        ]
+      },
+      "story_summary": "姫島の漁民伝承では、亡者船（幽霊船）に柄杓を貸す場面で、底を抜いて渡さないと潮を汲み込まれて沈没するとされる。短い記録ながら、船の危険と道具による予防を直接結び付けた事例。",
+      "story_content": "河野憲一「国東・姫島村の漁民伝承」には、亡者船（幽霊船）に柄杓を貸すときは、船に潮を汲み込まれて沈没しないよう、底を抜いて渡すと記されている。\n\nこの記録は物語の登場人物や出現条件を詳述せず、亡者船という呼称と、柄杓を渡す際の具体的な作法に焦点を置く。底抜け柄杓は、海水を汲み入れるための道具としての機能を失わせ、怪異が船を沈めるという危険を回避するものとして語られる。類似の伝承は他地域にも見られるが、姫島の記録にない握り飯・幻の島・声などの要素はここには加えない。",
+      "region": {
+        "prefecture": "大分県",
+        "historical_province": "豊後国",
+        "municipality": "姫島村",
+        "area_name": "東国東郡"
+      },
+      "locations": [
+        "姫島周辺の海"
+      ],
+      "characters": [],
+      "beings": [
+        "亡者船",
+        "幽霊船"
+      ],
+      "themes": [
+        "漁民伝承",
+        "海上安全",
+        "底抜け柄杓",
+        "道具による予防",
+        "漁民の知識",
+        "短い記録の限界"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "1350103",
+          "title": "国東・姫島村の漁民伝承",
+          "publisher": "伝承文学研究会（『伝承文学研究』通巻25号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1350103",
+          "publication_date": "1981-04-20",
+          "relevant_section": "掲載頁67",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。記録に即して「亡者船」と「幽霊船」を併記し、追加の物語要素は補っていない。類似する全国型との比較はハブで行い、この個別記録には資料本文の情報のみを残す。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "oita-tengu-yoshigo-botamochi",
+      "status": "draft",
+      "title": "大分・吉五が天狗からぼた餅をもらった話",
+      "title_normalized": "大分・吉五が天狗からぼた餅をもらった話",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "大分県の伝承。天狗をよくだます吉五は、天狗に何が嫌いか尋ねられると、ぼた餅が一番嫌いだと答えた。翌日、帰宅すると窓からぼた餅が大量に降ってきて、吉五はたくさん食べることができたという。",
+        "based_on_source_ids": [
+          "oita-tengu-yoshigo-botamochi-src"
+        ]
+      },
+      "story_summary": "天狗に嫌いな食べ物を尋ねられた吉五が、逆の答えをしてぼた餅をたくさん得た機知譚。",
+      "story_content": "中田千畝「吉右衛門噺」に記録された大分県の伝承。吉五という男は、よく天狗をだましていた。ある日、天狗に何が一番嫌いかを尋ねられた吉五は、ぼた餅が一番嫌いだと答えた。翌日、家に帰ると窓からぼた餅が大量に降ってきたため、吉五はたくさん食べることができたという。天狗の問いを逆手に取り、嫌いだと偽ったものを得る機知譚として記録する。",
+      "region": {
+        "prefecture": "大分県",
+        "historical_province": "豊後",
+        "municipality": null,
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "吉五の家",
+          "type": "家",
+          "description": "帰宅した吉五の家の窓からぼた餅が大量に降ってきたとされる。",
+          "source_ids": [
+            "oita-tengu-yoshigo-botamochi-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "吉五",
+          "type": "人間",
+          "description": "天狗をよくだまし、ぼた餅が嫌いだと答えて大量に得た。",
+          "source_ids": [
+            "oita-tengu-yoshigo-botamochi-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "妖怪",
+          "description": "吉五に嫌いなものを尋ね、その答えを受けて翌日ぼた餅を降らせた。",
+          "source_ids": [
+            "oita-tengu-yoshigo-botamochi-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "吉五",
+        "ぼた餅",
+        "機知",
+        "逆説"
+      ],
+      "story_type": [
+        "天狗譚",
+        "機知譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "oita-tengu-yoshigo-botamochi-src",
+          "title": "吉右衛門噺",
+          "publisher": "三元社（『旅と伝説』3号）",
+          "publication_date": "1928-03-01",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1231462",
+          "relevant_section": "掲載頁17–18",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。自治体名は資料カードにないため大分県までの地域情報に留めた。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "osaka-hirakata-setsubun-holly-evil-eye",
+      "status": "draft",
+      "title": "柊の枝で鬼の目を突く節分",
+      "title_normalized": "柊の枝で鬼の目を突く節分",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "大阪府枚方市周辺の年中行事記録では、節分に鰯の頭を柊の小枝につけ、門口や裏口の柱に挿した。柊は俗に「鬼の目突き」と呼ばれ、鬼が家に入ろうとすると柊を恐れて立ち去ると説明される。",
+        "based_on_source_ids": [
+          "0640068"
+        ]
+      },
+      "story_summary": "柊と鰯の頭を戸口に飾り、鬼の侵入を防ぐ節分の習俗。",
+      "story_content": "岡市正人「河内枚方辺年中行事」には、二月の節分に鰯の頭を柊の小枝につけ、門の入口と裏口の左右の柱に挿す習俗が記されている。柊は俗に「鬼の目突き」と呼ばれ、鬼が家に入ろうとするとこれを恐れて立ち去るという。これは鬼を退治する物語というより、家の境界を守る年中行事の伝承として記録する。",
+      "region": {
+        "prefecture": "大阪府",
+        "historical_province": "河内国",
+        "municipality": "枚方市",
+        "area_name": "河内・枚方周辺"
+      },
+      "locations": [
+        "門口",
+        "裏口"
+      ],
+      "characters": [],
+      "beings": [
+        "鬼"
+      ],
+      "themes": [
+        "節分",
+        "鬼除け",
+        "柊",
+        "鰯"
+      ],
+      "story_type": [
+        "年中行事",
+        "俗信"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-oni",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "0640068",
+          "title": "河内枚方辺年中行事",
+          "publisher": "郷土研究社（『郷土研究』3巻1号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0640068",
+          "publication_date": "1915-03-01",
+          "relevant_section": "掲載頁46",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。鬼の目突きは柊の俗称として記録し、具体的な儀礼の効力を事実として断定しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "saga-karatsu-yobuko-funayurei-circling-before-port",
+      "status": "draft",
+      "title": "帰港できず同じ方向を回る舟幽霊",
+      "title_normalized": "帰港できず同じ方向を回る舟幽霊",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "佐賀県唐津市旧呼子町の漁民伝承では、漁から帰る途中、島に着けず同じ方向をぐるぐる回ってしまうことがあり、舟幽霊の仕業とされた。舟幽霊は柄杓を貸してほしいと言い、底を抜いた柄杓を渡さないと海水を汲み入れて舟を沈めるという。",
+        "based_on_source_ids": [
+          "1070861"
+        ]
+      },
+      "story_summary": "呼子の漁民伝承では、帰港中に島へ着けず同じ方向を回り続ける現象を舟幽霊の仕業とする。柄杓を求められ、底を抜かずに渡すと海水を汲み込まれて沈められるという、航行の混乱と沈没の危険を結ぶ話。",
+      "story_content": "中央大学民俗研究会「佐賀県東松浦郡呼子町 調査報告書」には、漁に出た帰りに島へ着けず、同じ方向をぐるぐる回ってしまうことがあるのは舟幽霊の仕業だという伝承が収録されている。舟幽霊は柄杓を貸してくれと求め、底を抜いて貸さないと、その柄杓で海水を汲まれて舟を沈められるとされた。\n\nこの伝承では、怪異は単に姿を見せて驚かせるのではなく、帰港という目的を妨げ、船の進路を失わせるものとして現れる。反復して同じ方向を回る描写は、船上の人が位置を見失う危険を怪異の作用として語る構造を持つ。柄杓の対処法は、道迷いそのものを解決する方法としてではなく、続く危険である沈没を避ける手立てとして別に整理する。資料当時の呼子町という地域名を残し、伝承の現在地を必要以上に細分化しない。",
+      "region": {
+        "prefecture": "佐賀県",
+        "historical_province": "肥前国",
+        "municipality": "唐津市",
+        "area_name": "旧東松浦郡呼子町"
+      },
+      "locations": [
+        "呼子周辺の海"
+      ],
+      "characters": [],
+      "beings": [
+        "舟幽霊"
+      ],
+      "themes": [
+        "帰港",
+        "道迷い",
+        "海上の怪異",
+        "底抜け柄杓",
+        "航路の混乱",
+        "帰港の困難",
+        "水難回避",
+        "危険の段階"
+      ],
+      "story_type": [
+        "妖怪伝承",
+        "漁民伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "1070861",
+          "title": "佐賀県東松浦郡呼子町 調査報告書",
+          "publisher": "中央大学民俗研究会（『常民』35号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1070861",
+          "publication_date": "1999-02-10",
+          "relevant_section": "掲載頁86",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。現在の行政区分を唐津市、資料当時の地域名を旧呼子町として併記。進路の混乱と柄杓による沈没危険を異なる段階として整理し、資料にない対処法は補っていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "saitama-kumagaya-kappa-medicine-after-hand-returned",
+      "status": "draft",
+      "title": "河童が手を返してもらい妙薬を教える",
+      "title_normalized": "河童が手を返してもらい妙薬を教える",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "埼玉県熊谷市の伝承では、便所に入った女性が何度も毛むくじゃらの怪しい手に尻を撫でられ、その手を懐刀で切り落とした。翌日、老人が手を返してほしいと訪れ、手を返してもらうと傷薬の処方を伝えたという。",
+        "based_on_source_ids": [
+          "1231422"
+        ]
+      },
+      "story_summary": "女性に手を切り落とされた河童が、手を返してもらった礼に傷薬の処方を教える話。",
+      "story_content": "中田千畝「河童の妙藥」に収録された埼玉県熊谷市の話では、女性が便所に入るたびに、毛むくじゃらの怪しい手に尻を撫でられることが続いた。女性は懐刀でその手を切り落とした。翌日、老人が訪ねてきて手を返してほしいと頼み、女性が返すと、礼として傷薬の処方を教えたという。資料では怪しい手の主を河童とする文脈で紹介されている。",
+      "region": {
+        "prefecture": "埼玉県",
+        "historical_province": "武蔵国",
+        "municipality": "熊谷市",
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [
+        "女性",
+        "老人"
+      ],
+      "beings": [
+        "河童"
+      ],
+      "themes": [
+        "薬",
+        "恩返し",
+        "身体の一部を返す"
+      ],
+      "story_type": [
+        "妖怪譚",
+        "報恩譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "1231422",
+          "title": "河童の妙藥",
+          "publisher": "三元社（『旅と伝説』2号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1231422",
+          "publication_date": "1928-02-01",
+          "relevant_section": "掲載頁1–3",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。福岡県の骨接ぎ伝授型の河童伝承とは地域・内容が異なるため、別の伝承として保持する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "saitama-kumagaya-kappa-miracle-medicine-severed-hand",
+      "status": "draft",
+      "title": "熊谷・河童の手を返した礼に伝わる傷薬",
+      "title_normalized": "熊谷・河童の手を返した礼に伝わる傷薬",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "埼玉県熊谷市の伝承。便所で何度も尻を撫でられた女房が、毛むくじゃらの怪しい手を懐刀で切り落とした。翌日、手を返してほしいという老人が訪れ、手を返すと傷薬の処方を教えたという。",
+        "based_on_source_ids": [
+          "saitama-kumagaya-kappa-miracle-medicine-severed-hand-src"
+        ]
+      },
+      "story_summary": "正体不明の手を切り落とした女房が、手を返した礼として傷薬の処方を教わる話。",
+      "story_content": "中田千畝「河童の妙藥」に記録された熊谷市の伝承。女房が便所に入ると、尻を撫でられることが何度か続いた。毛むくじゃらの怪しい手だったため、女房は懐刀でその手を切った。翌日、老人がやって来て手を返してほしいと頼み、女房が返すと、老人は傷薬の処方を伝授したという。要約では老人の正体を明記していないため、河童との関係は題名と文脈に基づく伝承上の解釈として扱い、断定しない。",
+      "region": {
+        "prefecture": "埼玉県",
+        "historical_province": "武蔵",
+        "municipality": "熊谷市",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "家の便所",
+          "type": "便所",
+          "description": "女房が怪しい手に尻を撫でられた場所。",
+          "source_ids": [
+            "saitama-kumagaya-kappa-miracle-medicine-severed-hand-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "女房",
+          "type": "人間",
+          "description": "怪しい手を懐刀で切り、後日訪れた老人に手を返した。",
+          "source_ids": [
+            "saitama-kumagaya-kappa-miracle-medicine-severed-hand-src"
+          ]
+        },
+        {
+          "name": "老人",
+          "type": "謎の人物",
+          "description": "切り落とされた手を返してもらい、礼として傷薬の処方を教えた。",
+          "source_ids": [
+            "saitama-kumagaya-kappa-miracle-medicine-severed-hand-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "妖怪",
+          "description": "資料の題名は河童の妙薬だが、要約本文では老人の正体を断定していない。",
+          "source_ids": [
+            "saitama-kumagaya-kappa-miracle-medicine-severed-hand-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "傷薬",
+        "切られた手",
+        "返礼",
+        "薬の伝授"
+      ],
+      "story_type": [
+        "河童伝承",
+        "異類との交渉",
+        "知識授与譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "saitama-kumagaya-kappa-miracle-medicine-severed-hand-src",
+          "title": "河童の妙藥",
+          "publisher": "三元社（『旅と伝説』2号）",
+          "publication_date": "1928-02-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1231422",
+          "relevant_section": "掲載頁1–3",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。老人の正体は本文要約に明記されていないため、断定を避けた。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "saitama-ogano-tengu-rock-punishes-woodcutters",
+      "status": "draft",
+      "title": "天狗を敬わず岩に襲われた川狩り人夫",
+      "title_normalized": "天狗を敬わず岩に襲われた川狩り人夫",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "埼玉県秩父地方の伝承では、腕のよい川狩り人夫が大仕事を控えた日に天狗へ御神酒を供えず、悪口を言っていた。仕事中に黒雲と雷鳴が起こり、山のような岩が飛んできて材木を埋め、若者は姿を消した。天狗の仕返しと伝えられる。",
+        "based_on_source_ids": [
+          "1240005"
+        ]
+      },
+      "story_summary": "天狗への礼を欠いた人夫が、仕事中に飛来した大岩に襲われるという祟り譚。",
+      "story_content": "小林茂「天狗の岩」によると、腕のいい川狩り人夫が大仕事を控えた日に、天狗様へ御神酒を供えず、悪口を言っていた。仕事中、突然黒雲が現れ、雷鳴が轟き、山ほどもある岩が人夫の上へ飛んできた。材木は岩の下に埋まり、若者は姿を消したという。人々は天狗の仕返しだと語った。\n\n出来事の連鎖は、①大仕事を控える、②天狗への御神酒を供えず悪口を言う、③黒雲と雷鳴が起きる、④巨大な岩が飛来して材木を埋める、⑤若者が姿を消す、⑥人々が天狗の仕返しと解釈する、という順で整理できる。伝承の焦点は単なる岩の怪異ではなく、作業前の供物と敬意の欠如が、仕事場での災厄として返ってくるという因果づけにある。ただし、若者の行方や岩の実際の由来について、資料以上の説明は加えない。",
+      "region": {
+        "prefecture": "埼玉県",
+        "historical_province": "武蔵国",
+        "municipality": "小鹿野町",
+        "area_name": "秩父地方"
+      },
+      "locations": [
+        "山林",
+        "川狩りの作業場"
+      ],
+      "characters": [
+        "川狩り人夫"
+      ],
+      "beings": [
+        "天狗"
+      ],
+      "themes": [
+        "祟り",
+        "供物",
+        "山の怪異",
+        "岩",
+        "供物をめぐる禁忌",
+        "作業前の儀礼",
+        "災厄の因果説明"
+      ],
+      "story_type": [
+        "祟り譚",
+        "妖怪伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "1240005",
+          "title": "天狗の岩",
+          "publisher": "秩父民俗研究会（『秩父民俗』通巻1号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1240005",
+          "publication_date": "1968-05-01",
+          "relevant_section": "掲載頁40–43",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。地域はカードの市郡名「秩父市」と区町村名「小鹿野町」を踏まえ、現行自治体名の小鹿野町を記載。 既存記録を深掘りし、供物の欠如から災厄の発生、地域社会による天狗の仕返しという解釈までの順序を整理。失踪後の展開や岩の由来は補わない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "saitama-unknown-area-ogose-inari-fox-asks-for-home",
+      "status": "draft",
+      "title": "越生・居場所を求めて涙を流した狐",
+      "title_normalized": "越生・居場所を求めて涙を流した狐",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "埼玉県の「越生の妖怪ばなし」に記録された伝承。越生耕地の守護神だった稲荷が他の稲荷と合祀され、稲荷の敷地が売却された後、近くの家に狐が現れ、居場所を作ってほしいと涙を流したという。",
+        "based_on_source_ids": [
+          "0030370"
+        ]
+      },
+      "story_summary": "守護神として祀られていた稲荷が合祀され、その敷地が売られた後、狐が近隣の家に現れて居場所を求めたという伝承。",
+      "story_content": "新井良輔「越生の妖怪ばなし」に収録された埼玉県の伝承。越生耕地の守護神だった稲荷が、他の稲荷とまとめられて越生神社に合祀され、もとの稲荷の敷地は売られてしまった。その後、近くの家に一匹の狐が現れ、居場所を作ってほしいと涙を流したという。\n\nこの話の中心は、狐が人を化かしたり襲ったりすることではなく、祀られていた場所と祭祀の扱いが変わった後に、狐が居場所を求める点にある。稲荷の合祀、旧敷地の売却、狐の出現という順序が、信仰の場の変化と動物・神使の居場所の問題を結び付けている。ただし、狐が稲荷神そのものなのか、神使なのか、あるいは別の存在として語られているのかは、カードの要約だけでは断定できない。具体的な町村名や現在の敷地位置も記録にないため、地域は埼玉県までにとどめる。",
+      "region": {
+        "prefecture": "埼玉県",
+        "historical_province": "武蔵国",
+        "municipality": null,
+        "area_name": "越生耕地"
+      },
+      "locations": [
+        {
+          "name": "越生耕地（細かな地点不詳）",
+          "type": "伝承地域",
+          "description": "稲荷の合祀と旧敷地の売却、狐の出現が語られる地域。現在の敷地位置は特定できない。",
+          "source_ids": [
+            "0030370"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "近隣の家の住人",
+          "type": "人物",
+          "description": "狐が居場所を求めて現れたとされる家の住人。カード要約では個人名は記されない。",
+          "source_ids": [
+            "0030370"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "伝承存在",
+          "description": "稲荷の合祀と敷地売却の後、近くの家に現れ、居場所を作ってほしいと涙を流したとされる。",
+          "source_ids": [
+            "0030370"
+          ]
+        },
+        {
+          "name": "稲荷",
+          "type": "信仰対象",
+          "description": "越生耕地の守護神として祀られていたが、他の稲荷とともに越生神社へ合祀されたと語られる。",
+          "source_ids": [
+            "0030370"
+          ]
+        }
+      ],
+      "themes": [
+        "狐と稲荷",
+        "合祀",
+        "祭祀空間の変化",
+        "居場所を求める狐",
+        "信仰と土地"
+      ],
+      "story_type": [
+        "狐伝承",
+        "稲荷信仰伝承",
+        "祭祀の変化にまつわる伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "0030370",
+          "title": "越生の妖怪ばなし",
+          "author": "新井良輔",
+          "publisher": "山村民俗の会『あしなか』通巻201号",
+          "publication_date": "1987-07",
+          "relevant_section": "掲載頁1–2",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0030370",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研カード0030370に基づく。地域欄に自治体名は記載されていないため、越生耕地というカード要約の地名以上に現行自治体や現在の敷地位置を推定しない。狐と稲荷の関係も、神そのもの・神使などの解釈を断定しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "shiga-koka-tobacco-loving-tengu-drum",
+      "status": "draft",
+      "title": "甲賀・煙草好きの天狗と炭小屋の太鼓音",
+      "title_normalized": "甲賀・煙草好きの天狗と炭小屋の太鼓音",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "滋賀県甲賀市土山町黒滝の伝承。炭小屋で仕事をしていると昼間から賑やかな太鼓の音が聞こえ、翌日も続いた。音のする方へ煙草の吸殻を投げると音が止み、天狗は煙草好きだと語られるようになった。",
+        "based_on_source_ids": [
+          "shiga-koka-tobacco-loving-tengu-drum-src"
+        ]
+      },
+      "story_summary": "炭焼き小屋に響く太鼓音へ煙草の吸殻を投げると音が止み、天狗は煙草好きだと考えられた話。",
+      "story_content": "大溪元千代「近江のたばこ天狗」に記録された甲賀郡土山町黒滝（現・甲賀市土山町）の伝承。山仕事や炭焼きをしていた人々が炭小屋にいると、昼間から賑やかな太鼓の音が聞こえた。翌日も音が続いたため、誰かが天狗の仕業だと言い出した。音のする方へ煙草の吸殻を投げると、たちまち音が止んだという。この出来事から、天狗は煙草好きだと話題になったとされる。",
+      "region": {
+        "prefecture": "滋賀県",
+        "historical_province": "近江",
+        "municipality": "甲賀市土山町",
+        "area_name": "黒滝"
+      },
+      "locations": [
+        {
+          "name": "黒滝の炭小屋",
+          "type": "炭焼き小屋",
+          "description": "昼間から太鼓の音が聞こえたとされる場所。",
+          "source_ids": [
+            "shiga-koka-tobacco-loving-tengu-drum-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "炭焼きの人々",
+          "type": "人間",
+          "description": "炭小屋で太鼓の音を聞き、煙草の吸殻を投げた。",
+          "source_ids": [
+            "shiga-koka-tobacco-loving-tengu-drum-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "妖怪",
+          "description": "太鼓音の原因と考えられ、煙草好きと語られる。",
+          "source_ids": [
+            "shiga-koka-tobacco-loving-tengu-drum-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "煙草",
+        "太鼓",
+        "怪音",
+        "炭焼き",
+        "音を止める行為"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "音の怪異",
+        "習俗由来譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "shiga-koka-tobacco-loving-tengu-drum-src",
+          "title": "近江のたばこ天狗",
+          "publisher": "滋賀民俗学会（『民俗文化』通巻191号）",
+          "publication_date": "1979-08-25",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2410033",
+          "relevant_section": "掲載頁1852",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。黒滝は資料にある旧地名表記を併記した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "shimane-hamada-norouma-umibozu",
+      "status": "draft",
+      "title": "浜田・のろうま（海坊主）の柄杓伝承",
+      "title_normalized": "浜田・のろうま（海坊主）の柄杓伝承",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "島根県浜田市殿町では「のろうま」を海坊主とも呼び、船に近づいて柄杓を貸せと求める。底の抜けていない柄杓を貸すと水を汲み入れられて船を沈められるという。地域固有の呼称と、底抜け柄杓による対処が結び付いた記録である。",
+        "based_on_source_ids": [
+          "shimane-hamada-norouma-umibozu-src"
+        ]
+      },
+      "story_summary": "「のろうま」とも呼ばれる海坊主が船に柄杓を求め、底を抜いていない柄杓を渡すと船を沈めるという島根県浜田の伝承。",
+      "story_content": "島根県浜田市殿町の記録では、「のろうま」は海坊主とも呼ばれ、船に近づいて「柄杓を貸せ」と求める。底の抜けていない柄杓を貸すと、水を汲み入れられて船を沈められるという。物語の中心は、地域固有の呼称「のろうま」、柄杓を求める接触、底を抜くという具体的な対処の三点にある。類似する柄杓型の海上怪異は各地に見られるが、名称や地域差を保つため、他地域の船幽霊と同一の伝承として統合しない。",
+      "region": {
+        "prefecture": "島根県",
+        "historical_province": null,
+        "municipality": "浜田市殿町",
+        "area_name": "海坊主"
+      },
+      "locations": [
+        {
+          "name": "島根県浜田市殿町",
+          "type": "伝承地域",
+          "description": "日文研データベースで「のろうま」と海坊主の伝承が記録された地域。個別の出現地点は資料要約から特定できない。",
+          "source_ids": [
+            "shimane-hamada-norouma-umibozu-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "のろうま（海坊主）",
+          "type": "伝承存在",
+          "description": "船に柄杓を求め、底の抜けていない柄杓を渡すと水を汲み入れて船を沈めるとされる。",
+          "source_ids": [
+            "shimane-hamada-norouma-umibozu-src"
+          ]
+        }
+      ],
+      "themes": [
+        "のろうま",
+        "海坊主",
+        "柄杓",
+        "底抜け柄杓",
+        "船の沈没"
+      ],
+      "story_type": [
+        "海の怪異",
+        "柄杓型伝承",
+        "禁忌・対処伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-sea-bozu-traditions",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "related_motif"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "shimane-hamada-norouma-umibozu-src",
+          "title": "海坊主（のろうま）に関する伝承",
+          "publisher": "国際日本文化研究センター 怪異・妖怪伝承データベース",
+          "publication_date": null,
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2260035",
+          "relevant_section": "浜田市殿町の記録",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研データベースの既存登録情報を整理し、レコードID 2260035を出典URLとして記載。要約で確認できる「のろうま」「柄杓」「船への注水」以外の姿・由来は補わない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "shizuoka-hamamatsu-kitsune-tanuki-oil-fried-tofu-warning",
+      "status": "draft",
+      "title": "浜松・油揚げを食べて山へ行くと化かされる",
+      "title_normalized": "浜松・油揚げを食べて山へ行くと化かされる",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "静岡県浜松市北区の口承文芸記録。油揚げを食べてから山へ行くと、狸や狐に化かされると伝えられていた。具体的な化かされ方は記録されていない。",
+        "based_on_source_ids": [
+          "shizuoka-hamamatsu-kitsune-tanuki-oil-fried-tofu-warning-src"
+        ]
+      },
+      "story_summary": "油揚げを食べて山へ入ると狸や狐に化かされるという言い伝え。",
+      "story_content": "『中京民俗』通巻17号の「口承文芸」に記録された浜松市北区の言い伝え。油揚げを食べて山へ行ったりすると化かされるという。記録が短いため、具体的な出来事や回避方法は補わず、食べ物と山入りに関する禁忌・注意として記録する。",
+      "region": {
+        "prefecture": "静岡県",
+        "historical_province": "遠江",
+        "municipality": "浜松市北区（現・浜松市浜名区）",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "山",
+          "type": "山林",
+          "description": "油揚げを食べて入ると化かされると伝えられた場所。",
+          "source_ids": [
+            "shizuoka-hamamatsu-kitsune-tanuki-oil-fried-tofu-warning-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "狸",
+          "type": "妖怪・動物",
+          "description": "山へ行く人を化かす存在として言い伝えられる。",
+          "source_ids": [
+            "shizuoka-hamamatsu-kitsune-tanuki-oil-fried-tofu-warning-src"
+          ]
+        },
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "山へ行く人を化かす存在として言い伝えられる。",
+          "source_ids": [
+            "shizuoka-hamamatsu-kitsune-tanuki-oil-fried-tofu-warning-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "狸",
+        "油揚げ",
+        "山の禁忌",
+        "化かし"
+      ],
+      "story_type": [
+        "禁忌・俗信",
+        "化かし伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "shizuoka-hamamatsu-kitsune-tanuki-oil-fried-tofu-warning-src",
+          "title": "口承文芸",
+          "publisher": "中京大学郷土研究会（『中京民俗』通巻17号）",
+          "publication_date": "1980-07-21",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1260116",
+          "relevant_section": "掲載頁159",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく短い記録。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "shizuoka-hamamatsu-yamanba-kurakiyama-child-eating",
+      "status": "draft",
+      "title": "天竜・倉木山の山姥と子ども",
+      "title_normalized": "天竜・倉木山の山姥と子ども",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "静岡県浜松市天竜区の伝承。倉木山の山姥は家々で子守りや藤紡ぎを手伝っていたが、家人の留守中にある家の子どもを食べ、倉木山の洞窟へ逃げ込んだ。そのとき辺りが暗くなったので倉木山という名になったと伝えられる。その後、山姥は討伐に来た者たちから逃れ、秋葉山へ飛び去ったという。",
+        "based_on_source_ids": [
+          "shizuoka-hamamatsu-yamanba-kurakiyama-child-eating-src"
+        ]
+      },
+      "story_summary": "家事や子守りを手伝っていた山姥が子どもを食べ、倉木山の洞窟へ逃げ込んだという伝承。",
+      "story_content": "石川純一郎「山の神と山姥」に記録された浜松市天竜区の伝承。倉木山の山姥は各家で子守りや藤紡ぎを手伝っていたが、家人の留守中にある家の子どもを食べ、倉木山の洞窟へ逃げ込んだ。そのとき辺りが暗くなったため、倉木山と呼ぶようになったという。後に平賀中務と矢部後藤左衛門が勅命によって山姥を討ちに来ると、山姥は秋葉山へ飛び去ったとされる。山姥が日常の労働を助ける存在として現れながら、恐ろしい側面を示す伝承である。",
+      "region": {
+        "prefecture": "静岡県",
+        "historical_province": "遠江",
+        "municipality": "浜松市天竜区",
+        "area_name": "倉木山・秋葉山"
+      },
+      "locations": [
+        {
+          "name": "倉木山",
+          "type": "山",
+          "description": "山姥が子どもを食べた後に逃げ込んだ洞窟があるとされ、地名の由来とも結びつく。",
+          "source_ids": [
+            "shizuoka-hamamatsu-yamanba-kurakiyama-child-eating-src"
+          ]
+        },
+        {
+          "name": "秋葉山",
+          "type": "山",
+          "description": "討伐に来た者から山姥が飛び去った先とされる。",
+          "source_ids": [
+            "shizuoka-hamamatsu-yamanba-kurakiyama-child-eating-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "平賀中務",
+          "type": "人間",
+          "description": "勅命によって山姥討伐に来た人物の一人。",
+          "source_ids": [
+            "shizuoka-hamamatsu-yamanba-kurakiyama-child-eating-src"
+          ]
+        },
+        {
+          "name": "矢部後藤左衛門",
+          "type": "人間",
+          "description": "勅命によって山姥討伐に来た人物の一人。",
+          "source_ids": [
+            "shizuoka-hamamatsu-yamanba-kurakiyama-child-eating-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "山姥",
+          "type": "妖怪",
+          "description": "子守りや藤紡ぎを手伝う一方、子どもを食べて洞窟へ逃げたとされる。",
+          "source_ids": [
+            "shizuoka-hamamatsu-yamanba-kurakiyama-child-eating-src"
+          ]
+        }
+      ],
+      "themes": [
+        "山姥",
+        "子守り",
+        "藤紡ぎ",
+        "子ども",
+        "洞窟",
+        "地名由来"
+      ],
+      "story_type": [
+        "山姥伝承",
+        "地名由来譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-yamanba",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "shizuoka-hamamatsu-yamanba-kurakiyama-child-eating-src",
+          "title": "第五編 二 山の信仰：四 山の神と山姥",
+          "publisher": "静岡県（『静岡県史 資料編25 民俗3』）",
+          "publication_date": "1991-03-20",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C0222204-000",
+          "relevant_section": "掲載頁858",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "tenryu-river-kappa-ryugu-messenger-tatami",
+      "status": "draft",
+      "title": "天竜川流域・竜宮から来る水中の使者",
+      "title_normalized": "天竜川流域・竜宮から来る水中の使者",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "天竜川流域では、年に一度、水中の竜宮から使者が来て、その家の繁栄を保証すると伝えられた。ただし、蓼だけは食べさせないという約束を破ると、使者は淵へ戻って出てこなくなり、その家は衰えたという。",
+        "based_on_source_ids": [
+          "tenryu-kappa-ryugu-messenger-src"
+        ]
+      },
+      "story_summary": "竜宮から年に一度来る使者が家の繁栄を支えるが、蓼を食べさせない約束を破ると淵へ帰り、家が衰えるという話。",
+      "story_content": "柳田国男「河童の話」に記録された天竜川流域の伝承。水の中の竜宮から年に一度使者が来て、その家の繁栄を保証するとされる。ところが、蓼だけは食べさせないという約束を破ったため、使者は淵の中へ入ってしまい、戻ってこなくなった。その後、その家は衰えたという。話の中心は、河童が人を襲うことではなく、水界の使者と家の繁栄が約束によって結び付けられている点、そして禁じられた食物を与えたことが関係の断絶につながる点にある。記録の地域表記は天竜川流域であり、具体的な市町村や家の所在地は補わない。\n\n蓼をめぐる約束は、単に食べ物の好みを語るものではなく、家の繁栄をもたらす水界の使者との関係を維持する条件として機能している。使者が年に一度訪れること、繁栄を保証すること、禁じた食物を与えること、使者が淵へ帰ること、家が衰えることが連続しており、約束違反が異界との関係を切断する筋立てになっている。記録上は使者の姿や正体が詳述されないため、一般的な河童像をそのまま当てはめず、「水中の竜宮から来る使者」という記述を保持する。",
+      "region": {
+        "prefecture": null,
+        "historical_province": null,
+        "municipality": null,
+        "area_name": "天竜川流域"
+      },
+      "locations": [
+        {
+          "name": "天竜川流域の淵",
+          "type": "水辺・伝承地域",
+          "description": "竜宮の使者が戻り、姿を消したとされる水域。固有名は資料要約にない。",
+          "source_ids": [
+            "tenryu-kappa-ryugu-messenger-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "竜宮からの使者",
+          "type": "水界の存在",
+          "description": "年に一度訪れて家の繁栄を保証するが、蓼を食べさせない約束が破られると淵へ戻る。",
+          "source_ids": [
+            "tenryu-kappa-ryugu-messenger-src"
+          ]
+        }
+      ],
+      "themes": [
+        "竜宮",
+        "水界の使者",
+        "家の繁栄",
+        "食物の禁忌",
+        "約束の破綻",
+        "淵",
+        "年一度の来訪",
+        "異界との関係維持",
+        "約束違反による繁栄の喪失"
+      ],
+      "story_type": [
+        "水界の来訪譚",
+        "禁忌譚",
+        "繁栄と衰退の由来譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "tenryu-kappa-ryugu-messenger-src",
+          "title": "河童の話",
+          "publisher": "実業之日本社（『日本民俗学』2巻2号）",
+          "publication_date": "1954-09-30",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1710008",
+          "relevant_section": "掲載頁5–6",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード1710008に基づく。来訪周期・繁栄の保証・蓼の禁忌・淵への帰還・家の衰退という因果の順序を明確化。地域は天竜川流域という資料表記を維持する。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "tokyo-chiyoda-koujimachi-candy-child-kappa-coin",
+      "status": "draft",
+      "title": "麹町・飴を食べに来た童子と河童の銭",
+      "title_normalized": "麹町・飴を食べに来た童子と河童の銭",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "江戸の麹町で、正直者の飴屋のもとへ夕方になると童子が遊びに来るようになった。飴を与えているうちに毎夕来るようになり、後をつけると堀の中へ入っていった。河童かと驚いていると、ある日童子は見たことのない銭を一枚渡し、それきり来なくなったという。",
+        "based_on_source_ids": [
+          "tokyo-chiyoda-koujimachi-candy-child-kappa-coin-src"
+        ]
+      },
+      "story_summary": "飴屋へ毎夕来る童子の正体が河童かもしれないと気づいたところ、童子は不思議な銭を渡して姿を消したという話。",
+      "story_content": "大田南畝『一話一言』に記録された江戸・麹町の伝承。天明五年、心正直な飴屋のもとへ夕方、童子が来て遊ぶようになった。飴を与えると毎夕来るようになったため、飴屋が後をつけると、童子は堀の中へ入っていった。河童ではないかと驚いていると、ある日童子が見たことのない銭を一枚くれ、それ以来来なくなったという。飴の贈与と不思議な返礼、童子の正体への気づきを中心に記録する。",
+      "region": {
+        "prefecture": "東京都",
+        "historical_province": "武蔵",
+        "municipality": "千代田区",
+        "area_name": "麹町"
+      },
+      "locations": [
+        {
+          "name": "麹町の飴屋",
+          "type": "店",
+          "description": "童子が夕方に訪れて飴をもらっていた店。",
+          "source_ids": [
+            "tokyo-chiyoda-koujimachi-candy-child-kappa-coin-src"
+          ]
+        },
+        {
+          "name": "堀",
+          "type": "堀",
+          "description": "童子が後をつけられた際に入っていった場所。",
+          "source_ids": [
+            "tokyo-chiyoda-koujimachi-candy-child-kappa-coin-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "飴屋",
+          "type": "人間",
+          "description": "童子に飴を与え、後をつけて堀へ入る様子を見た。",
+          "source_ids": [
+            "tokyo-chiyoda-koujimachi-candy-child-kappa-coin-src"
+          ]
+        },
+        {
+          "name": "童子",
+          "type": "謎の子ども",
+          "description": "毎夕飴屋へ来て遊び、最後に見たことのない銭を一枚渡して去った。",
+          "source_ids": [
+            "tokyo-chiyoda-koujimachi-candy-child-kappa-coin-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "妖怪",
+          "description": "童子の正体ではないかと飴屋が考えた存在。伝承要約は正体を断定していない。",
+          "source_ids": [
+            "tokyo-chiyoda-koujimachi-candy-child-kappa-coin-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "飴",
+        "童子",
+        "堀",
+        "不思議な銭",
+        "贈与と返礼"
+      ],
+      "story_type": [
+        "河童伝承",
+        "異類交流譚",
+        "返礼譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "tokyo-chiyoda-koujimachi-candy-child-kappa-coin-src",
+          "title": "一話一言",
+          "publisher": "吉川弘文館（『日本随筆大成別巻』1巻）",
+          "publication_date": "1978-08-30",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=5850006",
+          "relevant_section": "掲載頁113",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。童子が河童だったことは推測として伝えられているため、断定しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "tottori-nanbu-fox-transforms-turnip-into-baby",
+      "status": "draft",
+      "title": "南部・蕪を赤ん坊に見せた狐の化かし",
+      "title_normalized": "南部・蕪を赤ん坊に見せた狐の化かし",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "鳥取県西伯郡南部町の伝承。人の髪を取る狐に賞金がかけられ、若者が狐を探しに出かけた。狐は美しい娘に化け、蕪を赤ん坊に見せかけて家に入った。若者は家人に赤ん坊を囲炉裏へ投げ込ませたが、狐の化かしだったと気づいた後、寺へ逃げ込んだと思っていた自分が山中で木の根を叩いており、髪も切られていたと知る。",
+        "based_on_source_ids": [
+          "tottori-nanbu-fox-transforms-turnip-into-baby-src"
+        ]
+      },
+      "story_summary": "狐の化けた娘と蕪の赤ん坊に惑わされた若者が、最後には自分自身も化かされていたと気づく話。",
+      "story_content": "中央大学民俗研究会の調査報告書に記録された南部町の伝承。法勝寺川の「シオカラ土手」にいる狐が人を化かして髪を取るため、賞金がかけられた。賀祥村の若者が狐を探しに行くと、狐は美しい娘に化け、蕪を赤ん坊に見せかけて家に入った。若者は「化かされるな」と家人に言い、赤ん坊を囲炉裏に投げ込ませた。家人に追われた若者は寺に逃げ込み、頭を丸めて詫び、木魚を叩いているつもりだったが、気づくと山中で木の根を叩いており、髪も切られていた。狐を見破ったと思った若者自身が、最後まで化かされていたという構造に特徴がある。",
+      "region": {
+        "prefecture": "鳥取県",
+        "historical_province": "伯耆",
+        "municipality": "南部町",
+        "area_name": "法勝寺川・シオカラ土手、賀祥村"
+      },
+      "locations": [
+        {
+          "name": "法勝寺川のシオカラ土手",
+          "type": "土手",
+          "description": "人の髪を取る狐がいると伝えられた場所。",
+          "source_ids": [
+            "tottori-nanbu-fox-transforms-turnip-into-baby-src"
+          ]
+        },
+        {
+          "name": "山中",
+          "type": "山林",
+          "description": "若者が寺にいると思い込んでいたが、実際には木の根を叩いていた場所。",
+          "source_ids": [
+            "tottori-nanbu-fox-transforms-turnip-into-baby-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "若者",
+          "type": "人間",
+          "description": "狐を見破ったつもりだったが、自分も化かされていた。",
+          "source_ids": [
+            "tottori-nanbu-fox-transforms-turnip-into-baby-src"
+          ]
+        },
+        {
+          "name": "家人",
+          "type": "人間",
+          "description": "若者に言われて、赤ん坊だと思ったものを囲炉裏に投げ込んだ。",
+          "source_ids": [
+            "tottori-nanbu-fox-transforms-turnip-into-baby-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "description": "娘に化け、蕪を赤ん坊に見せかけ、若者の認識を惑わせた。",
+          "source_ids": [
+            "tottori-nanbu-fox-transforms-turnip-into-baby-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐",
+        "化かし",
+        "変身",
+        "蕪",
+        "髪を取る",
+        "認識の逆転"
+      ],
+      "story_type": [
+        "狐の化かし譚",
+        "変身譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "tottori-nanbu-fox-transforms-turnip-into-baby-src",
+          "title": "鳥取県西伯郡西伯町 調査報告書",
+          "publisher": "中央大学民俗研究会（『常民』25号）",
+          "publication_date": "1989-02-01",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1070469",
+          "relevant_section": "掲載頁167–168",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の要約をもとに記録。囲炉裏の場面は伝承本文の出来事として記し、現実の出来事と混同しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "toyama-tateyama-tengu-stone-throwing",
+      "status": "draft",
+      "title": "立山・縛乗坊天狗の石投げ",
+      "title_normalized": "立山・縛乗坊天狗の石投げ",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "富山県の立山には、立山縛乗坊という天狗が棲むと伝えられる。立山信仰の伝承では、参詣者が不敬な態度を取ったり慢心したりすると、天狗が怒って石を投げるという。",
+        "based_on_source_ids": [
+          "toyama-tateyama-tengu-stone-throwing-src"
+        ]
+      },
+      "story_summary": "立山の参詣者の不敬や慢心に天狗が怒り、石を投げるという信仰上の伝承。",
+      "story_content": "とよた時「天狗・仙人妖怪ばなし」に記録された富山県の伝承。館山（立山）には立山縛乗坊という天狗が棲むとされ、立山信仰の伝承には、参詣人が不敬な態度を取ったり慢心したりすると天狗が怒って石を投げるとある。参詣時の態度を戒める宗教的な山岳伝承として記録する。",
+      "region": {
+        "prefecture": "富山県",
+        "historical_province": "越中",
+        "municipality": null,
+        "area_name": "立山"
+      },
+      "locations": [
+        {
+          "name": "立山",
+          "type": "山岳・信仰地",
+          "description": "縛乗坊天狗が棲むと伝えられる山。",
+          "source_ids": [
+            "toyama-tateyama-tengu-stone-throwing-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "立山縛乗坊",
+          "type": "天狗",
+          "description": "参詣者の不敬や慢心に怒り、石を投げるとされる。",
+          "source_ids": [
+            "toyama-tateyama-tengu-stone-throwing-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "立山信仰",
+        "石投げ",
+        "参詣",
+        "不敬",
+        "慢心"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "山岳信仰",
+        "禁忌・戒め"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "toyama-tateyama-tengu-stone-throwing-src",
+          "title": "天狗・仙人妖怪ばなし",
+          "publisher": "山村民俗の会（『あしなか』通巻225号）",
+          "publication_date": "1992-05",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0030432",
+          "relevant_section": "掲載頁16",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "toyama-toyama-city-onigase-daimyo-defeats-oni",
+      "status": "draft",
+      "title": "鬼ヶ瀬の鬼と轡田豊後守",
+      "title_normalized": "鬼ヶ瀬の鬼と轡田豊後守",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "富山県富山市の伝承では、鬼ヶ瀬付近がまだ陸地だったころ、鬼が住み旅人を悩ませていた。轡田豊後守が一人で鬼と戦い、双方が気絶したが、風で団子の木から落ちた団子が殿の口に入り、先に目覚めた殿が鬼の首を取ったという。",
+        "based_on_source_ids": [
+          "2180423"
+        ]
+      },
+      "story_summary": "鬼と相打ちのように倒れた殿様が、偶然落ちてきた団子で目を覚まし、鬼を討つ話。",
+      "story_content": "種瓜平「伝説と行事」に収録された富山県富山市の伝承では、昔、鬼ヶ瀬のあたりが陸地だったころ、鬼が住んで旅人を苦しめていた。轡田豊後守という殿様が一人で鬼と戦い、双方とも気絶した。すると一陣の風で団子の木から団子が落ち、殿様の口に入ったため目を覚まし、鬼の首を取ることができたという。地形の変化に関する冒頭は、資料に記された伝承の枠組みとして残している。",
+      "region": {
+        "prefecture": "富山県",
+        "historical_province": "越中国",
+        "municipality": "富山市",
+        "area_name": "鬼ヶ瀬"
+      },
+      "locations": [
+        "鬼ヶ瀬"
+      ],
+      "characters": [
+        "轡田豊後守"
+      ],
+      "beings": [
+        "鬼"
+      ],
+      "themes": [
+        "鬼退治",
+        "地名由来",
+        "偶然の助け"
+      ],
+      "story_type": [
+        "鬼退治譚",
+        "地名伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-oni",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "2180423",
+          "title": "伝説と行事",
+          "publisher": "六人社（『民間伝承』24巻6号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2180423",
+          "publication_date": "1960-11-05",
+          "relevant_section": "掲載頁29",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。地名「鬼ヶ瀬」の現在の行政上の範囲は未確認のため、市町村より細かい所在地は断定しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "toyama-toyama-city-tengu-hides-sickle-taboo-phrase",
+      "status": "draft",
+      "title": "天狗に隠された鎌を言葉で取り戻す",
+      "title_normalized": "天狗に隠された鎌を言葉で取り戻す",
+      "title_origin": "editorial",
+      "summary": {
+        "text": "富山県富山市の伝承では、稲刈りや草刈りの際に天狗が鎌を隠すことがある。そのとき、決まった言い回しを口にすると鎌がすぐ見つかるという。天狗はその言葉を嫌うため、鎌を返すと説明されている。",
+        "based_on_source_ids": [
+          "2240220"
+        ]
+      },
+      "story_summary": "天狗に鎌を隠されたとき、特定の言い回しを唱えると鎌が見つかるという伝承。",
+      "story_content": "高崎正秀「天狗の話」によると、富山県富山市では、天狗は「醒さ物」を嫌うとされ、稲刈りや草刈りの際に鎌を隠すことがある。その場合、「今朝塩鮪きっただが、何処へ行ったろうかの」と言うと、鎌がすぐ見つかるという。資料では、天狗がその言葉を嫌うので鎌を返すのだと説明されている。引用句は古い記録の表記を尊重し、意味の不明な語を現代語に置き換えていない。",
+      "region": {
+        "prefecture": "富山県",
+        "historical_province": "越中国",
+        "municipality": "富山市",
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [],
+      "beings": [
+        "天狗"
+      ],
+      "themes": [
+        "鎌",
+        "言葉の禁忌",
+        "農作業",
+        "道具隠し"
+      ],
+      "story_type": [
+        "俗信",
+        "妖怪伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "2240220",
+          "title": "天狗の話",
+          "publisher": "民族発行所（『民族』4巻1号）",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2240220",
+          "publication_date": "1928-11-03",
+          "relevant_section": "掲載頁182",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。古い記事にある「醒さ物」および呪句の意味は不確かなため、推測による解釈を加えていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "wakayama-aridagawa-oishiyama-tengu-night-sounds",
+      "status": "draft",
+      "title": "有田川・生石山の天狗と夜中の怪音",
+      "title_normalized": "有田川・生石山の天狗と夜中の怪音",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "和歌山県有田川町の生石山には天狗がいると伝えられ、生石明神の御手洗石そばにある御供所で、夜中に家が揺れるような音や、大きな岩・木が倒れるような音が聞こえることがあったという。",
+        "based_on_source_ids": [
+          "wakayama-aridagawa-oishiyama-tengu-night-sounds-src"
+        ]
+      },
+      "story_summary": "生石山の御供所で夜中に家が揺れるような音や、岩・木が倒れるような音が聞こえるという天狗伝承。",
+      "story_content": "高谷重夫「伝説」に記録された有田川町の伝承。生石山には天狗がいるといい、生石明神の御手洗石の傍にある御供所で、夜中に家を揺さぶるような音や、大きな岩や木が倒れるような音を聞くことがあったという。音の原因や、翌朝に何かが実際に倒れていたかどうかは個別カードの要約には記されていないため、確認できる範囲で記録する。",
+      "region": {
+        "prefecture": "和歌山県",
+        "historical_province": "紀伊",
+        "municipality": "有田川町",
+        "area_name": "生石山・生石明神御手洗石付近"
+      },
+      "locations": [
+        {
+          "name": "生石山",
+          "type": "山",
+          "description": "天狗がいると伝えられる山。",
+          "source_ids": [
+            "wakayama-aridagawa-oishiyama-tengu-night-sounds-src"
+          ]
+        },
+        {
+          "name": "生石明神の御供所",
+          "type": "祭祀施設",
+          "description": "御手洗石のそばにあり、夜中に怪音が聞こえるとされた場所。",
+          "source_ids": [
+            "wakayama-aridagawa-oishiyama-tengu-night-sounds-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "天狗",
+          "type": "妖怪",
+          "description": "生石山にいると伝えられ、夜中の怪音と結びついている。",
+          "source_ids": [
+            "wakayama-aridagawa-oishiyama-tengu-night-sounds-src"
+          ]
+        }
+      ],
+      "themes": [
+        "天狗",
+        "生石山",
+        "怪音",
+        "岩の倒れる音",
+        "木の倒れる音",
+        "神域"
+      ],
+      "story_type": [
+        "天狗伝承",
+        "怪音伝承",
+        "場所の伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-tengu",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "wakayama-aridagawa-oishiyama-tengu-night-sounds-src",
+          "title": "伝説",
+          "publisher": "近畿民俗学会（『近畿民俗』通巻66・67・68号）",
+          "publication_date": "1976-05-20",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0700221",
+          "relevant_section": "掲載頁77",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。別の「天狗の倒し木」伝承と関連するが、場所と記録が異なるため独立した記録としている。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "yamagata-mogami-kappa-iron-kettle-lid",
+      "status": "draft",
+      "title": "最上川・鉄瓶の蓋で河童の尻を守った話",
+      "title_normalized": "最上川・鉄瓶の蓋で河童の尻を守った話",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "山形県の最上川流域の伝承。尻子玉を狙う河童に備えて、あらかじめ鉄瓶の蓋を尻にはめ込んでいた人に河童がかぶりついた。河童の歯は折れ、河童は泣きながら川へ沈み、二度と上がってこなかったという。",
+        "based_on_source_ids": [
+          "yamagata-mogami-kappa-iron-kettle-lid-src"
+        ]
+      },
+      "story_summary": "河童の尻子玉取りに備えて鉄瓶の蓋を使い、河童の歯を折って撃退した話。",
+      "story_content": "『最上川の民話』に記録された山形県の伝承。尻子玉を狙ってきた河童に対し、人はあらかじめ鉄瓶の蓋を尻にはめ込んで備えていた。河童がかぶりつくと歯が折れ、河童は泣きながら川へ沈み、二度と上がってこなかったという。河童の襲撃に対して、人間が先回りの工夫で身を守る話として記録する。",
+      "region": {
+        "prefecture": "山形県",
+        "historical_province": "出羽",
+        "municipality": null,
+        "area_name": "最上川流域"
+      },
+      "locations": [
+        {
+          "name": "川",
+          "type": "川",
+          "description": "河童が沈んでいった場所。個別の地点は資料カードに記されていない。",
+          "source_ids": [
+            "yamagata-mogami-kappa-iron-kettle-lid-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "河童に備えた人",
+          "type": "人間",
+          "description": "尻子玉を狙う河童に備え、鉄瓶の蓋を尻にはめ込んでいた。",
+          "source_ids": [
+            "yamagata-mogami-kappa-iron-kettle-lid-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "妖怪",
+          "description": "尻子玉を狙ってかぶりつくが、鉄瓶の蓋によって歯を折り、川へ沈んだ。",
+          "source_ids": [
+            "yamagata-mogami-kappa-iron-kettle-lid-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "尻子玉",
+        "鉄瓶の蓋",
+        "機転",
+        "撃退"
+      ],
+      "story_type": [
+        "河童退治譚",
+        "機知譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "yamagata-mogami-kappa-iron-kettle-lid-src",
+          "title": "最上川の民話",
+          "publisher": "一声社（『季刊民話』通巻2号）",
+          "publication_date": "1975-03-01",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0590031",
+          "relevant_section": "掲載頁11–13",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。市町村の情報がないため山形県・最上川流域として記録。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "yamaguchi-yamaguchi-city-kappa-medicine-for-life",
+      "status": "draft",
+      "title": "阿東生雲・馬を引き込もうとした河童と薬の作り方",
+      "title_normalized": "阿東生雲・馬を引き込もうとした河童と薬の作り方",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "山口市阿東生雲東分の伝承。河童が馬を川へ引き込もうとしたが失敗し、馬とともに厩の草の下へ隠れていたところを馬主に見つかった。河童は薬の作り方を教えることを条件に、命を助けてもらったという。",
+        "based_on_source_ids": [
+          "yamaguchi-yamaguchi-city-kappa-medicine-for-life-src"
+        ]
+      },
+      "story_summary": "馬を襲おうとして捕まった河童が、薬の作り方を教える代わりに命を助けられた話。",
+      "story_content": "小川五郎「防長河童譚」に記録された山口市阿東生雲東分の伝承。河童が馬を川へ引き込もうとしたものの失敗し、馬とともに厩の草の下に隠れていた。そこを馬の持ち主に見つけられたが、河童は薬の作り方を教えることを交換条件に命を助けてもらったという。河童を単なる水辺の危険な存在としてではなく、知識や技術を伝える存在として描く事例である。",
+      "region": {
+        "prefecture": "山口県",
+        "historical_province": "周防",
+        "municipality": "山口市阿東生雲東分",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "川",
+          "type": "川",
+          "description": "河童が馬を引き込もうとした場所。川の固有名は資料にない。",
+          "source_ids": [
+            "yamaguchi-yamaguchi-city-kappa-medicine-for-life-src"
+          ]
+        },
+        {
+          "name": "厩",
+          "type": "厩",
+          "description": "河童が馬とともに草の下へ隠れていた場所。",
+          "source_ids": [
+            "yamaguchi-yamaguchi-city-kappa-medicine-for-life-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "馬の持ち主",
+          "type": "人間",
+          "description": "厩で河童を見つけ、薬の作り方を教えるという条件で命を助けた。",
+          "source_ids": [
+            "yamaguchi-yamaguchi-city-kappa-medicine-for-life-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "妖怪",
+          "description": "馬を川へ引き込もうとするが失敗し、命乞いの代わりに薬の作り方を教える。",
+          "source_ids": [
+            "yamaguchi-yamaguchi-city-kappa-medicine-for-life-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "馬",
+        "薬",
+        "知識の伝授",
+        "命乞い"
+      ],
+      "story_type": [
+        "河童譚",
+        "知識授与譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "yamaguchi-yamaguchi-city-kappa-medicine-for-life-src",
+          "title": "防長河童譚",
+          "publisher": "岡書院（『ドルメン』2巻7号）",
+          "publication_date": "1933-07-01",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/YoukaiCard/1520010.html",
+          "relevant_section": "掲載頁22",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード要約に基づく。薬の具体的な処方は要約にないため補っていない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "yamanashi-eso-bara-rainmaking-white-mouse-wolf-snake",
+      "status": "draft",
+      "title": "江曽原・七面山の雨乞いと白鼠・狼・大蛇",
+      "title_normalized": "江曽原・七面山の雨乞いと白鼠・狼・大蛇",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "山梨県江曽原の伝承。七面堂を出発した旅人が七面山を通ると夕立に遭い、井戸の中に隠れた。そこへ白鼠、狼、大蛇が現れたが、旅人が祈ると夕立も止み、三つの存在も消えた。麓に戻って霊験を語ったことから祭りが盛大に行われるようになったという。",
+        "based_on_source_ids": [
+          "yamanashi-eso-bara-rainmaking-white-mouse-wolf-snake-src"
+        ]
+      },
+      "story_summary": "夕立の中で井戸に隠れた旅人の前に白鼠・狼・大蛇が現れ、祈りによって嵐とともに姿を消す。後にその体験が祭りの由来として語られた。",
+      "story_content": "池田俊平「甲州八幡聞書」に収録された江曽原の雨乞いの由来。七面山の麓には七面堂があり、旅人がそこを出発して七面山を通ったところ夕立に遭ったため、井戸の中に隠れた。すると白鼠、狼、大蛇が現れた。旅人が祈ると夕立は止み、三つの存在も消え失せたという。旅人が麓へ戻って霊験を語ったことから、それ以降、祭りが盛大に行われるようになったと伝えられる。",
+      "region": {
+        "prefecture": "山梨県",
+        "historical_province": "甲斐",
+        "municipality": null,
+        "area_name": "江曽原・七面山"
+      },
+      "locations": [
+        {
+          "name": "七面堂",
+          "type": "堂・信仰地",
+          "description": "旅人が出発した場所。七面山の麓にあると記録される。",
+          "source_ids": [
+            "yamanashi-eso-bara-rainmaking-white-mouse-wolf-snake-src"
+          ]
+        },
+        {
+          "name": "七面山",
+          "type": "山",
+          "description": "旅人が夕立に遭い、井戸に隠れた道中の山。",
+          "source_ids": [
+            "yamanashi-eso-bara-rainmaking-white-mouse-wolf-snake-src"
+          ]
+        },
+        {
+          "name": "井戸",
+          "type": "井戸",
+          "description": "旅人が夕立を避けるために隠れた場所。",
+          "source_ids": [
+            "yamanashi-eso-bara-rainmaking-white-mouse-wolf-snake-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "旅人",
+          "type": "人間",
+          "description": "夕立を避けて井戸に隠れ、祈りの後に起きた出来事を麓で語る。",
+          "source_ids": [
+            "yamanashi-eso-bara-rainmaking-white-mouse-wolf-snake-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "白鼠",
+          "type": "動物・怪異",
+          "description": "井戸に隠れた旅人の前に現れる。",
+          "source_ids": [
+            "yamanashi-eso-bara-rainmaking-white-mouse-wolf-snake-src"
+          ]
+        },
+        {
+          "name": "狼",
+          "type": "動物・怪異",
+          "description": "白鼠や大蛇とともに旅人の前に現れる。",
+          "source_ids": [
+            "yamanashi-eso-bara-rainmaking-white-mouse-wolf-snake-src"
+          ]
+        },
+        {
+          "name": "大蛇",
+          "type": "妖怪",
+          "description": "白鼠・狼とともに現れ、祈りの後に消えたとされる。",
+          "source_ids": [
+            "yamanashi-eso-bara-rainmaking-white-mouse-wolf-snake-src"
+          ]
+        }
+      ],
+      "themes": [
+        "雨乞い",
+        "白鼠",
+        "狼",
+        "大蛇",
+        "七面山",
+        "霊験",
+        "祭りの由来"
+      ],
+      "story_type": [
+        "雨乞い伝承",
+        "霊験譚",
+        "祭礼由来譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-daija",
+          "relationship": "related_motif"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "yamanashi-eso-bara-rainmaking-white-mouse-wolf-snake-src",
+          "title": "甲州八幡聞書",
+          "publisher": "山梨民俗の会（『甲斐』通巻6号）",
+          "publication_date": "1957-08-01",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0440001",
+          "relevant_section": "掲載頁28",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。自治体の詳細が示されていないため、江曽原・七面山までの地域表記に留めた。"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Manual verdicts from the 2026-12-23 granularity review. tools/audit-folktales.mjs applies these on top of its automatic checks.",
+  "reviewed_at": "2026-12-23",
+  "overrides": {
+    "chiba-ichikawa-oomatoi-2-sumotori-ni-naru": {
+      "verdict": "hold (no confirmed story)",
+      "reason": "本文は連作の題名を言い換えた説明のみで、話の筋がない。"
+    },
+    "chiba-ichikawa-oomatoi-3-kanto-zumo": {
+      "verdict": "hold (no confirmed story)",
+      "reason": "同上。"
+    },
+    "chiba-ichikawa-oomatoi-4-juryo-ni-naru": {
+      "verdict": "hold (no confirmed story)",
+      "reason": "同上。"
+    },
+    "chiba-ichikawa-oomatoi-5-kenka": {
+      "verdict": "hold (no confirmed story)",
+      "reason": "同上。"
+    },
+    "chiba-ichikawa-watauri-to-kitsune": {
+      "verdict": "hold (no confirmed story)",
+      "reason": "あらすじ欄が調査メモで、話の筋がない。"
+    },
+    "chiba-ichikawa-yokomachi-inari-no-kitsune": {
+      "verdict": "hold (no confirmed story)",
+      "reason": "伝承地と異伝の存在のみで、話の筋がない。"
+    },
+    "chiba-katori-kappa-kawataro-don": {
+      "verdict": "hold (no confirmed story)",
+      "reason": "「伝わる」という所在情報のみで、話の筋がない。"
+    },
+    "chiba-urayasu-disneyland-shirayuki-izumi": {
+      "verdict": "owner decision",
+      "reason": "1990年代の学生の噂（現代伝説）で、実在のテーマパーク名が中心。民話として掲載するかはHATAKITIが判断する。"
+    },
+    "chiba-ichikawa-kitsune-to-oihagi": {
+      "verdict": "hold (no confirmed story)",
+      "reason": "公開資料で筋や結末を確定できないという説明のみで、話の筋がない。"
+    },
+    "chiba-urayasu-onatsu-kitsune": {
+      "verdict": "hold (no confirmed story)",
+      "reason": "調査メモを除くと、書評で紹介された一場面（「綿ちょうだい」）しか残らず、話の筋がない。"
+    }
+  }
+}
