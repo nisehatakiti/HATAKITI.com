@@ -1,6 +1,6 @@
 {
   "base": "https://hatakiti.com",
-  "exported_at": "2026-12-23T02:49:46.655Z",
+  "exported_at": "2026-12-23T02:52:03.759Z",
   "site": {
     "name": "HATAKITI",
     "description": "",
@@ -20,7 +20,7 @@
     "theatre_record": 18,
     "film_record": 15,
     "activity_record": 14,
-    "folktale": 215,
+    "folktale": 208,
     "occult_weekly": 0,
     "media": 23
   }
