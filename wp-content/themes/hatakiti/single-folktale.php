@@ -121,7 +121,8 @@ get_header();
             // were never meant to become posts — showing the raw
             // record_id with a "未登録" badge would leak an internal
             // identifier to visitors, so those are simply omitted here
-            // rather than rendered unresolved.
+            // rather than rendered unresolved. Drafts are skipped too, so
+            // visitors never get a link that 404s for them.
             $related_links = array();
             foreach ( (array) $related as $rel ) {
                 $rel_id = isset( $rel['record_id'] ) ? $rel['record_id'] : '';
@@ -130,7 +131,7 @@ get_header();
                 }
                 $rel_post = get_posts( array(
                     'post_type'      => 'folktale',
-                    'post_status'    => 'any',
+                    'post_status'    => 'publish',
                     'meta_key'       => 'hatakiti_folktale_record_id',
                     'meta_value'     => $rel_id,
                     'posts_per_page' => 1,
