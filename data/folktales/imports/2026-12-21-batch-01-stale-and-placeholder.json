@@ -1,0 +1,825 @@
+{
+  "records": [
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-ichikawa-shinba-no-kitsune",
+      "municipality": "市川市",
+      "title": "新場のキツネ",
+      "research_status": "deep_researched",
+      "story_type": [
+        "狐伝承",
+        "化かし"
+      ],
+      "cross_tags": [
+        "狐",
+        "行徳",
+        "新場",
+        "本行徳",
+        "市川市"
+      ],
+      "summary": {
+        "text": "行徳の新場にいた狐と、人が鼠の天ぷらを揚げて狐に売ったという話を伝える狐伝承。",
+        "based_on_source_ids": [
+          "SRC-CHIBA-LIB-ICHIKAWA",
+          "SRC-ICHIKAWA-LIB-REF",
+          "SRC-JFOLKLORE-ICHIKAWA"
+        ]
+      },
+      "story_summary": "行徳の新場には狐がいたと伝えられる。地域の昔話には、新場で鼠の天ぷらを揚げ、それを狐に売ったという奇妙な話が残っている。",
+      "story_content": "行徳の新場には狐にまつわる話が伝えられている。その一つとして、新場で鼠の天ぷらを揚げ、それを狐に売ったという話が記録されている。人と狐が同じ生活圏に現れる行徳らしい狐譚として伝えられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "municipality": "市川市",
+        "area_name": "本行徳新場・行徳塩焼",
+        "source_description": "千葉県立図書館は行徳の塩焼を根拠地として掲載。日本伝承マップは本行徳新場に複数の新場の狐伝承を掲載。"
+      },
+      "locations": [
+        {
+          "name": "新場",
+          "type": "伝承地",
+          "description": "行徳の狐伝承が伝えられる場所。"
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "妖怪・動物",
+          "role": "伝承の中心となる存在"
+        }
+      ],
+      "themes": [
+        "狐",
+        "化かし",
+        "行徳",
+        "新場"
+      ],
+      "related_records": [],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-ICHIKAWA",
+          "title": "千葉県の民話 市川市",
+          "publisher": "千葉県立図書館",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/ichikawa.html",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "新場のキツネ／『お母さんがきいたむかしばなし』1986／行徳の塩焼",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-ICHIKAWA-LIB-REF",
+          "title": "市川市立図書館レファレンス資料",
+          "publisher": "市川市立図書館",
+          "source_type": "library_reference",
+          "url": "https://www.city.ichikawa.lg.jp/common/library/info/file/0000378911.pdf",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "『ぎょうとく昔語り』に新場の山で鼠の天ぷらを揚げて狐に売った昔話がある旨の紹介",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-ICHIKAWA",
+          "title": "市川市の伝承（750話）",
+          "publisher": "日本伝承マップ",
+          "source_type": "folklore_database",
+          "url": "https://j-folklore.com/pref/chiba/%E5%B8%82%E5%B7%9D%E5%B8%82",
+          "accessed_date": "2026-09-07",
+          "relevant_section": "新場の狐（1）（2）／本行徳新場",
+          "language": "ja"
+        }
+      ],
+      "confidence": "medium",
+      "research_notes": "原典本文全体は未取得。鼠の天ぷらを狐に売るという具体的な筋は市川市立図書館のレファレンス資料で確認できた範囲に限定して記述。",
+      "ai_processing": {
+        "summary_generated": false,
+        "sources_merged": true
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-hebi-no-hashi",
+      "status": "draft",
+      "title": "蛇の橋",
+      "title_normalized": "蛇の橋",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "浦安・堀江の田を見回っていた男が、池に架かる生臭い黒い丸太のような橋を見つけ、しばらく眺めていると、それがずるずると動き始めたという怪異譚。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-HEBI-NO-HASHI"
+        ]
+      },
+      "story_summary": "浦安・堀江で百姓をしていた男が、夕方に田を見回りに行った際、池に架かる生臭い黒い丸太のような橋を見つける。しばらく眺めていると、その橋がずるずると動き始め、驚いて逃げた男が後で確かめに行くと、すでに姿を消していたという。",
+      "story_content": "堀江の方で百姓をしていた男が、ある日の夕方、田の見回りに出かけた。歩いていくと、なんとなく生臭いにおいがする。そのまま進むと、太郎池だったか次郎池だったか、その池に長い橋が架かっているのが見えた。黒く、丸太のような橋である。男は「あんな所に橋が架かっている、たいがい何だろうな」と思い、しばらく立ち止まって見ていた。すると、その橋がずるずるずるずると動き始めた。男は驚いて逃げ出し、後になって確かめに行ったが、その橋はもうどこにも見当たらなかったという。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "堀江",
+        "source_description": "千葉県立図書館の浦安市民話索引では『浦安の世間話』（堀江）、『浦安の昔ばなし』（当代島・堀江・大三角）の双方に同題の収録が確認できる。"
+      },
+      "locations": [
+        {
+          "name": "太郎池・次郎池（堀江）",
+          "location_type": "pond",
+          "description": "生臭い黒い橋が現れたと伝えられる池。どちらの池かは伝承内でも確定していない。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-HEBI-NO-HASHI"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "堀江の百姓",
+          "role": "田の見回り中に蛇の橋を目撃した人物",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-HEBI-NO-HASHI"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "蛇",
+          "type": "animal",
+          "attributes": [
+            "丸太のような黒い橋の姿で池に現れる"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-HEBI-NO-HASHI"
+          ]
+        }
+      ],
+      "themes": [
+        "蛇",
+        "水辺",
+        "怪異",
+        "堀江",
+        "池"
+      ],
+      "story_type": [
+        "怪談",
+        "動物怪異譚",
+        "水辺伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-hebi-no-awatori",
+          "relationship": "same_tradition_cluster",
+          "note": "同じ『現代民話考9（木霊・蛇）』に収録される浦安の蛇怪異譚群。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-HASHI",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-08-26",
+          "relevant_section": "蛇の橋",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-HEBI-NO-HASHI",
+          "title": "池に架かった生臭い黒い橋（日本伝承マップ：現代民話考9〈木霊・蛇〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考9 木霊・蛇』、話者：前田治郎助、採録：米屋陽一",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_482_ep_388.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "伝承内容の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考9 木霊・蛇』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存のindex-only record（data/folktales/chiba/ichikawa/2026-08-batch-006-waterfront-urayasu-connection.json内）のrecord_idを維持し、本ファイルへ正本として格上げした。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館索引で『浦安の世間話』『浦安の昔ばなし』双方への収録を確認していたが本文未確認だった（2026-08-26時点）。2026-10-08、日本伝承マップ経由で『現代民話考9（木霊・蛇）』所収の引用本文を確認し、本記録を本文確認済みへ格上げした。本文の話者・採録者（前田治郎助・米屋陽一）は『浦安の世間話』と同一だが、収録書誌自体は別のため、両書で完全に同一の本文かは未照合。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "chiba-urayasu-hebi-no-awatori",
+      "status": "draft",
+      "title": "蛇の泡とり",
+      "title_normalized": "蛇の泡とり",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "百間の入でボラ漁をしていた男が弁当を取りに戻る途中、何千匹もの蛇が丸い泡の玉を奪い合う『蛇の泡とり』を目撃し、籠で泡を奪って持ち帰ると、その家に大漁が続いたという伝承。",
+        "based_on_source_ids": [
+          "SRC-JFOLKLORE-HEBI-NO-AWATORI"
+        ]
+      },
+      "story_summary": "浦安・百間の入でボラ漁をしていた男が、弁当を取りに家へ戻る途中、何千匹もの蛇が丸い泡の玉を奪い合う『蛇の泡とり』を見かける。担いでいた籠をかぶせて泡を奪い、家に持ち帰ると、その家には大漁が続いたと伝えられている。",
+      "story_content": "百間の入のあたりでボラ漁に出ていた男が、ある日、漁がうまくいかず、もう少し働きたいのに弁当を切らしてしまった。昔はお櫃を籠に入れて担いでいくのが常だったので、男は弁当を取りに家まで戻ることにした。その道の途中で、男は『蛇の泡とり』という不思議な光景に出くわした。蛇の固まりがあり、その中に丸い泡の玉がある。蛇たちはその泡を一匹で奪おうと、何千匹もが絡まり合って取り合っていたという。男は担いでいた籠をその蛇の群れにかぶせて押さえた。蛇たちは驚いて籠の網目から逃げ出し、泡だけをその場に残していった。男がその泡を持って帰ると、それから家には大漁が続いたという。蛇が一匹でその泡を飲むと神の位に昇るといわれ、それを人間が持ち帰ったため、福は人間の方へ向いて、何をやっても運よく事が運んだと伝えられている。",
+      "region": {
+        "prefecture": "千葉県",
+        "historical_province": "下総国",
+        "municipality": "浦安市",
+        "area_name": "百間の入（ヒャッケンノイリ）",
+        "source_description": "千葉県立図書館の浦安市民話索引では『浦安の世間話』（百間の入）、『浦安の昔ばなし』（当代島）の双方に同題の収録が確認できる。"
+      },
+      "locations": [
+        {
+          "name": "百間の入",
+          "location_type": "sea_area",
+          "description": "蛇の泡とりが目撃されたとされる漁場。",
+          "latitude": null,
+          "longitude": null,
+          "precision": "area",
+          "source_ids": [
+            "SRC-JFOLKLORE-HEBI-NO-AWATORI"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "ボラ漁の男",
+          "role": "蛇の泡とりを目撃し、泡を持ち帰った人物",
+          "attributes": [],
+          "source_ids": [
+            "SRC-JFOLKLORE-HEBI-NO-AWATORI"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "蛇",
+          "type": "animal",
+          "attributes": [
+            "泡の玉を奪い合う",
+            "泡を飲むと神の位に昇るとされる"
+          ],
+          "source_ids": [
+            "SRC-JFOLKLORE-HEBI-NO-AWATORI"
+          ]
+        }
+      ],
+      "themes": [
+        "蛇",
+        "水辺",
+        "怪異",
+        "大漁",
+        "百間の入"
+      ],
+      "story_type": [
+        "怪談",
+        "動物怪異譚",
+        "豊漁祈願伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "chiba-urayasu-hebi-no-hashi",
+          "relationship": "same_tradition_cluster",
+          "note": "同じ『現代民話考9（木霊・蛇）』に収録される浦安の蛇怪異譚群。"
+        },
+        {
+          "record_id": "chiba-urayasu-hebi-no-ongaeshi",
+          "relationship": "related_tradition_group",
+          "note": "同じ百間の入を舞台とする別の蛇の恩返し譚。本文照合前のため同一話とはしない。"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "SRC-CHIBA-LIB-URAYASU-AWATORI",
+          "title": "千葉県の民話 浦安市",
+          "publisher": "千葉県立図書館",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "library_index",
+          "url": "https://www.library.pref.chiba.lg.jp/school/chibaken_minwa/urayasu.html",
+          "accessed_date": "2026-08-26",
+          "relevant_section": "蛇の泡とり",
+          "language": "ja"
+        },
+        {
+          "source_id": "SRC-JFOLKLORE-HEBI-NO-AWATORI",
+          "title": "籠で奪った蛇の泡の玉（日本伝承マップ：現代民話考9〈木霊・蛇〉より）",
+          "publisher": "日本伝承マップ（j-folklore.com）／原典：松谷みよ子編『現代民話考9 木霊・蛇』、話者：前田治郎助、採録：米屋陽一",
+          "author": null,
+          "publication_date": "web",
+          "source_type": "digital_archive",
+          "url": "https://j-folklore.com/l/book_482_ep_546.html",
+          "accessed_date": "2026-10-08",
+          "relevant_section": "伝承本文の引用",
+          "language": "ja"
+        }
+      ],
+      "ai_processing": {
+        "summary_generated": true,
+        "sources_merged": true,
+        "translation_used": false,
+        "notes": "日本伝承マップ（j-folklore.com）が公開する『現代民話考9 木霊・蛇』所収の引用本文を直接確認し、HATAKITI.com独自の文章として再構成した。既存のindex-only record（data/folktales/chiba/ichikawa/2026-08-batch-006-waterfront-urayasu-connection.json内、related_locations『ヒャッケンノイリ』）のrecord_idを維持し、本ファイルへ正本として格上げした。『ヒャッケンノイリ』は『百間の入』の表記であることを確認した。"
+      },
+      "confidence": "medium",
+      "research_status": "deep_researched",
+      "research_notes": "千葉県立図書館索引で双方の資料への収録と地名『ヒャッケンノイリ』を確認していたが本文未確認だった（2026-08-26時点）。2026-10-08、日本伝承マップ経由で『現代民話考9（木霊・蛇）』所収の引用本文を確認し、『ヒャッケンノイリ』が『百間の入』であることも確定した。本文の話者・採録者は『浦安の世間話』と同一だが、収録書誌自体は別のため、両書で完全に同一の本文かは未照合。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "akita-yokote-kitsunebi-night-road",
+      "status": "draft",
+      "title": "横手・夜道に現れて消える狐火",
+      "title_normalized": "横手・夜道に現れて消える狐火",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "秋田県横手市の採録では、暗い道を歩いていると遠くに明るい火が見え、人の灯りなら消えずに続くが、狐火ならぱっと消え、しばらくすると再び現れると語られた。",
+        "based_on_source_ids": [
+          "akita-yokote-kitsunebi-src"
+        ]
+      },
+      "story_summary": "暗い道で遠くに見える火は、人の灯りなら続くが、狐火なら突然消えて、しばらくするとまた現れるとされた。",
+      "story_content": "国学院大学民俗文学研究会「世間話」に記録された横手市の伝承。暗い時に歩いていると、遠方にぱっと明るい火が見える。人の灯りであればずっとついているが、狐火であれば突然消え、しばらくすると再びぽっかりと現れるという。狐火を見分ける特徴として語られた具体的な説明を記録する。\n\nこの採録では、狐火を見分ける基準が、火の色や形よりも「点灯が続くかどうか」に置かれている。人の灯りは継続し、狐火は一度消えてから時間をおいて再び現れるという比較である。岩手県一関市大東町の別記録では、秋から冬に山の方に行列が見え、提灯の明かりと少し違うと語られる。したがって、狐火の識別特徴は一つに固定せず、地域ごとに「消えて再出現する」「季節性がある」「山の方に行列が見える」などの観察表現を個別に保持する。\n\n狐火の識別方法はこの採録では「消えてから再び現れる」という時間的な変化に置かれている。岩手県の別採録では、山に提灯のような光が行列し、色が異なる、青く見える、明滅するなどの観察も記録されるが、それらは別の証言である。したがって、狐火を単一の見た目で定義せず、横手の記録では点灯の継続・消失・再出現を中心的特徴として保持する。",
+      "region": {
+        "prefecture": "秋田県",
+        "historical_province": "出羽",
+        "municipality": "横手市",
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [],
+      "beings": [
+        {
+          "name": "狐火",
+          "type": "怪異現象",
+          "description": "暗い道の遠方に現れ、突然消えて再び現れると語られた光。",
+          "source_ids": [
+            "akita-yokote-kitsunebi-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐火",
+        "夜道",
+        "光",
+        "見分け方",
+        "消失と再出現",
+        "人の灯りとの比較",
+        "狐火の識別特徴"
+      ],
+      "story_type": [
+        "狐火伝承",
+        "世間話"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "iwate-ichinoseki-kitsunebi-autumn-winter-mountain-procession",
+          "relationship": "regional_comparison"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "akita-yokote-kitsunebi-src",
+          "title": "世間話",
+          "publisher": "国学院大学民俗文学研究会（『伝承文芸』通巻17号）",
+          "publication_date": "1990-11-25",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1370091",
+          "relevant_section": "掲載頁159",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。現代的な光学的説明を付加せず、採録された語りを記録した。 岩手県一関市のカード1460556と比較し、秋田の記録は点灯の持続・消失・再出現、岩手の記録は季節・山の方向・行列という異なる識別特徴を持つことを追記。 2026-10-09追補。日文研の岩手県カード1460577の類似事例一覧を比較資料として確認。秋田の採録に岩手の色・行列・明滅の特徴を移し替えず、観察軸の違いとして記述。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "akita-yurihonjo-kappa-trout-daily-offering",
+      "status": "draft",
+      "title": "由利本荘・河童が約束した毎朝の鱒",
+      "title_normalized": "由利本荘・河童が約束した毎朝の鱒",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "秋田県由利本荘市の伝承。馬の手綱に絡まっていた河童が見つかり、殺されそうになったところ、毎朝鱒を届けると約束して助けられた。しかし、下女が戸口の柱に鎌を掛けたままにしてから、鱒は届かなくなったという。",
+        "based_on_source_ids": [
+          "akita-yurihonjo-kappa-trout-daily-offering-src"
+        ]
+      },
+      "story_summary": "捕らえられた河童が命を助けてもらう代わりに毎朝鱒を届ける約束をしたが、鎌を掛けたことを境に贈り物が途絶えた話。",
+      "story_content": "早川孝太郎「諸国河童談」に記録された由利本荘市の伝承。河童が馬の手綱に絡まっているところを見つけられ、殺されそうになった。河童は毎朝鱒を届けると約束し、その約束によって助けられた。しかし、あるとき下女が戸錠前の柱に鎌を掛けたままにしていたところ、それから鱒は届けられなくなったという。約束による贈与と、家の側の行為を境に贈与が途絶える展開を記録する。\n\nこの話は、河童が人間に危害を加えうる存在として登場しながら、捕獲後には定期的な贈与者へと立場を変える点が特徴的である。鱒の提供は一度きりの返礼ではなく「毎朝」という継続的な約束であり、鎌が戸口の柱に掛けられた後に贈与が止まることで、人間側の行為が約束の関係を断つ契機として語られている。ただし、鎌がなぜ贈与を止めたのかはカード要約に説明がないため、金属忌避など他地域の解釈をここへ持ち込まない。",
+      "region": {
+        "prefecture": "秋田県",
+        "historical_province": "出羽",
+        "municipality": "由利本荘市",
+        "area_name": null
+      },
+      "locations": [],
+      "characters": [
+        {
+          "name": "馬の持ち主",
+          "type": "人間",
+          "description": "手綱に絡まった河童を見つけ、約束を受けて助けた人物。",
+          "source_ids": [
+            "akita-yurihonjo-kappa-trout-daily-offering-src"
+          ]
+        },
+        {
+          "name": "下女",
+          "type": "人間",
+          "description": "戸口の柱に鎌を掛けたままにし、その後、鱒が届かなくなった出来事に関わる。",
+          "source_ids": [
+            "akita-yurihonjo-kappa-trout-daily-offering-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "妖怪",
+          "description": "命を助けられる代わりに毎朝鱒を届けると約束する。",
+          "source_ids": [
+            "akita-yurihonjo-kappa-trout-daily-offering-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "約束",
+        "鱒",
+        "贈与",
+        "鎌",
+        "禁忌",
+        "継続的な贈与",
+        "約束の破綻",
+        "戸口の道具"
+      ],
+      "story_type": [
+        "河童譚",
+        "約束譚",
+        "贈与譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "akita-yurihonjo-kappa-trout-daily-offering-src",
+          "title": "諸国河童談",
+          "publisher": "民俗学会（『民俗学』1巻3号）",
+          "publication_date": "1929-09-10",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=2260024",
+          "relevant_section": "掲載頁67–68",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード2260024に基づく。鎌を掛けたことと鱒の提供停止の前後関係を記録し、その理由は資料にないため推測で補わない。他地域の河童譚に見られる鉄・刃物忌避と同一視しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "iwate-kitsune-sakura-gold",
+      "status": "draft",
+      "title": "岩手・桜の下の黄金と狐",
+      "title_normalized": "岩手・桜の下の黄金と狐",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "1936年刊行資料に記録された岩手県花巻市の狐伝承。桜の下に黄金があるという言い伝えを信じて掘ったところ、狐の穴を掘り荒らしてしまい、狐の叱責・祟りによって心を乱したため、稲荷神社を建てたとされる。出典カードは『旅と伝説』9巻8号（通巻104号）、藤原貞次郎「村の伝説（岩手県神貴郡湯戸村中根子）」で、掲載箇所は46頁。",
+        "based_on_source_ids": [
+          "iwate-kitsune-sakura-gold-src"
+        ]
+      },
+      "story_summary": "桜の下に黄金があるという言い伝えを信じて地面を掘った人物は、狐の穴を荒らしてしまう。狐の叱責・祟りを受けて心を乱したため、稲荷神社を建てたという。伝承では、埋蔵金への期待から狐の住処を侵したことと、その後の祀り直しが結び付けられている。",
+      "story_content": "1936年刊行の『旅と伝説』に収録された岩手県花巻市の伝承である。桜の下に黄金があるという言い伝えを信じて掘ってみると、狐の穴を掘り荒らしてしまった。狐から叱責・祟りを受け、心を乱したため、稲荷神社を建てたと記録されている。ここで重要なのは、狐が単に人を化かす存在として描かれるのではなく、住処を侵されたことへの応答をする存在として現れ、稲荷を建てることが事後の対処として語られる点である。ただし、祟りの具体的症状や神社の所在地・名称は、DBの要約からは確認できないため補っていない。",
+      "region": {
+        "prefecture": "岩手県",
+        "historical_province": null,
+        "municipality": "花巻市",
+        "area_name": "神貴郡湯戸村中根子（資料表記）"
+      },
+      "locations": [
+        {
+          "name": "岩手県花巻市（旧資料の地域表記：神貴郡湯戸村中根子）",
+          "type": "伝承地域",
+          "description": "日文研DBカードの地域欄は岩手県花巻市。論文名には「岩手県神貴郡湯戸村中根子」と記載される。現在の住所との対応は未確認。",
+          "source_ids": [
+            "iwate-kitsune-sakura-gold-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "狐",
+          "type": "怪異・伝承存在",
+          "description": "狐に関する地域伝承。",
+          "source_ids": [
+            "iwate-kitsune-sakura-gold-src"
+          ]
+        }
+      ],
+      "themes": [
+        "狐"
+      ],
+      "story_type": [
+        "地域伝承",
+        "怪異伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kitsune",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "iwate-kitsune-sakura-gold-src",
+          "title": "狐",
+          "publisher": "三元社（『旅と伝説』）",
+          "author": "藤原貞次郎",
+          "work_title": "村の伝説（岩手県神貴郡湯戸村中根子）",
+          "publication_date": "1936-08-01",
+          "publication_year": 1936,
+          "volume_issue": "9巻8号／通巻104号",
+          "pages": "44–46",
+          "relevant_section": "46頁",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230348",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "source_verified_deepened",
+      "research_notes": "2026-10-09更新。日文研の個別カード1230348で著者・掲載誌・発行日・掲載頁・地域・要約を照合し、simsearch URLから個別カードURLへ置換。具体的な症状や稲荷社の現所在地はカード要約にないため推測で補完しない。狐の住処への侵入、祟り、稲荷建立の連鎖を話型として明確化。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "kumamoto-yamaga-kappa-manga-gift",
+      "status": "draft",
+      "title": "山鹿・河童の巣の怪物退治と大魚",
+      "title_normalized": "山鹿・河童の巣の怪物退治と大魚",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "熊本県山鹿市では、夢に現れた河童から巣にかかった怪物を退治してほしいと頼まれ、川底の洞窟で網を取り除くと、翌朝大魚が置かれていた。河童は礼として村人に危害を加えないと告げたという。",
+        "based_on_source_ids": [
+          "kumamoto-yamaga-kappa-manga-gift-src"
+        ]
+      },
+      "story_summary": "熊本県山鹿市では、夢に現れた河童から巣にかかった怪物を退治してほしいと頼まれ、川底の洞窟で網を取り除くと、翌朝大魚が置かれていた。河童は礼として村人に危害を加えないと告げたという。",
+      "story_content": "熊本県山鹿市では、夢に現れた河童から巣にかかった怪物を退治してほしいと頼まれ、川底の洞窟で網を取り除くと、翌朝大魚が置かれていた。河童は礼として村人に危害を加えないと告げたという。\n\nこの話は、河童が人間へ一方的に害を及ぼす存在として描かれるのではなく、人間の助けを求める側にも回る点が特徴である。依頼は夢を通して伝えられ、川底の洞窟で網を外すという具体的な作業が解決につながり、その翌朝の大魚が返礼として現れる。さらに「村の者は引かない」という言葉は、単なる個人への礼を超え、村全体の水難を避ける約束として受け取れる。ただし、網にかかった怪物の正体や大魚の種類はカード要約に明示されないため、推測で補わない。\n\nこの記録を河童伝承全体の中で見ると、河童と人間の関係が「被害」だけではなく、依頼と協力、返礼、共同体への約束によって変化する点が重要である。夢で助けを求める河童、川底の網を外す人間、翌朝の大魚、村人に危害を加えないという約束が連続している。宮崎県都農町の経文石の話では、祈祷と誓約によって河童の害を止めるのに対し、この山鹿の話では人間が河童の困りごとを解決したことへの返礼が中心となる。どちらも関係の再調整を扱うが、前者は制止・誓約、後者は援助・返礼という違いを持つ。",
+      "region": {
+        "prefecture": "熊本県",
+        "historical_province": null,
+        "municipality": "山鹿市",
+        "area_name": "河童の巣とされた川底の洞窟"
+      },
+      "locations": [
+        {
+          "name": "河童の巣とされた川底の洞窟",
+          "type": "伝承地・地域",
+          "description": "日文研の個別カードに記載された地域・場所。訪問地点の精度は後続確認で補完する。",
+          "source_ids": [
+            "kumamoto-yamaga-kappa-manga-gift-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "伝承存在",
+          "description": "夢に現れて巣にかかった怪物の退治を依頼し、助けへの返礼として大魚を残す。",
+          "source_ids": [
+            "kumamoto-yamaga-kappa-manga-gift-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "夢による依頼",
+        "川底の洞窟",
+        "網の除去",
+        "共同体の水難防止",
+        "返礼としての大魚"
+      ],
+      "story_type": [
+        "地域伝承",
+        "怪異伝承"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "kumamoto-yamaga-kappa-manga-gift-src",
+          "title": "国際日本文化研究センター 怪異・妖怪伝承データベース",
+          "publisher": "国際日本文化研究センター",
+          "publication_date": "原資料の発行年は個別記録参照",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0570055",
+          "relevant_section": "山鹿・河童の巣の怪物退治と大魚",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード0570055に基づく。依頼（夢）→作業（川底の網を除く）→返礼（大魚）→共同体への約束、という展開を明確化。怪物の正体や大魚の種類は資料要約にないため補わない。 2026-10-09追補。宮崎県都農町の経文石・誓約型との比較を追加。山鹿の話は人間の援助を起点とする返礼・共同体保護、都農の話は祈祷と誓約による危害の制止を中心とするため、河童との関係再調整という共通点を認めつつ話型を区別した。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "miyazaki-tsuno-kappa-sutra-stones",
+      "status": "draft",
+      "title": "都農町・河童と千個の経文石",
+      "title_normalized": "都農町・河童と千個の経文石",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "宮崎県都農町では、寺の馬が河童をくわえて戻ったため柱に縛ると仲間が悪さをした。和尚が七日七夜祈り、経文を書いた千個の石を川へ投げ入れ、河童に「炒り豆に芽が出るまで害をしない」と約束させたという。",
+        "based_on_source_ids": [
+          "miyazaki-tsuno-kappa-stones-src"
+        ]
+      },
+      "story_summary": "寺の馬が河童を捕らえた後、河童の仲間が悪さをした。和尚は経文を書いた千個の石を川に投げ、河童に害をしない約束をさせたという。",
+      "story_content": "『宮崎県史 資料編 民俗2』に収録された都農町の伝承。徳泉寺の馬が河童をくわえて戻ってきたため、河童を柱に縛ると仲間が押しかけて悪さをした。和尚は七日七夜祈祷し、千個の石に経文を書いて「石が溶けるまで害をなすな」と川に投げ込んだ。謝りに来た河童に「炒り豆に芽が出るまで害をしない」と約束させ、石を除いた後は河童の害がなくなったと伝える。\n\nこの伝承では、危害を止める仕組みが一度きりの祈祷だけで終わらず、二種類の約束によって段階化されている。和尚は「石が溶けるまで害をなすな」と経文石を川に投げ込み、河童が謝りに来た段階では「炒り豆に芽が出るまで害をしない」という実現しにくい条件の誓約を取り付ける。その後、石を除いたにもかかわらず河童の害がなくなったという結末が語られる。ここでは祈祷・物的な境界（経文石）・言葉による誓約が重なり、危険な存在との関係を再設定する構造が見える。ただし、経文石が現在も残るか、実際の川のどこに投げ込まれたかは出典から確認できない。",
+      "region": {
+        "prefecture": "宮崎県",
+        "historical_province": "日向",
+        "municipality": "児湯郡都農町",
+        "area_name": null
+      },
+      "locations": [
+        {
+          "name": "徳泉寺",
+          "type": "寺院・伝承地",
+          "description": "河童と馬、和尚の祈祷の話が記録された寺。現在の伝承地・関連遺物は別途確認する。",
+          "source_ids": [
+            "miyazaki-tsuno-kappa-stones-src"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "和尚",
+          "type": "人物",
+          "description": "祈祷と経文石によって河童に約束をさせたとされる。",
+          "source_ids": [
+            "miyazaki-tsuno-kappa-stones-src"
+          ]
+        }
+      ],
+      "beings": [
+        {
+          "name": "河童",
+          "type": "伝承存在",
+          "description": "寺の馬に捕らえられ、経文石と約束に関わる存在。",
+          "source_ids": [
+            "miyazaki-tsuno-kappa-stones-src"
+          ]
+        }
+      ],
+      "themes": [
+        "河童",
+        "経文石",
+        "寺院",
+        "約束",
+        "馬",
+        "経文石による境界",
+        "二段階の誓約",
+        "河童との関係の再設定"
+      ],
+      "story_type": [
+        "河童伝承",
+        "寺院伝承",
+        "由来譚"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-kappa",
+          "relationship": "motif_hub"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "miyazaki-tsuno-kappa-stones-src",
+          "title": "第十一章 民間説話と子どもの遊び：第二節 民間説話の種々相",
+          "publisher": "宮崎県（『宮崎県史 資料編 民俗2』）",
+          "publication_date": "1992-03-31",
+          "source_type": "database_record",
+          "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C4510125-000",
+          "relevant_section": "掲載頁976",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カードに基づく。寺院名の現存・現在地、石に関する遺物の有無は別途確認する。 既存記録を深掘りし、経文石の条件と炒り豆の芽という誓約を区別して整理。現在の遺物・地点の存在は未確認のため断定しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "record_id": "nagasaki-goto-funayuurei-ship-tamashii",
+      "status": "draft",
+      "title": "五島・船幽霊と船玉様",
+      "title_normalized": "五島・船幽霊と船玉様",
+      "title_origin": "source_title",
+      "summary": {
+        "text": "長崎県五島市の記録では、幽霊船や海坊主が柄杓を貸すよう求め、底を抜かずに渡すと船へ水を注いで沈めると伝えられる。さらに船幽霊は船尾から上がらず、その理由を船玉様が船尾の方を向いているためと説明する。船を守る信仰と、怪異が侵入する方向への注意がひとつの語りの中で結び付いている。",
+        "based_on_source_ids": [
+          "nagasaki-goto-funayuurei-src"
+        ]
+      },
+      "story_summary": "柄杓を求める幽霊船・海坊主への対処と、船尾を守る船玉様の信仰が結び付いた五島の海上伝承。船幽霊は船尾から上がらないとされる。",
+      "story_content": "櫻田勝徳「船幽霊など」に記録された五島市の伝承。幽霊船や海坊主が柄杓を貸せと求め、底を抜かずに貸すと船へ水を注がれて沈められる。船幽霊は船尾からは上がってこないとされ、その理由は船玉様が船尾の方を向いているからだと説明された。同じ記録には、上半身が人間で下半身が幽霊のように流れる磯女の話も含まれるが、本レコードでは船幽霊と船玉信仰を中心に整理する。\n\n伝承の構造を分けて見ると、①柄杓を求める接触、②柄杓の底を抜かずに渡すことによる船内への注水、③船尾からは侵入しないという例外、④その例外を船玉様の向きで説明する由来づけ、という四段階が読み取れる。底抜け柄杓は危険を回避する実践知として、船玉様の向きは船の守護を説明する信仰として機能している。ただし、資料は船幽霊・海坊主・磯女を同じ記事内で扱っているため、これらを完全に同一の存在とみなさず、記録上の併記として保持する。",
+      "region": {
+        "prefecture": "長崎県",
+        "historical_province": "肥前",
+        "municipality": "五島市",
+        "area_name": "五島列島"
+      },
+      "locations": [
+        {
+          "name": "五島の沿岸海域",
+          "type": "海域・伝承地域",
+          "description": "船幽霊・海坊主と船玉信仰が記録された地域。特定の出現地点は未詳。",
+          "source_ids": [
+            "nagasaki-goto-funayuurei-src"
+          ]
+        }
+      ],
+      "characters": [],
+      "beings": [
+        {
+          "name": "船幽霊",
+          "type": "伝承存在",
+          "description": "柄杓を求め、船を沈めるとされる海の怪異。",
+          "source_ids": [
+            "nagasaki-goto-funayuurei-src"
+          ]
+        },
+        {
+          "name": "海坊主",
+          "type": "伝承存在",
+          "description": "船幽霊とともに柄杓を求める存在として記録される。",
+          "source_ids": [
+            "nagasaki-goto-funayuurei-src"
+          ]
+        },
+        {
+          "name": "船玉様",
+          "type": "信仰対象",
+          "description": "船を守護する存在。船尾から怪異が上がらない理由として語られる。",
+          "source_ids": [
+            "nagasaki-goto-funayuurei-src"
+          ]
+        }
+      ],
+      "themes": [
+        "船幽霊",
+        "海坊主",
+        "船玉信仰",
+        "底抜け柄杓",
+        "船尾の守護",
+        "怪異の侵入方向",
+        "航海安全の実践知"
+      ],
+      "story_type": [
+        "海の怪異",
+        "船の守護信仰"
+      ],
+      "related_records": [
+        {
+          "record_id": "hub-motif-funayurei",
+          "relationship": "motif_hub"
+        },
+        {
+          "record_id": "hub-motif-sea-bozu-traditions",
+          "relationship": "related_motif"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "nagasaki-goto-funayuurei-src",
+          "title": "船幽霊など",
+          "publisher": "三元社（『旅と伝説』5巻8号・通巻56号）",
+          "publication_date": "1932-08-01",
+          "source_type": "database_record",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1230178",
+          "relevant_section": "掲載頁24–25",
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "research_status": "national_expansion",
+      "research_notes": "日文研の個別カード1230178に基づく。柄杓への対処と船玉様による船尾の守護を分けて整理した。磯女も同じカードに含まれるが、別の存在として保持し、船幽霊・海坊主と統合しない。"
+    }
+  ]
+}
