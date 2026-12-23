@@ -65,7 +65,7 @@
 | 海老天の好きな狐 | 千葉県市川市 | 96 | 1 | thin body 96字; no story text (research note / candidate only) | `chiba/records/ichikawa/umi-ebi-ten-no-suki-na-kitsune.json` |
 | うさぎと狸（勝々山） | 千葉県市川市 | 97 | 1 | thin body 97字; no story text (research note / candidate only) | `chiba/records/ichikawa/usagi-to-tanuki-kachikachiyama.json` |
 | 綿売りと狐 | 千葉県市川市 | 150 | 1 | manual: あらすじ欄が調査メモで、話の筋がない。 | `chiba/records/ichikawa/watauri-to-kitsune.json` |
-| 横町稲荷のきつね | 千葉県市川市 | 197 | 2 | manual: 伝承地と異伝の存在のみで、話の筋がない。 | `chiba/records/ichikawa/yokomachi-inari-no-kitsune.json` |
+| 横町稲荷のきつね | 千葉県市川市 | 197 | 2 | internal wording in public text; manual: 伝承地と異伝の存在のみで、話の筋がない。 | `chiba/records/ichikawa/yokomachi-inari-no-kitsune.json` |
 | 粟島神社と若者たち |  | 0 | 3 | no prefecture | `chiba/records/shiroi/awashima-shrine-and-young-men.json` |
 | ごんべい稲荷の話 |  | 0 | 3 | no prefecture; same title as another canonical record | `chiba/records/shiroi/gonbei-inari.json` |
 | 清戸の泉／清戸の龍神 |  | 0 | 5 | no prefecture | `chiba/records/shiroi/kiyodo-dragon-legend.json` |
